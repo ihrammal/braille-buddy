@@ -12,6 +12,9 @@ VersionInfoProductName=BrailleBuddy
 VersionInfoProductVersion={#AppVersion}
 DefaultDirName={localappdata}\Programs\BrailleBuddy
 DefaultGroupName=BrailleBuddy
+; Like TextBridge and Media Transcriber: no Start menu folder page, and the
+; options page lists both shortcuts, so it is never a page with one unticked box.
+DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
@@ -27,12 +30,18 @@ CloseApplications=yes
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "arabic"; MessagesFile: "compiler:Languages\Arabic.isl"
+[CustomMessages]
+english.Shortcuts=Shortcuts:
+english.StartShortcut=Create a Start menu shortcut
+arabic.Shortcuts=الاختصارات:
+arabic.StartShortcut=إنشاء اختصار في قائمة ابدأ
 [Tasks]
-Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
+Name: "startmenuicon"; Description: "{cm:StartShortcut}"; GroupDescription: "{cm:Shortcuts}"
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:Shortcuts}"
 [Files]
 Source: "..\dist\BrailleBuddy\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 [Icons]
-Name: "{group}\BrailleBuddy"; Filename: "{app}\BrailleBuddy.exe"
+Name: "{group}\BrailleBuddy"; Filename: "{app}\BrailleBuddy.exe"; Tasks: startmenuicon
 Name: "{autodesktop}\BrailleBuddy"; Filename: "{app}\BrailleBuddy.exe"; Tasks: desktopicon
 [Run]
 Filename: "{app}\BrailleBuddy.exe"; Description: "{cm:LaunchProgram,BrailleBuddy}"; Flags: nowait postinstall skipifsilent
