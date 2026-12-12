@@ -176,13 +176,8 @@ class HelpScreen(Screen):
         from app.config.paths import get_paths
         from app.ui.help_pages import write_help_pages
 
-        folder = get_paths().data_root / "help" / self._document.language
         try:
-            pages = write_help_pages(
-                self._document, folder, self.tr,
-                language=self._document.language,
-                rtl=self._document.language == "ar",
-            )
+            pages = write_help_pages(get_paths().data_root / "help", self._document.language)
         except OSError:
             self.say(self.tr("error.missingHelp"), visible=True)
             return None

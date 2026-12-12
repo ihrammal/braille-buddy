@@ -388,7 +388,19 @@ class TestMenuAndExit:
         window._menu_settings.trigger()
         assert len(opened) == 1 and opened[0].windowTitle() == "Settings"
 
-    def test_the_help_action_opens_help(self, window) -> None:
+    def test_the_help_action_opens_the_help_contents_page(self, window, monkeypatch) -> None:
+        from PySide6.QtGui import QDesktopServices
+
+        opened = []
+        monkeypatch.setattr(QDesktopServices, "openUrl",
+                            staticmethod(lambda url: opened.append(url.toLocalFile()) or True))
+        window._menu_help.trigger()
+        assert opened and opened[-1].endswith("index.html")
+
+    def test_the_help_action_falls_back_to_the_help_screen(self, window, monkeypatch) -> None:
+        from PySide6.QtGui import QDesktopServices
+
+        monkeypatch.setattr(QDesktopServices, "openUrl", staticmethod(lambda url: False))
         window._menu_help.trigger()
         assert window._stack.currentWidget().screen_id == "help"
 

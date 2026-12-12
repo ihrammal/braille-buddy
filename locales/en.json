@@ -445,9 +445,14 @@
   "help.openInBrowser": "Open in web browser",
   "help.openInBrowserHint": "Opens the chosen topic as a web page, with the help contents as links.",
   "help.opening": "Opening {topic} in your web browser.",
-  "help.backToContents": "Back to help contents",
-  "help.previousTopic": "Previous topic: {topic}",
-  "help.nextTopic": "Next topic: {topic}",
-  "help.keys": "Keys",
-  "help.action": "What it does"
+  "help.keys": "Key",
+  "help.action": "What it does",
+  "help.skip": "Skip to content",
+  "help.offline": "Offline help",
+  "help.thisPageOther": "English — this page",
+  "help.topicsNav": "Help topics",
+  "help.contentsPage": "Help contents",
+  "help.contentsIntro": "Choose a topic. Every page lists all the topics at the top, and has a link to the same page in Arabic.",
+  "help.footer": "By Iman Rammal, Braille specialist and assistive technology trainer.",
+  "help.openingPage": "Opening help in your web browser."
 }

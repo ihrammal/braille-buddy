@@ -294,7 +294,7 @@ class MainWindow(QMainWindow):
         # then the licence and About.
         help_menu = self._add_menu(bar, "helpMenu", "nav.help")
         self._menu_help = self._add_action(
-            help_menu, "menu.helpTopics", "F1", lambda: self.navigate("help")
+            help_menu, "menu.helpTopics", "F1", lambda: self.open_help_page("__contents__")
         )
         self._menu_shortcuts = self._add_action(
             help_menu, "help.shortcuts", "Ctrl+Shift+K", self._show_shortcuts
@@ -338,8 +338,45 @@ class MainWindow(QMainWindow):
         self._menus.append((menu, key))
         return menu
 
+    def open_help_page(self, topic_id: str) -> bool:
+        """Open one help topic as a web page, like TextBridge's Help menu.
+
+        When no browser can be started, the Help screen opens at that topic
+        instead, so the help is always reachable.  Returns True when the
+        browser was started.
+        """
+        from PySide6.QtCore import QUrl
+        from PySide6.QtGui import QDesktopServices
+
+        from app.config.i18n import get_translator
+        from app.config.paths import get_paths
+        from app.ui.help_pages import write_help_pages
+
+        try:
+            pages = write_help_pages(get_paths().data_root / "help", get_translator().language)
+        except OSError:
+            pages = {}
+        page = pages.get(topic_id) or pages.get("__contents__")
+        if page is not None and QDesktopServices.openUrl(QUrl.fromLocalFile(str(page))):
+            self.announcer.announce(self.context.tr("help.openingPage"))
+            return True
+        if topic_id == "__shortcuts__":
+            self.navigate("help")
+            screen = self._screens.get("help")
+            if screen is not None:
+                screen.show_shortcuts()
+        elif topic_id == "__contents__":
+            self.navigate("help")
+        else:
+            self._show_help_topic_in_app(topic_id)
+        return False
+
     def _show_help_topic(self, topic_id: str) -> None:
-        """Open Help at one topic, with focus on its text."""
+        """Help menu items: the topic's web page, or the Help screen."""
+        self.open_help_page(topic_id)
+
+    def _show_help_topic_in_app(self, topic_id: str) -> None:
+        """Open the Help screen at one topic, with focus on its text."""
         self.navigate("help")
         screen = self._screens.get("help")
         if screen is not None:
@@ -357,11 +394,8 @@ class MainWindow(QMainWindow):
         QDesktopServices.openUrl(QUrl(f"mailto:{CONTACT_EMAIL}?subject={subject}"))
 
     def _show_shortcuts(self) -> None:
-        """Open Help on the shortcut table, so the shortcut does what it says."""
-        self.navigate("help")
-        screen = self._screens.get("help")
-        if screen is not None:
-            screen.show_shortcuts()
+        """Ctrl+Shift+K: the shortcut tables as a web page."""
+        self.open_help_page("__shortcuts__")
 
     def _add_action(self, menu: QMenu, key: str, shortcut: str, handler) -> QAction:
         """Add an action with its translated label and a keyboard shortcut."""

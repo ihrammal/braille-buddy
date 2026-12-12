@@ -445,9 +445,14 @@
   "help.openInBrowser": "فتح في متصفح الويب",
   "help.openInBrowserHint": "يفتح الموضوع المختار صفحةَ ويب، وفيها محتويات المساعدة روابط.",
   "help.opening": "يجري فتح {topic} في متصفح الويب.",
-  "help.backToContents": "العودة إلى محتويات المساعدة",
-  "help.previousTopic": "الموضوع السابق: {topic}",
-  "help.nextTopic": "الموضوع التالي: {topic}",
-  "help.keys": "المفاتيح",
-  "help.action": "الوظيفة"
+  "help.keys": "المفتاح",
+  "help.action": "الوظيفة",
+  "help.skip": "الانتقال إلى المحتوى",
+  "help.offline": "مساعدة دون اتصال",
+  "help.thisPageOther": "العربية — هذه الصفحة",
+  "help.topicsNav": "مواضيع المساعدة",
+  "help.contentsPage": "محتويات المساعدة",
+  "help.contentsIntro": "اختر موضوعًا. في أعلى كل صفحة قائمة بكل المواضيع، ورابط إلى الصفحة نفسها بالإنجليزية.",
+  "help.footer": "من إعداد إيمان رمّال، أخصائية برايل ومدرّبة تقنيات مساعدة.",
+  "help.openingPage": "يجري فتح المساعدة في متصفح الويب."
 }
