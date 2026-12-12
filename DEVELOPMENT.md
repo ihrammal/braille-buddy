@@ -355,5 +355,5 @@ the list of folders that get bundled.
 
 ## Git
 
-The source is published at https://github.com/ihrammal/braillebuddy. `build/` and `dist/` are ignored; `data/` is
+The source is published at https://github.com/ihrammal/braille-buddy. `build/` and `dist/` are ignored; `data/` is
 local state and should stay untracked.
