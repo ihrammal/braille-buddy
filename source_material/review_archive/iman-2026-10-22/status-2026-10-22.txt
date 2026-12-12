@@ -1,0 +1,11 @@
+Review status — 22 October 2026 (updated after approved Word-source import)
+
+All signed sheets were checked. Prior corrections and the separately sourced Mada parallelogram are retained.
+
+The earlier check missed an unapplied existing approval: the supplied Word reference was approved on 16 October. Its 91 science rows and 18 clear example sequences are now applied in 14 additional lessons, with exact block locators, matching document hash, and review records. The five differing science readings come from the approved Word source. The 83 unsigned PDF science candidates are not a reason to ask for approval again on these approved Word values.
+
+There are now 127 total lessons and 74 Arabic reference lessons containing 563 exact-source exercises. All lesson files validate, curriculum structural checks pass, and smoke checks pass. Five ambiguous Word sequences remain excluded. The science rules still need reconciliation with the approved Word reference before contextual teaching and automated formula handling can expand.
+
+See RELEASE_ASSESSMENT_2026-10-22.md for current release gaps and next steps. Historical dated status files are not the current release checklist. Original review sheets remain unchanged.
+
+Regression follow-up: 220 affected-area tests passed after queue/count/citation fixes. Three process-launch checks were attempted separately but Windows sandbox restrictions prevented execution (Windows process/handle errors, WinError 50 or 6). A clean full regression in the final build environment remains a release gate.

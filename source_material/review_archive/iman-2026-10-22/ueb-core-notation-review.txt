@@ -1,0 +1,644 @@
+UEB 2024 core notation - source-backed draft corrections
+These 128 candidates are not new human-approved mappings.
+Each entry states the source page and cells. Individual approval remains pending.
+
+Item 1: numbers / 1 / numbers-000-1
+Cells: 1
+Braille: ⠁
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 2: numbers / 2 / numbers-001-2
+Cells: 1-2
+Braille: ⠃
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 3: numbers / 3 / numbers-002-3
+Cells: 1-4
+Braille: ⠉
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 4: numbers / 4 / numbers-003-4
+Cells: 1-4-5
+Braille: ⠙
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 5: numbers / 5 / numbers-004-5
+Cells: 1-5
+Braille: ⠑
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 6: numbers / 6 / numbers-005-6
+Cells: 1-2-4
+Braille: ⠋
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 7: numbers / 7 / numbers-006-7
+Cells: 1-2-4-5
+Braille: ⠛
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 8: numbers / 8 / numbers-007-8
+Cells: 1-2-5
+Braille: ⠓
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 9: numbers / 9 / numbers-008-9
+Cells: 2-4
+Braille: ⠊
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 10: numbers / 0 / numbers-009-0
+Cells: 2-4-5
+Braille: ⠚
+Source: PDF p.93; printed p.65; 6.1 digits in numeric mode
+
+Item 11: punctuation / . / punctuation-000-.
+Cells: 2-5-6
+Braille: ⠲
+Source: PDF p.103; printed p.75; 7
+
+Item 12: punctuation / , / punctuation-001-,
+Cells: 2
+Braille: ⠂
+Source: PDF p.103; printed p.75; 7
+
+Item 13: punctuation / ; / punctuation-002-;
+Cells: 2-3
+Braille: ⠆
+Source: PDF p.103; printed p.75; 7
+
+Item 14: punctuation / : / punctuation-003-:
+Cells: 2-5
+Braille: ⠒
+Source: PDF p.103; printed p.75; 7
+
+Item 15: punctuation / ! / punctuation-004-!
+Cells: 2-3-5
+Braille: ⠖
+Source: PDF p.103; printed p.75; 7
+
+Item 16: punctuation / ? / punctuation-005-?
+Cells: 2-3-6
+Braille: ⠦
+Source: PDF p.103; printed p.75; 7.5
+
+Item 17: punctuation / ' / punctuation-006-'
+Cells: 3
+Braille: ⠄
+Source: PDF p.103; printed p.75; 7.6
+
+Item 18: punctuation / - / punctuation-007--
+Cells: 3-6
+Braille: ⠤
+Source: PDF p.103; printed p.75; 7.2
+
+Item 19: punctuation / ( / punctuation-008-(
+Cells: 5 then 1-2-6
+Braille: ⠐⠣
+Source: PDF p.103; printed p.75; 7.1
+
+Item 20: punctuation / ) / punctuation-009-)
+Cells: 5 then 3-4-5
+Braille: ⠐⠜
+Source: PDF p.103; printed p.75; 7.1
+
+Item 21: punctuation / * / punctuation-012-*
+Cells: 5 then 3-5
+Braille: ⠐⠔
+Source: PDF p.50; printed p.22; 3.3
+
+Item 22: punctuation / & / punctuation-013-&
+Cells: 4 then 1-2-3-4-6
+Braille: ⠈⠯
+Source: PDF p.49; printed p.21; 3.1
+
+Item 23: punctuation / @ / punctuation-014-@
+Cells: 4 then 1
+Braille: ⠈⠁
+Source: PDF p.49; printed p.21; 3.7
+
+Item 24: punctuation / $ / punctuation-015-$
+Cells: 4 then 2-3-4
+Braille: ⠈⠎
+Source: PDF p.49; printed p.21; 3.10
+
+Item 25: punctuation / % / punctuation-016-%
+Cells: 4-6 then 3-5-6
+Braille: ⠨⠴
+Source: PDF p.50; printed p.22; 3.21
+
+Item 26: punctuation / / / punctuation-017-/
+Cells: 4-5-6 then 3-4
+Braille: ⠸⠌
+Source: PDF p.103; printed p.75; 7.4
+
+Item 27: punctuation / + / punctuation-018-+
+Cells: 5 then 2-3-5
+Braille: ⠐⠖
+Source: PDF p.209; printed p.181; 11.2
+
+Item 28: punctuation / = / punctuation-019-=
+Cells: 5 then 2-3-5-6
+Braille: ⠐⠶
+Source: PDF p.209; printed p.181; 11.2
+
+Item 29: punctuation / # / punctuation-020-#
+Cells: 4-5-6 then 1-4-5-6
+Braille: ⠸⠹
+Source: PDF p.50; printed p.22; 3.19
+
+Item 30: punctuation / < / punctuation-021-<
+Cells: 4 then 1-2-6
+Braille: ⠈⠣
+Source: PDF p.209; printed p.181; 11.2
+
+Item 31: punctuation / > / punctuation-022->
+Cells: 4 then 3-4-5
+Braille: ⠈⠜
+Source: PDF p.209; printed p.181; 11.2
+
+Item 32: punctuation / _ / punctuation-023-_
+Cells: 4-6 then 3-6
+Braille: ⠨⠤
+Source: PDF p.104; printed p.76; 7.2
+
+Item 33: punctuation / | / punctuation-024-|
+Cells: 4-5-6 then 1-2-5-6
+Braille: ⠸⠳
+Source: PDF p.345; printed p.317; Appendix 3 vertical bar
+
+Item 34: punctuation / ~ / punctuation-025-~
+Cells: 4 then 3-5
+Braille: ⠈⠔
+Source: PDF p.50; printed p.22; 3.25
+
+Item 35: punctuation / \ / punctuation-026-\
+Cells: 4-5-6 then 1-6
+Braille: ⠸⠡
+Source: PDF p.103; printed p.75; 7.1
+
+Item 36: punctuation / [ / punctuation-027-[
+Cells: 4-6 then 1-2-6
+Braille: ⠨⠣
+Source: PDF p.103; printed p.75; 7.1
+
+Item 37: punctuation / ] / punctuation-028-]
+Cells: 4-6 then 3-4-5
+Braille: ⠨⠜
+Source: PDF p.103; printed p.75; 7.1
+
+Item 38: punctuation / { / punctuation-029-{
+Cells: 4-5-6 then 1-2-6
+Braille: ⠸⠣
+Source: PDF p.103; printed p.75; 7.1
+
+Item 39: punctuation / } / punctuation-030-}
+Cells: 4-5-6 then 3-4-5
+Braille: ⠸⠜
+Source: PDF p.103; printed p.75; 7.1
+
+Item 40: punctuation / ^ / punctuation-031-^
+Cells: 4 then 2-6
+Braille: ⠈⠢
+Source: PDF p.50; printed p.22; 3.6 caret, not a superscript indicator
+
+Item 41: math / + / math-000-+
+Cells: 5 then 2-3-5
+Braille: ⠐⠖
+Source: PDF p.209; printed p.181; 11.2
+
+Item 42: math / − / math-001-−
+Cells: 5 then 3-6
+Braille: ⠐⠤
+Source: PDF p.209; printed p.181; 11.2
+
+Item 43: math / × / math-002-×
+Cells: 5 then 2-3-6
+Braille: ⠐⠦
+Source: PDF p.209; printed p.181; 11.2
+
+Item 44: math / ÷ / math-003-÷
+Cells: 5 then 3-4
+Braille: ⠐⠌
+Source: PDF p.209; printed p.181; 11.2
+
+Item 45: math / = / math-004-=
+Cells: 5 then 2-3-5-6
+Braille: ⠐⠶
+Source: PDF p.209; printed p.181; 11.2
+
+Item 46: math / < / math-005-<
+Cells: 4 then 1-2-6
+Braille: ⠈⠣
+Source: PDF p.209; printed p.181; 11.2
+
+Item 47: math / > / math-006->
+Cells: 4 then 3-4-5
+Braille: ⠈⠜
+Source: PDF p.209; printed p.181; 11.2
+
+Item 48: math / ≤ / math-007-≤
+Cells: 4-5-6 then 4 then 1-2-6
+Braille: ⠸⠈⠣
+Source: PDF p.347; printed p.319; Appendix 3 symbols list
+
+Item 49: math / ≥ / math-008-≥
+Cells: 4-5-6 then 4 then 3-4-5
+Braille: ⠸⠈⠜
+Source: PDF p.347; printed p.319; Appendix 3 symbols list
+
+Item 50: math / ± / math-009-±
+Cells: 4-5-6 then 2-3-5
+Braille: ⠸⠖
+Source: PDF p.345; printed p.317; Appendix 3 symbols list
+
+Item 51: math / ( / math-010-(
+Cells: 5 then 1-2-6
+Braille: ⠐⠣
+Source: PDF p.103; printed p.75; 7.1
+
+Item 52: math / ) / math-011-)
+Cells: 5 then 3-4-5
+Braille: ⠐⠜
+Source: PDF p.103; printed p.75; 7.1
+
+Item 53: math / . / math-012-.
+Cells: 2-5-6
+Braille: ⠲
+Source: PDF p.103; printed p.75; 7
+
+Item 54: math / % / math-013-%
+Cells: 4-6 then 3-5-6
+Braille: ⠨⠴
+Source: PDF p.50; printed p.22; 3.21
+
+Item 55: math / : / math-014-:
+Cells: 2-5
+Braille: ⠒
+Source: PDF p.103; printed p.75; 7
+
+Item 56: math / √ / math-015-√
+Cells: 1-4-6
+Braille: ⠩
+Source: PDF p.214; printed p.186; 11.5 opening radical; must be paired with closing radical
+
+Item 57: math / ^ / math-017-^
+Cells: 4 then 2-6
+Braille: ⠈⠢
+Source: PDF p.50; printed p.22; 3.6 caret, not a superscript indicator
+
+Item 58: math / _ / math-018-_
+Cells: 4-6 then 3-6
+Braille: ⠨⠤
+Source: PDF p.104; printed p.76; 7.2
+
+Item 59: math / − / math-019-−
+Cells: 5 then 3-6
+Braille: ⠐⠤
+Source: PDF p.209; printed p.181; 11.2
+
+Item 60: math / ∧ / math-020-∧
+Cells: 4 then 2-3-6
+Braille: ⠈⠦
+Source: PDF p.335; printed p.307; Appendix 3 symbols list
+
+Item 61: math / ∨ / math-021-∨
+Cells: 4 then 2-3-5
+Braille: ⠈⠖
+Source: PDF p.335; printed p.307; Appendix 3 symbols list
+
+Item 62: math / ∂ / math-022-∂
+Cells: 4 then 1-4-5
+Braille: ⠈⠙
+Source: PDF p.333; printed p.305; Appendix 3 symbols list
+
+Item 63: math / ∫ / math-023-∫
+Cells: 2-3-4-6
+Braille: ⠮
+Source: PDF p.324; printed p.296; Appendix 3 integral; grade 1 mode
+
+Item 64: math / ∞ / math-024-∞
+Cells: 3-4-5-6 then 1-2-3-4-5-6
+Braille: ⠼⠿
+Source: PDF p.332; printed p.304; Appendix 3 symbols list
+
+Item 65: math / ∈ / math-025-∈
+Cells: 4-5 then 1-5
+Braille: ⠘⠑
+Source: PDF p.338; printed p.310; Appendix 3 symbols list
+
+Item 66: math / ∠ / math-027-∠
+Cells: 4-5-6 then 2-4-6
+Braille: ⠸⠪
+Source: PDF p.345; printed p.317; Appendix 3 symbols list
+
+Item 67: math / ∥ / math-028-∥
+Cells: 3-4-5-6 then 1-2-3
+Braille: ⠼⠇
+Source: PDF p.332; printed p.304; Appendix 3 symbols list
+
+Item 68: math / ⟂ / math-029-⟂
+Cells: 3-4-5-6 then 3-6
+Braille: ⠼⠤
+Source: PDF p.332; printed p.304; Appendix 3 symbols list
+
+Item 69: math / △ / math-030-△
+Cells: 1-2-4-6 then 3-4-5-6 then 1-4
+Braille: ⠫⠼⠉
+Source: PDF p.216; printed p.188; 11.7 regular triangle; shape mode
+
+Item 70: math / ○ / math-031-○
+Cells: 1-2-4-6 then 1-2-3-4-5-6
+Braille: ⠫⠿
+Source: PDF p.216; printed p.188; 11.7 circle; shape mode
+
+Item 71: science / m / science-000-m
+Cells: 1-3-4
+Braille: ⠍
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 72: science / km / science-001-km
+Cells: 1-3 then 1-3-4
+Braille: ⠅⠍
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 73: science / cm / science-002-cm
+Cells: 1-4 then 1-3-4
+Braille: ⠉⠍
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 74: science / mm / science-003-mm
+Cells: 1-3-4 then 1-3-4
+Braille: ⠍⠍
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 75: science / kg / science-004-kg
+Cells: 1-3 then 1-2-4-5
+Braille: ⠅⠛
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 76: science / g / science-005-g
+Cells: 1-2-4-5
+Braille: ⠛
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 77: science / s / science-006-s
+Cells: 2-3-4
+Braille: ⠎
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 78: science / A / science-007-A
+Cells: 6 then 1
+Braille: ⠠⠁
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 79: science / V / science-008-V
+Cells: 6 then 1-2-3-6
+Braille: ⠠⠧
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 80: science / W / science-009-W
+Cells: 6 then 2-4-5-6
+Braille: ⠠⠺
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 81: science / J / science-010-J
+Cells: 6 then 2-4-5
+Braille: ⠠⠚
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 82: science / N / science-011-N
+Cells: 6 then 1-3-4-5
+Braille: ⠠⠝
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 83: science / K / science-012-K
+Cells: 6 then 1-3
+Braille: ⠠⠅
+Source: PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations
+
+Item 84: science / α / science-013-α
+Cells: 4-6 then 1
+Braille: ⠨⠁
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 85: science / β / science-014-β
+Cells: 4-6 then 1-2
+Braille: ⠨⠃
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 86: science / γ / science-015-γ
+Cells: 4-6 then 1-2-4-5
+Braille: ⠨⠛
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 87: science / δ / science-016-δ
+Cells: 4-6 then 1-4-5
+Braille: ⠨⠙
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 88: science / λ / science-017-λ
+Cells: 4-6 then 1-2-3
+Braille: ⠨⠇
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 89: science / μ / science-018-μ
+Cells: 4-6 then 1-3-4
+Braille: ⠨⠍
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 90: science / π / science-019-π
+Cells: 4-6 then 1-2-3-4
+Braille: ⠨⠏
+Source: PDF p.80; printed p.52; 4.5 Greek letters
+
+Item 91: science / σ / science-020-σ
+Cells: 4-6 then 2-3-4
+Braille: ⠨⠎
+Source: PDF p.81; printed p.53; 4.5 Greek letters
+
+Item 92: science / φ / science-021-φ
+Cells: 4-6 then 1-2-4
+Braille: ⠨⠋
+Source: PDF p.81; printed p.53; 4.5 Greek letters
+
+Item 93: science / ω / science-022-ω
+Cells: 4-6 then 2-4-5-6
+Braille: ⠨⠺
+Source: PDF p.81; printed p.53; 4.5 Greek letters
+
+Item 94: science / H / science-023-H
+Cells: 6 then 1-2-5
+Braille: ⠠⠓
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 95: science / O / science-024-O
+Cells: 6 then 1-3-5
+Braille: ⠠⠕
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 96: science / C / science-025-C
+Cells: 6 then 1-4
+Braille: ⠠⠉
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 97: science / N / science-026-N
+Cells: 6 then 1-3-4-5
+Braille: ⠠⠝
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 98: science / Na / science-027-Na
+Cells: 6 then 1-3-4-5 then 1
+Braille: ⠠⠝⠁
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 99: science / Cl / science-028-Cl
+Cells: 6 then 1-4 then 1-2-3
+Braille: ⠠⠉⠇
+Source: PDF p.218; printed p.190; 11.9.1 chemical elements
+
+Item 100: science / H₂O / science-029-H₂O
+Cells: 6 then 1-2-5 then 5-6 then 2-6 then 3-4-5-6 then 1-2 then 6 then 1-3-5
+Braille: ⠠⠓⠰⠢⠼⠃⠠⠕
+Source: PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts
+
+Item 101: science / CO₂ / science-030-CO₂
+Cells: 6 then 1-4 then 6 then 1-3-5 then 5-6 then 2-6 then 3-4-5-6 then 1-2
+Braille: ⠠⠉⠠⠕⠰⠢⠼⠃
+Source: PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts
+
+Item 102: science / ₀ / science-031-₀
+Cells: 5-6 then 2-6 then 3-4-5-6 then 2-4-5
+Braille: ⠰⠢⠼⠚
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 103: science / ₁ / science-032-₁
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1
+Braille: ⠰⠢⠼⠁
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 104: science / ₂ / science-033-₂
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-2
+Braille: ⠰⠢⠼⠃
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 105: science / ₃ / science-034-₃
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-4
+Braille: ⠰⠢⠼⠉
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 106: science / ₄ / science-035-₄
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-4-5
+Braille: ⠰⠢⠼⠙
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 107: science / ₅ / science-036-₅
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-5
+Braille: ⠰⠢⠼⠑
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 108: science / ₆ / science-037-₆
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-2-4
+Braille: ⠰⠢⠼⠋
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 109: science / ₇ / science-038-₇
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-2-4-5
+Braille: ⠰⠢⠼⠛
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 110: science / ₈ / science-039-₈
+Cells: 5-6 then 2-6 then 3-4-5-6 then 1-2-5
+Braille: ⠰⠢⠼⠓
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 111: science / ₉ / science-040-₉
+Cells: 5-6 then 2-6 then 3-4-5-6 then 2-4
+Braille: ⠰⠢⠼⠊
+Source: PDF p.213; printed p.185; 11.4.2 isolated subscript number
+
+Item 112: science / ⁰ / science-superscript-0
+Cells: 5-6 then 3-5 then 3-4-5-6 then 2-4-5
+Braille: ⠰⠔⠼⠚
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 113: science / ¹ / science-superscript-1
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1
+Braille: ⠰⠔⠼⠁
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 114: science / ² / science-superscript-2
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-2
+Braille: ⠰⠔⠼⠃
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 115: science / ³ / science-superscript-3
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-4
+Braille: ⠰⠔⠼⠉
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 116: science / ⁴ / science-superscript-4
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-4-5
+Braille: ⠰⠔⠼⠙
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 117: science / ⁵ / science-superscript-5
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-5
+Braille: ⠰⠔⠼⠑
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 118: science / ⁶ / science-superscript-6
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-2-4
+Braille: ⠰⠔⠼⠋
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 119: science / ⁷ / science-superscript-7
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-2-4-5
+Braille: ⠰⠔⠼⠛
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 120: science / ⁸ / science-superscript-8
+Cells: 5-6 then 3-5 then 3-4-5-6 then 1-2-5
+Braille: ⠰⠔⠼⠓
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 121: science / ⁹ / science-superscript-9
+Cells: 5-6 then 3-5 then 3-4-5-6 then 2-4
+Braille: ⠰⠔⠼⠊
+Source: PDF p.213; printed p.185; 11.4.2 isolated superscript number
+
+Item 122: indicators / capital / indicators-000-capital
+Cells: 6
+Braille: ⠠
+Source: PDF p.117; printed p.89; 8.3.1 capital letter prefix
+
+Item 123: indicators / capital_word / indicators-001-capital_word
+Cells: 6 then 6
+Braille: ⠠⠠
+Source: PDF p.117; printed p.89; 8 capitals word indicator
+
+Item 124: indicators / letter / indicators-002-letter
+Cells: 5-6
+Braille: ⠰
+Source: PDF p.85; printed p.57; 5.2 grade 1 symbol indicator; letter disambiguation
+
+Item 125: indicators / number / indicators-003-number
+Cells: 3-4-5-6
+Braille: ⠼
+Source: PDF p.93; printed p.65; 6 numeric mode
+
+Item 126: indicators / grade1_symbol / indicators-004-grade1_symbol
+Cells: 5-6
+Braille: ⠰
+Source: PDF p.85; printed p.57; 5.2 grade 1 symbol indicator
+
+Item 127: indicators / grade1_passage / indicators-005-grade1_passage
+Cells: 5-6 then 5-6 then 5-6
+Braille: ⠰⠰⠰
+Source: PDF p.85; printed p.57; 5 grade 1 passage indicator
+
+Item 128: indicators / radical_end / indicators-radical-end
+Cells: 3-4-6
+Braille: ⠬
+Source: PDF p.214; printed p.186; 11.5 closing radical
+Approved

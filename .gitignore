@@ -1,0 +1,68 @@
+# Build output.  A PyInstaller bundle is large and is reproduced from the
+# spec file, so it is never committed.
+dist/
+build/
+*.spec.bak
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Learner data.  These paths are created next to the checkout when the
+# application is run from source, and they hold a learner's progress.
+data/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+logs/
+
+# Local environment
+.venv/
+.workspace-deps/
+venv/
+env/
+.env
+
+# Editor and OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Reference documents stay local; structured review records may be published.
+/braille references/
+/source_material/review/images/
+*.pdf
+*.docx
+*.mp3
+*.dxb
+*.brl
+*.zip
+
+/build-preview.log
+/.pytest-local-technical*/
+/technical-test-*.log
+
+# Generated working material: extracted page images, PDF metadata and
+# intermediate review packages produced by scripts.
+/tmp/
+
+# Accessible copies of supplied reference documents stay local.
+/review_for_iman/
+
+# The signature picture and anything showing it stay on this PC only:
+# the public repository must never carry them.
+assets/signature-iman.png
+artifacts/Iman-Rammal-Braille-Specialist-signature.png
+artifacts/certificate-previews/

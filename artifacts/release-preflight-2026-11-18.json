@@ -1,0 +1,171 @@
+{
+  "publish_ready": false,
+  "courses": [
+    {
+      "language": "ar",
+      "category": "foundational",
+      "lessons": 9,
+      "usable": 9,
+      "blocked": []
+    },
+    {
+      "language": "ar",
+      "category": "grade1",
+      "lessons": 11,
+      "usable": 11,
+      "blocked": []
+    },
+    {
+      "language": "ar",
+      "category": "grade2",
+      "lessons": 35,
+      "usable": 35,
+      "blocked": []
+    },
+    {
+      "language": "ar",
+      "category": "math",
+      "lessons": 22,
+      "usable": 22,
+      "blocked": []
+    },
+    {
+      "language": "ar",
+      "category": "science",
+      "lessons": 29,
+      "usable": 29,
+      "blocked": []
+    },
+    {
+      "language": "en",
+      "category": "foundational",
+      "lessons": 9,
+      "usable": 9,
+      "blocked": []
+    },
+    {
+      "language": "en",
+      "category": "grade1",
+      "lessons": 10,
+      "usable": 10,
+      "blocked": []
+    },
+    {
+      "language": "en",
+      "category": "grade2",
+      "lessons": 4,
+      "usable": 4,
+      "blocked": []
+    },
+    {
+      "language": "en",
+      "category": "math",
+      "lessons": 3,
+      "usable": 3,
+      "blocked": []
+    },
+    {
+      "language": "en",
+      "category": "science",
+      "lessons": 2,
+      "usable": 2,
+      "blocked": []
+    }
+  ],
+  "exams": [
+    {
+      "course": "ar/foundational",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "ar/grade1",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "ar/grade2",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "ar/math",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "ar/science",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "en/foundational",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "en/grade1",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "en/grade2",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "en/math",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    },
+    {
+      "course": "en/science",
+      "available": true,
+      "reason": "",
+      "scope_approved": true,
+      "review_blueprint_current": true
+    }
+  ],
+  "review_files": [
+    {
+      "file": "00-ابدأ-هنا.txt",
+      "sha256": "7cd7c677e3c0774e780709b0d29bf3b1ff5dd6f20a980ed2f38382c57ea1c4a4"
+    },
+    {
+      "file": "09-مسودة-دورة-نيميث.txt",
+      "sha256": "583ae2bf5d10ac031d3c1a6a11f6daeedd69ee98560f1397b0b078e551624689"
+    }
+  ],
+  "installer_files": [
+    {
+      "file": "dist\\BrailleBuddy-Review-2026-11-18.exe",
+      "bytes": 38360534,
+      "sha256": "812b30fcebc480b08d8b9f80d35bbdbfbb936f3cf68d6e2f836d092b91b6a43c"
+    }
+  ],
+  "blockers": [
+    "Actual NVDA/Braille Emotion acceptance results have not been signed off.",
+    "Clean-machine installation, upgrade and learner-data preservation require acceptance.",
+    "Arabic reference publication metadata remains incomplete; reviewed entries remain provisional.",
+    "Publication remains on hold until explicit authorization."
+  ],
+  "note": "Inventory only. Installer hashes do not prove runtime, device or installation acceptance."
+}

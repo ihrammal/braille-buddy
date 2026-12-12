@@ -1,0 +1,559 @@
+{
+  "table": "numbers",
+  "language": "nemeth",
+  "level": "math",
+  "category": "numbers",
+  "verification": "provisional",
+  "notes": "Nemeth Code 2022; see each row's source.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "nemeth-numbers-020-nemeth-digit-1",
+      "symbol": "1",
+      "braille_unicode": "⠂",
+      "dot_numbers": [
+        2
+      ],
+      "cells": [
+        [
+          2
+        ]
+      ],
+      "name": "Nemeth digit 1",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 1",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-021-nemeth-digit-2",
+      "symbol": "2",
+      "braille_unicode": "⠆",
+      "dot_numbers": [
+        2,
+        3
+      ],
+      "cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "name": "Nemeth digit 2",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 2",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-022-nemeth-digit-3",
+      "symbol": "3",
+      "braille_unicode": "⠒",
+      "dot_numbers": [
+        2,
+        5
+      ],
+      "cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "name": "Nemeth digit 3",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 3",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-023-nemeth-digit-4",
+      "symbol": "4",
+      "braille_unicode": "⠲",
+      "dot_numbers": [
+        2,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "name": "Nemeth digit 4",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 4",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-024-nemeth-digit-5",
+      "symbol": "5",
+      "braille_unicode": "⠢",
+      "dot_numbers": [
+        2,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          6
+        ]
+      ],
+      "name": "Nemeth digit 5",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 5",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-025-nemeth-digit-6",
+      "symbol": "6",
+      "braille_unicode": "⠖",
+      "dot_numbers": [
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "Nemeth digit 6",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 6",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-026-nemeth-digit-7",
+      "symbol": "7",
+      "braille_unicode": "⠶",
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "Nemeth digit 7",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 7",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-027-nemeth-digit-8",
+      "symbol": "8",
+      "braille_unicode": "⠦",
+      "dot_numbers": [
+        2,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "name": "Nemeth digit 8",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 8",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-028-nemeth-digit-9",
+      "symbol": "9",
+      "braille_unicode": "⠔",
+      "dot_numbers": [
+        3,
+        5
+      ],
+      "cells": [
+        [
+          3,
+          5
+        ]
+      ],
+      "name": "Nemeth digit 9",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 9",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-029-nemeth-digit-0",
+      "symbol": "0",
+      "braille_unicode": "⠴",
+      "dot_numbers": [
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "Nemeth digit 0",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: 0",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-030-decimal-point",
+      "symbol": ".",
+      "braille_unicode": "⠨",
+      "dot_numbers": [
+        4,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ]
+      ],
+      "name": "decimal point",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-numbers-031-comma-mathematical",
+      "symbol": ",",
+      "braille_unicode": "⠠",
+      "dot_numbers": [
+        6
+      ],
+      "cells": [
+        [
+          6
+        ]
+      ],
+      "name": "comma (mathematical)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    }
+  ]
+}

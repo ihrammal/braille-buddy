@@ -1,0 +1,535 @@
+{
+  "generated_by": "visual triage pass over contact sheets and page renders",
+  "source_id": "arabic_braille_2002_reference",
+  "ocr_used": false,
+  "note": "Classified by looking at contact sheets and individual page renders, not by OCR: no OCR engine reads this image-only scan and no engine here reads braille dots. Folio mapping used in the titles: the document body runs from render page 14 as body page 1, so render page = body folio + 13. Chapter 1 tables were read directly off pages 14-19; later chapters are classified at chapter level from the contact sheets, so their per-page titles are absent on purpose rather than invented.",
+  "pages": {
+    "1": {
+      "content_type": "cover",
+      "triage_method": "render_triage",
+      "title": "غلاف الكتاب: نظام برايلي العربي الموحد"
+    },
+    "2": {
+      "content_type": "front_matter",
+      "triage_method": "render_triage",
+      "title": "صفحة العنوان"
+    },
+    "3": {
+      "content_type": "front_matter",
+      "triage_method": "render_triage",
+      "title": "صفحة الافتتاح: بسم الله الرحمن الرحيم"
+    },
+    "4": {
+      "content_type": "front_matter",
+      "triage_method": "render_triage",
+      "title": "محتويات النظام"
+    },
+    "5": {
+      "content_type": "front_matter",
+      "triage_method": "render_triage",
+      "title": "مقدمة"
+    },
+    "6": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "7": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "8": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "9": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "10": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "11": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "12": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "13": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage"
+    },
+    "14": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "الفصل الأول: الرموز الأساسية — جدول (١) الحروف العربية",
+      "content_flags": {
+        "arabic_letters": true
+      }
+    },
+    "15": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "جدول (١) الحروف (تكملة) وجدول (٢) الأشكال الإضافية لبعض الحروف والهمزات",
+      "content_flags": {
+        "arabic_letters": true
+      }
+    },
+    "16": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "جدول (٢) (تكملة) وجدول (٣) علامات التشكيل",
+      "content_flags": {
+        "arabic_letters": true,
+        "other_notation": true
+      }
+    },
+    "17": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "جدول (٤) علامات الترقيم (يشمل صفّي الإشارة الانتقال والإشارة حرف)",
+      "content_flags": {
+        "punctuation": true,
+        "indicators": true
+      }
+    },
+    "18": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "جدول (٥) الأرقام الحاسبة",
+      "content_flags": {
+        "numbers": true
+      }
+    },
+    "19": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage",
+      "title": "ملاحظات عامة حول هذا الفصل"
+    },
+    "20": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "الفصل الثاني: الاختصارات",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "21": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "22": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "23": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "24": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "25": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "26": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "27": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "28": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "29": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "30": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "31": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "grade2_abbreviations": true
+      }
+    },
+    "32": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage",
+      "title": "قواعد استخدام الاختصارات"
+    },
+    "33": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage",
+      "title": "الفصل الثالث: الرياضيات"
+    },
+    "34": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "35": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "36": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "37": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "38": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "39": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "40": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "41": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "42": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "43": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "44": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "45": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "46": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "47": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "48": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "49": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "50": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "51": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "52": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "53": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "54": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "55": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "56": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "57": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "58": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "59": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "ورقة الأشكال",
+      "content_flags": {
+        "mathematics": true
+      }
+    },
+    "60": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage",
+      "title": "الفصل الرابع: العلوم الطبيعية"
+    },
+    "61": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "62": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "63": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "64": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "65": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "66": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "67": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "68": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "69": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "70": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "71": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "72": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "73": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "74": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "75": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "76": {
+      "content_type": "mixed_text_and_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "science": true
+      }
+    },
+    "77": {
+      "content_type": "arabic_text_explanation",
+      "triage_method": "render_triage",
+      "title": "الفصل الخامس: الحاسب الآلي"
+    },
+    "78": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "title": "جدول (١) العلامات التي تستخدم برايلي وليس لها شكل بالخط العادي، وجدول (٢) رموز إضافية على لوحة مفاتيح الحاسوب",
+      "content_flags": {
+        "other_notation": true,
+        "indicators": true
+      }
+    },
+    "79": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "other_notation": true
+      }
+    },
+    "80": {
+      "content_type": "braille_table",
+      "triage_method": "render_triage",
+      "content_flags": {
+        "other_notation": true
+      }
+    }
+  }
+}

@@ -1,0 +1,361 @@
+{
+  "id": "en-sci-02",
+  "language": "en",
+  "category": "science",
+  "level": "science",
+  "order": 2,
+  "standard": "ueb",
+  "title": "Greek letters and chemical formulas",
+  "objective": "Read Greek letters and simple chemical formulas in Braille.",
+  "introduction": "Science writing uses Greek letters for variables and subscripts for formulas. Both appear in Braille with their own notation.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "α",
+    "β",
+    "γ",
+    "δ",
+    "λ",
+    "μ",
+    "π",
+    "σ",
+    "φ",
+    "ω",
+    "H₂O",
+    "CO₂"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Greek letters",
+      "body": "Greek letters in English scientific material have a Greek prefix: dots 4-6, followed by the letter cell defined by UEB. Alpha is dots 4-6 then dot 1; beta is dots 4-6 then dots 1-2; pi is dots 4-6 then dots 1-2-3-4. The Greek prefix is essential. Source: UEB 2024 section 4.5, printed pages 52-54, PDF pages 80-82."
+    },
+    {
+      "kind": "explanation",
+      "title": "Chemical formulas and subscripts",
+      "body": "Keep the capital letters in element symbols and never contract chemical element letters. In H sub 2 O, write capital H, grade 1 symbol indicator, subscript indicator (dots 2-6), numeric indicator, digit 2, and capital O. The grade 1 indicator is dots 5-6. Source: sections 11.4.2 and 11.9.1, PDF pages 213 and 218. Writing exercises require all these cells, not bare letter cells."
+    }
+  ],
+  "examples": [
+    {
+      "print": "α"
+    },
+    {
+      "print": "π"
+    },
+    {
+      "print": "H₂O"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-sci-02-e1",
+      "type": "learn",
+      "symbol": "α"
+    },
+    {
+      "id": "en-sci-02-e2",
+      "type": "learn",
+      "symbol": "π"
+    },
+    {
+      "id": "en-sci-02-e3",
+      "type": "learn",
+      "symbol": "H₂O"
+    },
+    {
+      "id": "en-sci-02-e4",
+      "type": "identify",
+      "symbol": "β",
+      "choices": [
+        "α",
+        "β",
+        "γ",
+        "δ"
+      ]
+    },
+    {
+      "id": "en-sci-02-e5",
+      "type": "read",
+      "text": "H₂O"
+    },
+    {
+      "id": "en-sci-02-e6",
+      "type": "write",
+      "text": "CO₂",
+      "include_indicators": true
+    },
+    {
+      "id": "en-sci-02-reference-1",
+      "type": "write",
+      "symbol": "α",
+      "question": "Write the complete Braille transcription of α.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "reference_entry_id": "science-013-α"
+    },
+    {
+      "id": "en-sci-02-reference-2",
+      "type": "write",
+      "symbol": "β",
+      "question": "Write the complete Braille transcription of β.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "science-014-β"
+    },
+    {
+      "id": "en-sci-02-reference-3",
+      "type": "write",
+      "symbol": "γ",
+      "question": "Write the complete Braille transcription of γ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-015-γ"
+    },
+    {
+      "id": "en-sci-02-reference-4",
+      "type": "write",
+      "symbol": "δ",
+      "question": "Write the complete Braille transcription of δ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-016-δ"
+    },
+    {
+      "id": "en-sci-02-reference-5",
+      "type": "write",
+      "symbol": "λ",
+      "question": "Write the complete Braille transcription of λ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "science-017-λ"
+    },
+    {
+      "id": "en-sci-02-reference-6",
+      "type": "write",
+      "symbol": "μ",
+      "question": "Write the complete Braille transcription of μ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-018-μ"
+    },
+    {
+      "id": "en-sci-02-reference-7",
+      "type": "write",
+      "symbol": "π",
+      "question": "Write the complete Braille transcription of π.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-019-π"
+    },
+    {
+      "id": "en-sci-02-reference-8",
+      "type": "write",
+      "symbol": "σ",
+      "question": "Write the complete Braille transcription of σ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-020-σ"
+    },
+    {
+      "id": "en-sci-02-reference-9",
+      "type": "write",
+      "symbol": "φ",
+      "question": "Write the complete Braille transcription of φ.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-021-φ"
+    },
+    {
+      "id": "en-sci-02-reference-10",
+      "type": "write",
+      "symbol": "ω",
+      "question": "Write the complete Braille transcription of ω.",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "science-022-ω"
+    },
+    {
+      "id": "en-sci-02-reference-11",
+      "type": "write",
+      "symbol": "H₂O",
+      "question": "Write the complete Braille transcription of H₂O.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-029-H₂O"
+    },
+    {
+      "id": "en-sci-02-reference-12",
+      "type": "write",
+      "symbol": "CO₂",
+      "question": "Write the complete Braille transcription of CO₂.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "science-030-CO₂"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "α",
+      "π",
+      "H₂O"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "en-fnd-01",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 1,
+  "standard": "ueb",
+  "title": "Welcome to Braille",
+  "objective": "Understand what Braille is, who reads it, and why it is read by touch.",
+  "introduction": "Braille is a way of reading and writing with raised dots. Readers move their fingertips over the dots instead of looking at printed lines.",
+  "difficulty": 1,
+  "estimated_minutes": 6,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "State what Braille reads with and what it uses for writing",
+    "Explain why Braille is read by touch rather than by sight"
+  ],
+  "prerequisites": [],
+  "paired_lesson_id": "ar-fnd-01",
+  "assessment_criteria": [
+    "Names raised dots as the medium of Braille reading and writing",
+    "Names the fingers as the reading organ"
+  ],
+  "teacher_guidance": "Introduce the idea with the learner's own fingertips before any equipment: a raised dot on any surface is felt, not seen. Emphasise that this course teaches the cell first and introduces each language's letters only from verified tables.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Reading by touch",
+      "body": "Readers move their fingertips over rows of raised dots. The dots meet the fingers, and the reader recognises them without needing to see them. No printed letters are involved."
+    },
+    {
+      "kind": "explanation",
+      "title": "A shared shape, many languages",
+      "body": "Every Braille character lives inside the same six-dot cell shape. Different languages give different letters to different cells. This course teaches the cell first, then each language's verified letter table later."
+    },
+    {
+      "kind": "note",
+      "title": "No letters yet",
+      "body": "This track contains no letters from any language. Nothing here depends on the unpublished standards, which is why the draft lessons can be studied safely now."
+    }
+  ],
+  "examples": [
+    { "note": "Braille is read with the fingers" },
+    { "note": "Each character lives in one cell" },
+    { "note": "Letters come only from verified tables" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-01-e1",
+      "type": "multiple_choice",
+      "question": "What does Braille use for reading and writing?",
+      "choices": ["Raised dots", "Printed lines", "Coloured shapes", "Recorded sounds"],
+      "answer": "Raised dots",
+      "explanation": "Braille is patterns of raised dots, felt with the fingertips."
+    },
+    {
+      "id": "en-fnd-01-e2",
+      "type": "multiple_choice",
+      "question": "Which part of the body reads Braille?",
+      "choices": ["The fingers", "The ears", "The eyes", "The voice"],
+      "answer": "The fingers",
+      "explanation": "Braille is read by touch, so the fingertips do the reading."
+    },
+    {
+      "id": "en-fnd-01-e3",
+      "type": "multiple_choice",
+      "question": "Where is each raised character placed?",
+      "choices": ["Inside a cell", "Inside a picture", "Inside a sound", "Anywhere on the line"],
+      "answer": "Inside a cell",
+      "explanation": "Every character is built inside one six-dot cell."
+    },
+    {
+      "id": "en-fnd-01-e4",
+      "type": "multiple_choice",
+      "question": "Which comes first in this course?",
+      "choices": ["The cell", "The letters", "The punctuation", "The numbers"],
+      "answer": "The cell",
+      "explanation": "The cell comes first because it is the same in every language."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

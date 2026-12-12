@@ -1,0 +1,134 @@
+﻿English UEB alphabet review / مراجعة الحروف الإنجليزية الموحّدة
+Source: Rules of Unified English Braille, Third Edition 2024, section 4.1. Printed page 45; PDF page 73.
+المصدر: قواعد البرايل الإنجليزي الموحّد، الطبعة الثالثة 2024، القسم 4.1. الصفحة المطبوعة 45، وصفحة PDF 73.
+كل بند يصف حرفًا إنجليزيًا صغيرًا في خلية واحدة. لإضافة الحرف الكبير، تسبق خلية الحرف خلية النقطة ستة.
+Please approve item numbers or give corrections. Your approval is not assumed.
+
+Item 1. Lowercase letter a. Raised dots: 1.
+البند 1. الحرف الإنجليزي الصغير a. النقاط البارزة: واحد.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+Item 2. Lowercase letter b. Raised dots: 1, 2.
+البند 2. الحرف الإنجليزي الصغير b. النقاط البارزة: واحد، اثنان.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 3. Lowercase letter c. Raised dots: 1, 4.
+البند 3. الحرف الإنجليزي الصغير c. النقاط البارزة: واحد، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 4. Lowercase letter d. Raised dots: 1, 4, 5.
+البند 4. الحرف الإنجليزي الصغير d. النقاط البارزة: واحد، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 5. Lowercase letter e. Raised dots: 1, 5.
+البند 5. الحرف الإنجليزي الصغير e. النقاط البارزة: واحد، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 6. Lowercase letter f. Raised dots: 1, 2, 4.
+البند 6. الحرف الإنجليزي الصغير f. النقاط البارزة: واحد، اثنان، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 7. Lowercase letter g. Raised dots: 1, 2, 4, 5.
+البند 7. الحرف الإنجليزي الصغير g. النقاط البارزة: واحد، اثنان، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 8. Lowercase letter h. Raised dots: 1, 2, 5.
+البند 8. الحرف الإنجليزي الصغير h. النقاط البارزة: واحد، اثنان، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 9. Lowercase letter i. Raised dots: 2, 4.
+البند 9. الحرف الإنجليزي الصغير i. النقاط البارزة: اثنان، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 10. Lowercase letter j. Raised dots: 2, 4, 5.
+البند 10. الحرف الإنجليزي الصغير j. النقاط البارزة: اثنان، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 11. Lowercase letter k. Raised dots: 1, 3.
+البند 11. الحرف الإنجليزي الصغير k. النقاط البارزة: واحد، ثلاثة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 12. Lowercase letter l. Raised dots: 1, 2, 3.
+البند 12. الحرف الإنجليزي الصغير l. النقاط البارزة: واحد، اثنان، ثلاثة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 13. Lowercase letter m. Raised dots: 1, 3, 4.
+البند 13. الحرف الإنجليزي الصغير m. النقاط البارزة: واحد، ثلاثة، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 14. Lowercase letter n. Raised dots: 1, 3, 4, 5.
+البند 14. الحرف الإنجليزي الصغير n. النقاط البارزة: واحد، ثلاثة، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 15. Lowercase letter o. Raised dots: 1, 3, 5.
+البند 15. الحرف الإنجليزي الصغير o. النقاط البارزة: واحد، ثلاثة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 16. Lowercase letter p. Raised dots: 1, 2, 3, 4.
+البند 16. الحرف الإنجليزي الصغير p. النقاط البارزة: واحد، اثنان، ثلاثة، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 17. Lowercase letter q. Raised dots: 1, 2, 3, 4, 5.
+البند 17. الحرف الإنجليزي الصغير q. النقاط البارزة: واحد، اثنان، ثلاثة، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 18. Lowercase letter r. Raised dots: 1, 2, 3, 5.
+البند 18. الحرف الإنجليزي الصغير r. النقاط البارزة: واحد، اثنان، ثلاثة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 19. Lowercase letter s. Raised dots: 2, 3, 4.
+البند 19. الحرف الإنجليزي الصغير s. النقاط البارزة: اثنان، ثلاثة، أربعة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 20. Lowercase letter t. Raised dots: 2, 3, 4, 5.
+البند 20. الحرف الإنجليزي الصغير t. النقاط البارزة: اثنان، ثلاثة، أربعة، خمسة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 21. Lowercase letter u. Raised dots: 1, 3, 6.
+البند 21. الحرف الإنجليزي الصغير u. النقاط البارزة: واحد، ثلاثة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 22. Lowercase letter v. Raised dots: 1, 2, 3, 6.
+البند 22. الحرف الإنجليزي الصغير v. النقاط البارزة: واحد، اثنان، ثلاثة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 23. Lowercase letter w. Raised dots: 2, 4, 5, 6.
+البند 23. الحرف الإنجليزي الصغير w. النقاط البارزة: اثنان، أربعة، خمسة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 24. Lowercase letter x. Raised dots: 1, 3, 4, 6.
+البند 24. الحرف الإنجليزي الصغير x. النقاط البارزة: واحد، ثلاثة، أربعة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 25. Lowercase letter y. Raised dots: 1, 3, 4, 5, 6.
+البند 25. الحرف الإنجليزي الصغير y. النقاط البارزة: واحد، ثلاثة، أربعة، خمسة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve
+
+Item 26. Lowercase letter z. Raised dots: 1, 3, 5, 6.
+البند 26. الحرف الإنجليزي الصغير z. النقاط البارزة: واحد، ثلاثة، خمسة، ستة.
+Decision / القرار: Approve / موافقة؛ Correct / تصحيح؛ Defer / تأجيل.
+approve

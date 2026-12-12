@@ -1,0 +1,568 @@
+{
+  "table": "grade2",
+  "language": "en",
+  "level": "grade2",
+  "category": "contractions",
+  "verification": "provisional",
+  "notes": "Starter set of groupsigns, lower-cell signs and wordsigns. Conditions are data, so context-dependent behaviour requires no code change.",
+  "sources": [],
+  "symbols": [
+    {
+      "symbol": "ch",
+      "dot_numbers": [
+        1,
+        6
+      ],
+      "braille_unicode": "⠡",
+      "name": "groupsign ch",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "child",
+        "chair",
+        "lunch"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-000-ch"
+    },
+    {
+      "symbol": "sh",
+      "dot_numbers": [
+        1,
+        4,
+        6
+      ],
+      "braille_unicode": "⠩",
+      "name": "groupsign sh",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "she",
+        "ship",
+        "shop"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-001-sh"
+    },
+    {
+      "symbol": "th",
+      "dot_numbers": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠹",
+      "name": "strong groupsign th",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used not word start of a word.",
+      "examples": [
+        "mother",
+        "three",
+        "bath"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "strong_groupsign",
+      "condition": "not_word_start",
+      "join_next": false,
+      "id": "grade2-002-th"
+    },
+    {
+      "symbol": "wh",
+      "dot_numbers": [
+        1,
+        5,
+        6
+      ],
+      "braille_unicode": "⠱",
+      "name": "groupsign wh",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used word start of a word.",
+      "examples": [
+        "when",
+        "which",
+        "white"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "word_start",
+      "join_next": false,
+      "id": "grade2-003-wh"
+    },
+    {
+      "symbol": "ou",
+      "dot_numbers": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "braille_unicode": "⠳",
+      "name": "groupsign ou",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "house",
+        "out",
+        "sound"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-004-ou"
+    },
+    {
+      "symbol": "ow",
+      "dot_numbers": [
+        2,
+        4,
+        6
+      ],
+      "braille_unicode": "⠪",
+      "name": "groupsign ow",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "down",
+        "town",
+        "flower"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-005-ow"
+    },
+    {
+      "symbol": "ed",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "braille_unicode": "⠫",
+      "name": "groupsign ed",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used not word start of a word.",
+      "examples": [
+        "asked",
+        "wanted",
+        "played"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "not_word_start",
+      "join_next": false,
+      "id": "grade2-006-ed"
+    },
+    {
+      "symbol": "er",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠻",
+      "name": "groupsign er",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "other",
+        "teacher",
+        "over"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-007-er"
+    },
+    {
+      "symbol": "en",
+      "dot_numbers": [
+        2,
+        6
+      ],
+      "braille_unicode": "⠢",
+      "name": "groupsign en",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used not word start of a word.",
+      "examples": [
+        "seven",
+        "taken",
+        "men"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "not_word_start",
+      "join_next": false,
+      "id": "grade2-008-en"
+    },
+    {
+      "symbol": "in",
+      "dot_numbers": [
+        3,
+        5
+      ],
+      "braille_unicode": "⠔",
+      "name": "groupsign in",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "inside",
+        "interest",
+        "print"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-009-in"
+    },
+    {
+      "symbol": "st",
+      "dot_numbers": [
+        3,
+        4
+      ],
+      "braille_unicode": "⠌",
+      "name": "strong groupsign st",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "student",
+        "last",
+        "stand"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "strong_groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-010-st"
+    },
+    {
+      "symbol": "ar",
+      "dot_numbers": [
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠜",
+      "name": "groupsign ar",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "start",
+        "car",
+        "far"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "any",
+      "join_next": false,
+      "id": "grade2-011-ar"
+    },
+    {
+      "symbol": "ing",
+      "dot_numbers": [
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠬",
+      "name": "groupsign ing",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used not word end of a word.",
+      "examples": [
+        "going",
+        "sing",
+        "bring"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "groupsign",
+      "condition": "not_word_end",
+      "join_next": false,
+      "id": "grade2-012-ing"
+    },
+    {
+      "symbol": "ea",
+      "dot_numbers": [
+        2
+      ],
+      "braille_unicode": "⠂",
+      "name": "initial letter sign ea",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "each",
+        "bread",
+        "head"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-013-ea"
+    },
+    {
+      "symbol": "bb",
+      "dot_numbers": [
+        2,
+        3
+      ],
+      "braille_unicode": "⠆",
+      "name": "initial letter sign bb",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "rabbit",
+        "cabbage",
+        "hobby"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-014-bb"
+    },
+    {
+      "symbol": "cc",
+      "dot_numbers": [
+        2,
+        5
+      ],
+      "braille_unicode": "⠒",
+      "name": "initial letter sign cc",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "correct",
+        "coffee",
+        "account"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-015-cc"
+    },
+    {
+      "symbol": "dd",
+      "dot_numbers": [
+        2,
+        5,
+        6
+      ],
+      "braille_unicode": "⠲",
+      "name": "initial letter sign dd",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "address",
+        "pudding"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-016-dd"
+    },
+    {
+      "symbol": "ff",
+      "dot_numbers": [
+        1,
+        2,
+        4
+      ],
+      "braille_unicode": "⠋",
+      "name": "initial letter sign ff",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "office",
+        "coffee",
+        "off"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-017-ff"
+    },
+    {
+      "symbol": "gg",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "braille_unicode": "⠛",
+      "name": "initial letter sign gg",
+      "pronunciation": "",
+      "description": "Indicates the letter combination shown in its print form. It may be used any of a word.",
+      "examples": [
+        "egg",
+        "eggnog"
+      ],
+      "notes": "Provisional: check the exact UEB conditions and lower-cell signs against the rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "initial_letter_sign",
+      "condition": "any",
+      "join_next": true,
+      "id": "grade2-018-gg"
+    },
+    {
+      "symbol": "the",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠮",
+      "name": "the top word",
+      "pronunciation": "",
+      "description": "Represents the whole word and may not be used inside another word.",
+      "examples": [],
+      "notes": "Provisional: check against the UEB rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "wordsign",
+      "condition": "standalone_word",
+      "id": "grade2-019-the"
+    },
+    {
+      "symbol": "and",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠯",
+      "name": "and sign",
+      "pronunciation": "",
+      "description": "Represents the whole word and may not be used inside another word.",
+      "examples": [],
+      "notes": "Provisional: check against the UEB rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "wordsign",
+      "condition": "standalone_word",
+      "id": "grade2-020-and"
+    },
+    {
+      "symbol": "for",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠿",
+      "name": "for sign",
+      "pronunciation": "",
+      "description": "Represents the whole word and may not be used inside another word.",
+      "examples": [],
+      "notes": "Provisional: check against the UEB rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "wordsign",
+      "condition": "standalone_word",
+      "id": "grade2-021-for"
+    },
+    {
+      "symbol": "of",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠷",
+      "name": "of sign",
+      "pronunciation": "",
+      "description": "Represents the whole word and may not be used inside another word.",
+      "examples": [],
+      "notes": "Provisional: check against the UEB rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "wordsign",
+      "condition": "standalone_word",
+      "id": "grade2-022-of"
+    },
+    {
+      "symbol": "with",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠾",
+      "name": "with sign",
+      "pronunciation": "",
+      "description": "Represents the whole word and may not be used inside another word.",
+      "examples": [],
+      "notes": "Provisional: check against the UEB rulebook.",
+      "verification": "provisional",
+      "sources": [],
+      "contraction_type": "wordsign",
+      "condition": "standalone_word",
+      "id": "grade2-023-with"
+    }
+  ]
+}

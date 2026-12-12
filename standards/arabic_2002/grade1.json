@@ -1,0 +1,512 @@
+{
+  "table": "grade1",
+  "language": "ar",
+  "level": "grade1",
+  "category": "grade1",
+  "verification": "placeholder",
+  "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+  "sources": [],
+  "symbols": [
+    {
+      "symbol": "ا",
+      "dot_numbers": [
+        1
+      ],
+      "braille_unicode": "⠁",
+      "name": "ألف",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-000-ا"
+    },
+    {
+      "symbol": "ب",
+      "dot_numbers": [
+        1,
+        2
+      ],
+      "braille_unicode": "⠃",
+      "name": "باء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-001-ب"
+    },
+    {
+      "symbol": "ت",
+      "dot_numbers": [
+        1,
+        4
+      ],
+      "braille_unicode": "⠉",
+      "name": "تاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-002-ت"
+    },
+    {
+      "symbol": "ث",
+      "dot_numbers": [
+        1,
+        4,
+        5
+      ],
+      "braille_unicode": "⠙",
+      "name": "ثاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-003-ث"
+    },
+    {
+      "symbol": "ج",
+      "dot_numbers": [
+        1,
+        5
+      ],
+      "braille_unicode": "⠑",
+      "name": "جيم",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-004-ج"
+    },
+    {
+      "symbol": "ح",
+      "dot_numbers": [
+        1,
+        2,
+        4
+      ],
+      "braille_unicode": "⠋",
+      "name": "حاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-005-ح"
+    },
+    {
+      "symbol": "خ",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "braille_unicode": "⠛",
+      "name": "خاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-006-خ"
+    },
+    {
+      "symbol": "د",
+      "dot_numbers": [
+        1,
+        2,
+        5
+      ],
+      "braille_unicode": "⠓",
+      "name": "دال",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-007-د"
+    },
+    {
+      "symbol": "ر",
+      "dot_numbers": [
+        2,
+        4
+      ],
+      "braille_unicode": "⠊",
+      "name": "راء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-008-ر"
+    },
+    {
+      "symbol": "ز",
+      "dot_numbers": [
+        2,
+        4,
+        5
+      ],
+      "braille_unicode": "⠚",
+      "name": "زاي",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-009-ز"
+    },
+    {
+      "symbol": "س",
+      "dot_numbers": [
+        1,
+        3
+      ],
+      "braille_unicode": "⠅",
+      "name": "سين",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-010-س"
+    },
+    {
+      "symbol": "ش",
+      "dot_numbers": [
+        1,
+        2,
+        3
+      ],
+      "braille_unicode": "⠇",
+      "name": "شين",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-011-ش"
+    },
+    {
+      "symbol": "ص",
+      "dot_numbers": [
+        1,
+        3,
+        4
+      ],
+      "braille_unicode": "⠍",
+      "name": "صاد",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-012-ص"
+    },
+    {
+      "symbol": "ض",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠝",
+      "name": "ضاد",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-013-ض"
+    },
+    {
+      "symbol": "ط",
+      "dot_numbers": [
+        1,
+        3,
+        5
+      ],
+      "braille_unicode": "⠕",
+      "name": "طاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-014-ط"
+    },
+    {
+      "symbol": "ظ",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "braille_unicode": "⠏",
+      "name": "ظاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-015-ظ"
+    },
+    {
+      "symbol": "ع",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠟",
+      "name": "عين",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-016-ع"
+    },
+    {
+      "symbol": "غ",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "braille_unicode": "⠗",
+      "name": "غين",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-017-غ"
+    },
+    {
+      "symbol": "ف",
+      "dot_numbers": [
+        2,
+        3,
+        4
+      ],
+      "braille_unicode": "⠎",
+      "name": "فاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-018-ف"
+    },
+    {
+      "symbol": "ق",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠞",
+      "name": "قاف",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-019-ق"
+    },
+    {
+      "symbol": "ك",
+      "dot_numbers": [
+        1,
+        3,
+        6
+      ],
+      "braille_unicode": "⠥",
+      "name": "كاف",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-020-ك"
+    },
+    {
+      "symbol": "ل",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "braille_unicode": "⠧",
+      "name": "لام",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-021-ل"
+    },
+    {
+      "symbol": "م",
+      "dot_numbers": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠺",
+      "name": "ميم",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-022-م"
+    },
+    {
+      "symbol": "ن",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠭",
+      "name": "نون",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-023-ن"
+    },
+    {
+      "symbol": "ه",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠽",
+      "name": "هاء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-024-ه"
+    },
+    {
+      "symbol": "و",
+      "dot_numbers": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠵",
+      "name": "واك",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-025-و"
+    },
+    {
+      "symbol": "ى",
+      "dot_numbers": [
+        1,
+        6
+      ],
+      "braille_unicode": "⠡",
+      "name": "الألف المدوعة",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-026-ى"
+    },
+    {
+      "symbol": "ي",
+      "dot_numbers": [
+        1,
+        2,
+        6
+      ],
+      "braille_unicode": "⠣",
+      "name": "ياء",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-027-ي"
+    },
+    {
+      "symbol": "لا",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠿",
+      "name": "لام ألف (lam-alef ligature)",
+      "pronunciation": "",
+      "description": "Grade 1 (uncontracted) cell.",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "grade1-028-لا"
+    }
+  ]
+}

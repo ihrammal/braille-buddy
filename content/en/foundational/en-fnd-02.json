@@ -1,0 +1,88 @@
+{
+  "id": "en-fnd-02",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 2,
+  "standard": "ueb",
+  "title": "The Braille cell",
+  "objective": "Recognise the cell as a six-position rectangle and find any of its six places by touch.",
+  "introduction": "Every Braille character lives inside one cell. The cell has two columns and three rows, giving six positions for dots.",
+  "difficulty": 1,
+  "estimated_minutes": 6,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "Describe a cell as two columns of three positions",
+    "Show where the top, middle and bottom of a cell are"
+  ],
+  "prerequisites": ["en-fnd-01"],
+  "paired_lesson_id": "ar-fnd-02",
+  "assessment_criteria": [
+    "States that a cell has six positions",
+    "Points to the two columns and three rows of a cell"
+  ],
+  "teacher_guidance": "Use a real cell (paper or display) and let the learner trace the outline first. Count the six positions aloud before naming them, so touch, not sight, carries the information.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "One cell at a time",
+      "body": "A Braille page is read cell by cell, from left to right. Each cell holds exactly one character."
+    },
+    {
+      "kind": "explanation",
+      "title": "Two columns, three rows",
+      "body": "The cell contains six positions arranged as two columns of three. The left column holds the three positions on the left, the right column the three on the right."
+    },
+    {
+      "kind": "note",
+      "title": "See it with your hands",
+      "body": "Braille displays lift and lower pins, and screen readers read the same cells aloud. The cell shape does not depend on the equipment."
+    }
+  ],
+  "examples": [
+    { "note": "One cell holds one character" },
+    { "note": "Two columns of three positions" },
+    { "note": "Six positions in every cell" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-02-e1",
+      "type": "multiple_choice",
+      "question": "How many positions for dots does one cell have?",
+      "choices": ["Four", "Five", "Six", "Eight"],
+      "answer": "Six",
+      "explanation": "A cell is two columns of three positions, so there are six."
+    },
+    {
+      "id": "en-fnd-02-e2",
+      "type": "write",
+      "question": "The top-left position of a cell is called dot 1. Make the cell that has only dot 1 raised.",
+      "solution": ["1"],
+      "explanation": "Raising dot 1 alone fills one position of the six."
+    },
+    {
+      "id": "en-fnd-02-e3",
+      "type": "multiple_choice",
+      "question": "How many characters does one cell hold at a time?",
+      "choices": ["One", "Two", "Six", "As many as fit"],
+      "answer": "One",
+      "explanation": "Each cell holds exactly one character."
+    },
+    {
+      "id": "en-fnd-02-e4",
+      "type": "multiple_choice",
+      "question": "How is a Braille page read?",
+      "choices": ["Cell by cell, left to right", "Jumping to every other cell", "From the bottom up", "In random order"],
+      "answer": "Cell by cell, left to right",
+      "explanation": "Cells are read in order, line by line, like print."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

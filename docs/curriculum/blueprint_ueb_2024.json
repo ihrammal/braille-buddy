@@ -1,0 +1,398 @@
+{
+  "blueprint_id": "ueb_2024_grade1",
+  "title": "UEB 2024 - Grade 1 curriculum blueprint",
+  "language": "en",
+  "standard": "ueb",
+  "created": "2026-10-09",
+  "status": "draft",
+  "summary": "All 26 lowercase UEB letters are verified; the four alphabet groups and the letter-a lesson use official mappings. Other topics retain their current review states.",
+  "documented_sources": {
+    "braille_brain_ueb_foundation": "Unit-by-unit sequence of skills (Units 1-21 incl. Numbers, Wordsigns, Strong Contractions, Signs of Operation, Punctuation, Comprehension). Teaching order only; never a mapping authority.",
+    "braille_brain_reading_practice": "Reading-complete / number-of-errors assessment passages. Teaching technique only.",
+    "code_master_instruction": "Supplementary technique guidance (contraction introduction). Teaching technique only.",
+    "ueb_rules_2024": "UEB Rules 2024 approved by Iman. Alphabet section 4.1, printed p.45/PDF p.73, supports 26 individually approved mappings. Source document stays local."
+  },
+  "evidence_gaps": [
+    "Manual NVDA, JAWS and refreshable Braille-display validation remains outstanding.",
+    "Unreviewed numbers, punctuation and technical mappings require their own evidence and decisions."
+  ],
+  "progression": [
+    {
+      "order": 1,
+      "stage": "foundational",
+      "stage_label": "The Braille cell",
+      "concept": "Teach the six-dot cell, its numbering, orientation and reading/writing technique without naming any language mapping.",
+      "lessons": [
+        {
+          "lesson_id": "en-fnd-01",
+          "topic": "Welcome to Braille"
+        },
+        {
+          "lesson_id": "en-fnd-02",
+          "topic": "The Braille cell"
+        },
+        {
+          "lesson_id": "en-fnd-03",
+          "topic": "The names of the six dots"
+        },
+        {
+          "lesson_id": "en-fnd-04",
+          "topic": "Describing a cell by its dots"
+        },
+        {
+          "lesson_id": "en-fnd-05",
+          "topic": "Where to begin"
+        },
+        {
+          "lesson_id": "en-fnd-06",
+          "topic": "Reading with your fingers"
+        },
+        {
+          "lesson_id": "en-fnd-07",
+          "topic": "Writing Braille"
+        },
+        {
+          "lesson_id": "en-fnd-08",
+          "topic": "Systematic reading"
+        },
+        {
+          "lesson_id": "en-fnd-09",
+          "topic": "Ready for letters"
+        }
+      ],
+      "note": "Shipped as draft_foundational lessons. Studyable now; teaches no mapping."
+    },
+    {
+      "order": 2,
+      "stage": "mapping_dependent",
+      "stage_label": "Grade 1: letters",
+      "blocked_until": "verification",
+      "note": "The planned individual lessons remain a roadmap. Current grouped lessons cover the approved alphabet mappings; see shipped_reviewed_lessons.",
+      "lessons": [
+        {
+          "lesson_id": "en-g1-letter-a",
+          "title": "The letter a",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-000-a",
+              "symbol": "a"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-b",
+          "title": "The letter b",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-001-b",
+              "symbol": "b"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-c",
+          "title": "The letter c",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-002-c",
+              "symbol": "c"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-d",
+          "title": "The letter d",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-003-d",
+              "symbol": "d"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-e",
+          "title": "The letter e",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-004-e",
+              "symbol": "e"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-f",
+          "title": "The letter f",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-005-f",
+              "symbol": "f"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-g",
+          "title": "The letter g",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-006-g",
+              "symbol": "g"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-h",
+          "title": "The letter h",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-007-h",
+              "symbol": "h"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-i",
+          "title": "The letter i",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-008-i",
+              "symbol": "i"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-j",
+          "title": "The letter j",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-009-j",
+              "symbol": "j"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-k",
+          "title": "The letter k",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-010-k",
+              "symbol": "k"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-l",
+          "title": "The letter l",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-011-l",
+              "symbol": "l"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-m",
+          "title": "The letter m",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-012-m",
+              "symbol": "m"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-n",
+          "title": "The letter n",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-013-n",
+              "symbol": "n"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-o",
+          "title": "The letter o",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-014-o",
+              "symbol": "o"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-p",
+          "title": "The letter p",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-015-p",
+              "symbol": "p"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-q",
+          "title": "The letter q",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-016-q",
+              "symbol": "q"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-r",
+          "title": "The letter r",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-017-r",
+              "symbol": "r"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-s",
+          "title": "The letter s",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-018-s",
+              "symbol": "s"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-t",
+          "title": "The letter t",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-019-t",
+              "symbol": "t"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-u",
+          "title": "The letter u",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-020-u",
+              "symbol": "u"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-v",
+          "title": "The letter v",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-021-v",
+              "symbol": "v"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-w",
+          "title": "The letter w",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-022-w",
+              "symbol": "w"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-x",
+          "title": "The letter x",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-023-x",
+              "symbol": "x"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-y",
+          "title": "The letter y",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-024-y",
+              "symbol": "y"
+            }
+          ]
+        },
+        {
+          "lesson_id": "en-g1-letter-z",
+          "title": "The letter z",
+          "required_mappings": [
+            {
+              "standard": "ueb",
+              "entry_id": "letters-025-z",
+              "symbol": "z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "stage": "mapping_dependent",
+      "stage_label": "Grade 1: numbers and punctuation",
+      "blocked_until": "verification",
+      "note": "Numbers and punctuation lessons follow the Workbook units that introduce them (number sign in the numbers units, punctuation in the punctuation units). Their required rows live in the number, punctuation and single-cell indicator tables, all unverified; no lesson is drafted until the specific rows are chosen.",
+      "lessons": [
+        {
+          "lesson_id": "en-g1-numbers",
+          "title": "Numbers 1-10 with the number sign (planned)"
+        },
+        {
+          "lesson_id": "en-g1-punctuation",
+          "title": "Single-cell punctuation (planned)"
+        },
+        {
+          "lesson_id": "en-g1-wordsigns",
+          "title": "Alphabetic wordsigns (planned)"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "stage": "official",
+      "stage_label": "Official readiness",
+      "blocked_until": "verification",
+      "note": "A lesson becomes OFFICIAL only when every row in its required_mappings is VERIFIED and release_class is promoted. Until then none of the mapping-dependent lessons above are presented as verified standards material.",
+      "lessons": []
+    }
+  ],
+  "updated": "2026-10-13",
+  "shipped_reviewed_lessons": [
+    "en-g1-02",
+    "en-g1-03",
+    "en-g1-04",
+    "en-g1-05",
+    "en-g1-10"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "ar-g1-03",
+  "language": "ar",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 3,
+  "standard": "arabic_2002",
+  "title": "الحروف من د إلى س",
+  "objective": "تعلم الحروف د ذ ر ز س قراءة وكتابة.",
+  "introduction": "نتعلم الحروف د ذ ر ز س، ونقارن النقاط البارزة في كل خلية.",
+  "difficulty": 2,
+  "estimated_minutes": 12,
+  "symbols": [
+    "د",
+    "ذ",
+    "ر",
+    "ز",
+    "س"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "الأنماط",
+      "body": "دال: النقاط البارزة 1، 4، 5. ذال: النقاط البارزة 2، 3، 4، 6. راء: النقاط البارزة 1، 2، 3، 5. زاي: النقاط البارزة 1، 3، 5، 6. سين: النقاط البارزة 2، 3، 4."
+    },
+    {
+      "kind": "explanation",
+      "title": "لا تحفظ الأنماط",
+      "body": "تعلم الحروف من طريقة اللمس. ضع إصبعك على الدوتات المرفوعة في الخلية، وتعرف الحرف بالشكل لا بالرقم."
+    },
+    {
+      "kind": "reading",
+      "title": "قراءة الكلمات",
+      "body": "اقرأ ببطء ثم بسرعة عادية."
+    }
+  ],
+  "examples": [
+    {
+      "print": "دار"
+    },
+    {
+      "print": "رياض"
+    },
+    {
+      "print": "سالم"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ar-g1-03-e1",
+      "type": "learn",
+      "symbol": "د"
+    },
+    {
+      "id": "ar-g1-03-e2",
+      "type": "learn",
+      "symbol": "ذ"
+    },
+    {
+      "id": "ar-g1-03-e3",
+      "type": "learn",
+      "symbol": "ر"
+    },
+    {
+      "id": "ar-g1-03-e4",
+      "type": "learn",
+      "symbol": "ز"
+    },
+    {
+      "id": "ar-g1-03-e5",
+      "type": "learn",
+      "symbol": "س"
+    },
+    {
+      "id": "ar-g1-03-e6",
+      "type": "identify",
+      "symbol": "ر",
+      "choices": [
+        "د",
+        "ذ",
+        "ر",
+        "ز"
+      ]
+    },
+    {
+      "id": "ar-g1-03-e7",
+      "type": "read",
+      "text": "دار"
+    },
+    {
+      "id": "ar-g1-03-e8",
+      "type": "read",
+      "text": "سالم"
+    },
+    {
+      "id": "ar-g1-03-e9",
+      "type": "write",
+      "text": "س"
+    },
+    {
+      "id": "ar-g1-03-e10",
+      "type": "write",
+      "text": "ر"
+    },
+    {
+      "id": "ar-g1-03-e11",
+      "type": "match",
+      "symbol": "ز"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "د",
+      "ذ",
+      "ر",
+      "ز",
+      "س"
+    ]
+  }
+}

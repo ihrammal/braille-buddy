@@ -1,0 +1,97 @@
+{
+  "id": "ar-g2-26",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 26,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 17",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-25"
+  ],
+  "symbols": [
+    "على",
+    "أعلى",
+    "أولى"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "على",
+      "body": "على: 1-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 141."
+    },
+    {
+      "kind": "explanation",
+      "title": "أعلى",
+      "body": "أعلى: 4 ثم 1-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 142."
+    },
+    {
+      "kind": "explanation",
+      "title": "أولى",
+      "body": "أولى: 5 ثم 1-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 143."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-26-write-1",
+      "type": "write",
+      "symbol": "على",
+      "solution": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-020",
+      "question": "اكتب خلايا الرمز المنفرد: على.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: على.",
+      "explanation": "على: 1-3-5."
+    },
+    {
+      "id": "ar-g2-26-write-2",
+      "type": "write",
+      "symbol": "أعلى",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-021",
+      "question": "اكتب خلايا الرمز المنفرد: أعلى.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أعلى.",
+      "explanation": "أعلى: 4 ثم 1-3-5."
+    },
+    {
+      "id": "ar-g2-26-write-3",
+      "type": "write",
+      "symbol": "أولى",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-022",
+      "question": "اكتب خلايا الرمز المنفرد: أولى.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أولى.",
+      "explanation": "أولى: 5 ثم 1-3-5."
+    }
+  ]
+}

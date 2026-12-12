@@ -1,0 +1,110 @@
+{
+  "id": "en-math-02",
+  "language": "en",
+  "category": "math",
+  "level": "math",
+  "order": 2,
+  "standard": "ueb",
+  "title": "Relations, brackets and comparison",
+  "objective": "Read equals, greater than, less than and brackets.",
+  "introduction": "Comparison signs and brackets are part of the same notation. They are built from dots that also appear in the four operations, so the context matters.",
+  "difficulty": 4,
+  "estimated_minutes": 12,
+  "symbols": [
+    "=",
+    "<",
+    ">",
+    "(",
+    ")"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Comparison",
+      "body": "Equals is dot 5 followed by dots 2-3-5-6. Less than is dot 4 followed by dots 1-2-6; greater than is dot 4 followed by dots 3-4-5. The prefix cell is part of the sign and must be included. Source: UEB 2024, section 11.2, printed page 181, PDF page 209."
+    },
+    {
+      "kind": "explanation",
+      "title": "Brackets",
+      "body": "An opening round bracket is dot 5 followed by dots 1-2-6; a closing round bracket is dot 5 followed by dots 3-4-5. Round brackets and comparison signs have different prefix cells. Do not omit the prefix. Source: section 7, printed page 75, PDF page 103."
+    }
+  ],
+  "examples": [
+    {
+      "print": "2 + 2 = 4"
+    },
+    {
+      "print": "3 < 7"
+    },
+    {
+      "print": "7 > 3"
+    },
+    {
+      "print": "(3 + 4) × 2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-math-02-e1",
+      "type": "learn",
+      "symbol": "="
+    },
+    {
+      "id": "en-math-02-e2",
+      "type": "learn",
+      "symbol": "<"
+    },
+    {
+      "id": "en-math-02-e3",
+      "type": "learn",
+      "symbol": ">"
+    },
+    {
+      "id": "en-math-02-e4",
+      "type": "identify",
+      "symbol": "=",
+      "choices": [
+        "=",
+        "<",
+        ">",
+        "("
+      ]
+    },
+    {
+      "id": "en-math-02-e5",
+      "type": "identify",
+      "symbol": ">",
+      "choices": [
+        "=",
+        "<",
+        ">",
+        ")"
+      ]
+    },
+    {
+      "id": "en-math-02-e6",
+      "type": "read",
+      "text": "2 + 2 = 4"
+    },
+    {
+      "id": "en-math-02-e7",
+      "type": "read",
+      "text": "(3 + 4) × 2"
+    },
+    {
+      "id": "en-math-02-e8",
+      "type": "write",
+      "text": "5 = 5",
+      "include_indicators": true
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "=",
+      "<",
+      ">",
+      "(",
+      ")"
+    ]
+  }
+}

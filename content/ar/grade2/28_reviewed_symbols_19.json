@@ -1,0 +1,214 @@
+{
+  "id": "ar-g2-28",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 28,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 19",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-27"
+  ],
+  "symbols": [
+    "تربية",
+    "لحظة",
+    "قد",
+    "أسئلة",
+    "أكبر",
+    "أحد",
+    "أسفل",
+    "أخير"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "تربية",
+      "body": "تربية: 5-6 ثم 1-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 152."
+    },
+    {
+      "kind": "explanation",
+      "title": "لحظة",
+      "body": "لحظة: 4-5-6 ثم 1-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 153."
+    },
+    {
+      "kind": "explanation",
+      "title": "قد",
+      "body": "قد: 3. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 154."
+    },
+    {
+      "kind": "explanation",
+      "title": "أسئلة",
+      "body": "أسئلة: 3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 155."
+    },
+    {
+      "kind": "explanation",
+      "title": "أكبر",
+      "body": "أكبر: 4 ثم 3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 156."
+    },
+    {
+      "kind": "explanation",
+      "title": "أحد",
+      "body": "أحد: 5 ثم 3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 157."
+    },
+    {
+      "kind": "explanation",
+      "title": "أسفل",
+      "body": "أسفل: 6 ثم 3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 158."
+    },
+    {
+      "kind": "explanation",
+      "title": "أخير",
+      "body": "أخير: 4-5 ثم 3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 27؛ المطبوعة 14؛ جدول الاختصارات، الصف الأصلي 159."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-28-write-1",
+      "type": "write",
+      "symbol": "تربية",
+      "solution": [
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-009",
+      "question": "اكتب خلايا الرمز المنفرد: تربية.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: تربية.",
+      "explanation": "تربية: 5-6 ثم 1-6."
+    },
+    {
+      "id": "ar-g2-28-write-2",
+      "type": "write",
+      "symbol": "لحظة",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-010",
+      "question": "اكتب خلايا الرمز المنفرد: لحظة.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لحظة.",
+      "explanation": "لحظة: 4-5-6 ثم 1-6."
+    },
+    {
+      "id": "ar-g2-28-write-3",
+      "type": "write",
+      "symbol": "قد",
+      "solution": [
+        [
+          3
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-011",
+      "question": "اكتب خلايا الرمز المنفرد: قد.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: قد.",
+      "explanation": "قد: 3."
+    },
+    {
+      "id": "ar-g2-28-write-4",
+      "type": "write",
+      "symbol": "أسئلة",
+      "solution": [
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-012",
+      "question": "اكتب خلايا الرمز المنفرد: أسئلة.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أسئلة.",
+      "explanation": "أسئلة: 3-4."
+    },
+    {
+      "id": "ar-g2-28-write-5",
+      "type": "write",
+      "symbol": "أكبر",
+      "solution": [
+        [
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-013",
+      "question": "اكتب خلايا الرمز المنفرد: أكبر.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أكبر.",
+      "explanation": "أكبر: 4 ثم 3-4."
+    },
+    {
+      "id": "ar-g2-28-write-6",
+      "type": "write",
+      "symbol": "أحد",
+      "solution": [
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-014",
+      "question": "اكتب خلايا الرمز المنفرد: أحد.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أحد.",
+      "explanation": "أحد: 5 ثم 3-4."
+    },
+    {
+      "id": "ar-g2-28-write-7",
+      "type": "write",
+      "symbol": "أسفل",
+      "solution": [
+        [
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-015",
+      "question": "اكتب خلايا الرمز المنفرد: أسفل.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أسفل.",
+      "explanation": "أسفل: 6 ثم 3-4."
+    },
+    {
+      "id": "ar-g2-28-write-8",
+      "type": "write",
+      "symbol": "أخير",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-008-016",
+      "question": "اكتب خلايا الرمز المنفرد: أخير.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أخير.",
+      "explanation": "أخير: 4-5 ثم 3-4."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "en-fnd-05",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 5,
+  "standard": "ueb",
+  "title": "Where to begin",
+  "objective": "Orient within a cell and along a line so a reader always knows where the next dot should be.",
+  "introduction": "Braille is read from left to right, line by line. Within the cell the top positions come first and the bottom positions last.",
+  "difficulty": 1,
+  "estimated_minutes": 6,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "Find the starting corner of a Braille line",
+    "Name the top and bottom positions of a cell"
+  ],
+  "prerequisites": ["en-fnd-02"],
+  "paired_lesson_id": "ar-fnd-05",
+  "assessment_criteria": [
+    "Begins a line at the top-left cell",
+    "Names dots 1 and 4 as the top of the cell and dots 3 and 6 as the bottom"
+  ],
+  "teacher_guidance": "Practise orientation with an empty cell on paper or display before any content is added: ask for the top-left, then the bottom-right, then the middle. Orientation mistakes vanish once the two columns and the top and bottom are anchored in touch.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The top of the line",
+      "body": "A line of Braille runs from left to right. A reader starts at the left-hand cell and sweeps across to the right, then finds the next line and begins again at the left."
+    },
+    {
+      "kind": "explanation",
+      "title": "Inside the cell",
+      "body": "Within one cell, the top positions are 1 and 4, the middle positions 2 and 5, and the bottom positions 3 and 6. A reader meets the top of the cell before its bottom, and the left column before the right."
+    },
+    {
+      "kind": "note",
+      "title": "Same order as print",
+      "body": "Reading left to right and top to bottom matches the order of printed text, so no new direction habits are needed."
+    }
+  ],
+  "examples": [
+    { "note": "A line starts at the top-left cell" },
+    { "note": "Top positions of the cell: 1 and 4" },
+    { "note": "Bottom positions of the cell: 3 and 6" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-05-e1",
+      "type": "multiple_choice",
+      "question": "In which direction is a Braille line read?",
+      "choices": ["Left to right", "Right to left", "Top to bottom", "Any order"],
+      "answer": "Left to right",
+      "explanation": "Cells are read from left to right, one cell after the other."
+    },
+    {
+      "id": "en-fnd-05-e2",
+      "type": "multiple_choice",
+      "question": "Where does a line of Braille begin?",
+      "choices": ["Top-left cell", "Top-right cell", "Bottom-left cell", "Bottom-right cell"],
+      "answer": "Top-left cell",
+      "explanation": "Reading starts at the top-left and moves right."
+    },
+    {
+      "id": "en-fnd-05-e3",
+      "type": "multiple_choice",
+      "question": "Which two dots are at the top of a cell?",
+      "choices": ["1 and 4", "1 and 2", "3 and 6", "4 and 5"],
+      "answer": "1 and 4",
+      "explanation": "The top row of the cell is dots 1 and 4."
+    },
+    {
+      "id": "en-fnd-05-e4",
+      "type": "multiple_choice",
+      "question": "Which two dots are at the bottom of a cell?",
+      "choices": ["3 and 6", "1 and 4", "2 and 5", "5 and 6"],
+      "answer": "3 and 6",
+      "explanation": "The bottom row of the cell is dots 3 and 6."
+    },
+    {
+      "id": "en-fnd-05-e5",
+      "type": "write",
+      "question": "Make the cell whose raised dots are 4 and 6.",
+      "solution": ["4-6"],
+      "explanation": "Dot 4 is the top-right position and dot 6 is the bottom-right position."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

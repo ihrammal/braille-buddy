@@ -1,0 +1,217 @@
+{
+  "id": "ar-g2-40",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 40,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 31",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-39"
+  ],
+  "symbols": [
+    "ينعكس",
+    "ينبغي",
+    "ينتشر",
+    "يندرج",
+    "وا",
+    "وأما",
+    "ية",
+    "ات"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "ينعكس",
+      "body": "ينعكس: 6 ثم 3-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 244."
+    },
+    {
+      "kind": "explanation",
+      "title": "ينبغي",
+      "body": "ينبغي: 4-5 ثم 3-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 245."
+    },
+    {
+      "kind": "explanation",
+      "title": "ينتشر",
+      "body": "ينتشر: 5-6 ثم 3-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 246."
+    },
+    {
+      "kind": "explanation",
+      "title": "يندرج",
+      "body": "يندرج: 4-5-6 ثم 3-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 247."
+    },
+    {
+      "kind": "explanation",
+      "title": "وا",
+      "body": "وا: 3-4-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 248."
+    },
+    {
+      "kind": "explanation",
+      "title": "وأما",
+      "body": "وأما: 3-4-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 249."
+    },
+    {
+      "kind": "explanation",
+      "title": "ية",
+      "body": "ية: 4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 250."
+    },
+    {
+      "kind": "explanation",
+      "title": "ات",
+      "body": "ات: 4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 251."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-40-write-1",
+      "type": "write",
+      "symbol": "ينعكس",
+      "solution": [
+        [
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-013",
+      "question": "اكتب خلايا الرمز المنفرد: ينعكس.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ينعكس.",
+      "explanation": "ينعكس: 6 ثم 3-4-6."
+    },
+    {
+      "id": "ar-g2-40-write-2",
+      "type": "write",
+      "symbol": "ينبغي",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-014",
+      "question": "اكتب خلايا الرمز المنفرد: ينبغي.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ينبغي.",
+      "explanation": "ينبغي: 4-5 ثم 3-4-6."
+    },
+    {
+      "id": "ar-g2-40-write-3",
+      "type": "write",
+      "symbol": "ينتشر",
+      "solution": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-015",
+      "question": "اكتب خلايا الرمز المنفرد: ينتشر.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ينتشر.",
+      "explanation": "ينتشر: 5-6 ثم 3-4-6."
+    },
+    {
+      "id": "ar-g2-40-write-4",
+      "type": "write",
+      "symbol": "يندرج",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-016",
+      "question": "اكتب خلايا الرمز المنفرد: يندرج.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: يندرج.",
+      "explanation": "يندرج: 4-5-6 ثم 3-4-6."
+    },
+    {
+      "id": "ar-g2-40-write-5",
+      "type": "write",
+      "symbol": "وا",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-017",
+      "question": "اكتب خلايا الرمز المنفرد: وا.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: وا.",
+      "explanation": "وا: 3-4-5-6."
+    },
+    {
+      "id": "ar-g2-40-write-6",
+      "type": "write",
+      "symbol": "وأما",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-018",
+      "question": "اكتب خلايا الرمز المنفرد: وأما.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: وأما.",
+      "explanation": "وأما: 3-4-5-6."
+    },
+    {
+      "id": "ar-g2-40-write-7",
+      "type": "write",
+      "symbol": "ية",
+      "solution": [
+        [
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-019",
+      "question": "اكتب خلايا الرمز المنفرد: ية.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ية.",
+      "explanation": "ية: 4-5."
+    },
+    {
+      "id": "ar-g2-40-write-8",
+      "type": "write",
+      "symbol": "ات",
+      "solution": [
+        [
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-020",
+      "question": "اكتب خلايا الرمز المنفرد: ات.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ات.",
+      "explanation": "ات: 4-6."
+    }
+  ]
+}

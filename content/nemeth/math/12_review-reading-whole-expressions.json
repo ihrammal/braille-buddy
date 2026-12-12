@@ -1,0 +1,611 @@
+{
+  "id": "nm-math-12",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 12,
+  "standard": "nemeth",
+  "title": "Review: reading whole expressions",
+  "objective": "Write complete expressions that combine numbers, operations, comparisons, fractions and radicals.",
+  "introduction": "This lesson brings the earlier lessons together in full examples from the rulebook.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "1 + x + y = 0",
+    "4 and 3 over 8 (mixed number)",
+    "√(x + y)",
+    "1 : 2 :: 3 : 6",
+    "4 − 3[4 − 2(6 − 3)] ÷ 3",
+    "90° + 90° = 180°"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Putting it together",
+      "body": "Each exercise is a complete example from the Nemeth Code 2022 rulebook. Write every cell, including the switch indicators and spaces."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-12-x1",
+      "type": "write",
+      "symbol": "1 + x + y = 0",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-14",
+      "question": "Write in Nemeth Code, with the switch indicators: 1 + x + y = 0",
+      "audio_text": "1 + x + y = 0",
+      "explanation": "Rulebook Example 3-14, PDF page 31: 4-5-6, 1-4-6, space, 3-4-5-6, 2, 3-4-6, 1-3-4-6, 3-4-6, 1-3-4-5-6, space, 4-6, 1-3, space, 3-4-5-6, 3-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-12-x2",
+      "type": "write",
+      "symbol": "4 and 3 over 8 (mixed number)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-8",
+      "question": "Write in Nemeth Code, with the switch indicators: 4 and 3 over 8 (mixed number)",
+      "audio_text": "4 and 3 over 8 (mixed number)",
+      "explanation": "Rulebook Example 13-8, PDF page 158: 4-5-6, 1-4-6, space, 3-4-5-6, 2-5-6, 4-5-6, 1-4-5-6, 2-5, 3-4, 2-3-6, 4-5-6, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-12-x3",
+      "type": "write",
+      "symbol": "√(x + y)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-16-2",
+      "question": "Write in Nemeth Code, with the switch indicators: √(x + y)",
+      "audio_text": "√(x + y)",
+      "explanation": "Rulebook Example 16-2, PDF page 222: 4-5-6, 1-4-6, space, 3-4-5, 1-3-4-6, 3-4-6, 1-3-4-5-6, 1-2-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-12-x4",
+      "type": "write",
+      "symbol": "1 : 2 :: 3 : 6",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-21-34",
+      "question": "Write in Nemeth Code, with the switch indicators: 1 : 2 :: 3 : 6",
+      "audio_text": "1 : 2 :: 3 : 6",
+      "explanation": "Rulebook Example 21-34, PDF page 292: 4-5-6, 1-4-6, space, 3-4-5-6, 2, space, 5, 2, space, 3-4-5-6, 2-3, space, 5-6, 2-3, space, 3-4-5-6, 2-5, space, 5, 2, space, 3-4-5-6, 2-3-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-12-x5",
+      "type": "write",
+      "symbol": "4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-19-10",
+      "question": "Write in Nemeth Code, with the switch indicators: 4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "audio_text": "4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "explanation": "Rulebook Example 19-10, PDF page 255: 4-5-6, 1-4-6, space, 3-4-5-6, 2-5-6, 3-6, 2-5, 4, 1-2-3-5-6, 2-5-6, 3-6, 2-3, 1-2-3-5-6, 2-3-5, 3-6, 2-5, 2-3-4-5-6, 4, 2-3-4-5-6, 4-6, 3-4, 2-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-12-x6",
+      "type": "write",
+      "symbol": "90° + 90° = 180°",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-23-13",
+      "question": "Write in Nemeth Code, with the switch indicators: 90° + 90° = 180°",
+      "audio_text": "90° + 90° = 180°",
+      "explanation": "Rulebook Example 23-13, PDF page 312: 4-5-6, 1-4-6, space, 3-4-5-6, 3-5, 3-5-6, 4-5, 4-6, 1-6, 5, 3-4-6, 3-5, 3-5-6, 4-5, 4-6, 1-6, space, 4-6, 1-3, space, 3-4-5-6, 2, 2-3-6, 3-5-6, 4-5, 4-6, 1-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

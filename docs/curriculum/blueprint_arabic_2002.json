@@ -1,0 +1,445 @@
+{
+  "blueprint_id": "arabic_2002_grade1",
+  "title": "Arabic Braille 2002 - Grade 1 curriculum blueprint",
+  "language": "ar",
+  "standard": "arabic_2002",
+  "created": "2026-10-09",
+  "status": "draft",
+  "summary": "76 human-reviewed provisional mappings: 45 letters/diacritics and 31 notation entries. Eleven Arabic Grade 1 development lessons are available.",
+  "documented_sources": {
+    "arabic_braille_2002_reference": "Supplied scan inspected visually; adoption conference identified. Alphabet and diacritics individually approved/corrected by Iman; printing year remains unresolved.",
+    "braille_brain_ueb_foundation": "Used ONLY for the language-neutral foundational stage (cell, dot numbering, reading and writing technique). It says nothing about how Arabic maps letters to cells."
+  },
+  "evidence_gaps": [
+    "Manual NVDA, JAWS and refreshable Braille-display validation remains outstanding.",
+    "Unreviewed quotation variants, technical mappings and contractions require their own evidence and decisions.",
+    "Printing year of the supplied Arabic scan remains unconfirmed; reviewed mappings are provisional development material."
+  ],
+  "progression": [
+    {
+      "order": 1,
+      "stage": "foundational",
+      "stage_label": "خلية برايل (the cell)",
+      "concept": "Teach the six-dot cell, its numbering, orientation and reading/writing technique in Arabic, claiming no Arabic mapping.",
+      "lessons": [
+        {
+          "lesson_id": "ar-fnd-01",
+          "topic": "مرحباً ببرايل"
+        },
+        {
+          "lesson_id": "ar-fnd-02",
+          "topic": "خلية برايل"
+        },
+        {
+          "lesson_id": "ar-fnd-03",
+          "topic": "أسماء النقاط الست"
+        },
+        {
+          "lesson_id": "ar-fnd-04",
+          "topic": "وصف الخلية بنقاطها"
+        },
+        {
+          "lesson_id": "ar-fnd-05",
+          "topic": "من أين نبدأ"
+        },
+        {
+          "lesson_id": "ar-fnd-06",
+          "topic": "القراءة بالأصابع"
+        },
+        {
+          "lesson_id": "ar-fnd-07",
+          "topic": "كتابة برايل"
+        },
+        {
+          "lesson_id": "ar-fnd-08",
+          "topic": "القراءة المنتظمة"
+        },
+        {
+          "lesson_id": "ar-fnd-09",
+          "topic": "جاهز للحروف"
+        }
+      ],
+      "note": "Shipped as draft_foundational lessons translated to Arabic. Sourced from the cell-technique stage of the UEB Foundation workbook; no Arabic curriculum source is machine-readable to cite instead."
+    },
+    {
+      "order": 2,
+      "stage": "mapping_dependent",
+      "stage_label": "المستوى الأول: الأحرف (grade 1 letters)",
+      "blocked_until": "verification",
+      "note": "The planned individual lessons remain a roadmap. Current grouped lessons cover the approved alphabet mappings; see shipped_reviewed_lessons.",
+      "lessons": [
+        {
+          "lesson_id": "ar-g1-letter-alef",
+          "title": "ألف",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-000-ا",
+              "symbol": "ا"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-baa",
+          "title": "باء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-001-ب",
+              "symbol": "ب"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-taa",
+          "title": "تاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-002-ت",
+              "symbol": "ت"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-thaa",
+          "title": "ثاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-003-ث",
+              "symbol": "ث"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-jeem",
+          "title": "جيم",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-004-ج",
+              "symbol": "ج"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-haa",
+          "title": "حاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-005-ح",
+              "symbol": "ح"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-khaa",
+          "title": "خاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-006-خ",
+              "symbol": "خ"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-dal",
+          "title": "دال",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-007-د",
+              "symbol": "د"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-raa",
+          "title": "راء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-008-ر",
+              "symbol": "ر"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-zaay",
+          "title": "زاي",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-009-ز",
+              "symbol": "ز"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-seen",
+          "title": "سين",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-010-س",
+              "symbol": "س"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-sheen",
+          "title": "شين",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-011-ش",
+              "symbol": "ش"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-saad",
+          "title": "صاد",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-012-ص",
+              "symbol": "ص"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-daad",
+          "title": "ضاد",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-013-ض",
+              "symbol": "ض"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-taa2",
+          "title": "طاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-014-ط",
+              "symbol": "ط"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-thaa2",
+          "title": "ظاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-015-ظ",
+              "symbol": "ظ"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-ayn",
+          "title": "عين",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-016-ع",
+              "symbol": "ع"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-ghayn",
+          "title": "غين",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-017-غ",
+              "symbol": "غ"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-faa",
+          "title": "فاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-018-ف",
+              "symbol": "ف"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-qaaf",
+          "title": "قاف",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-019-ق",
+              "symbol": "ق"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-kaaf",
+          "title": "كاف",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-020-ك",
+              "symbol": "ك"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-laam",
+          "title": "لام",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-021-ل",
+              "symbol": "ل"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-meem",
+          "title": "ميم",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-022-م",
+              "symbol": "م"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-noon",
+          "title": "نون",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-023-ن",
+              "symbol": "ن"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-haa2",
+          "title": "هاء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-024-ه",
+              "symbol": "ه"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-waw",
+          "title": "واو",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-025-و",
+              "symbol": "و"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-yaa",
+          "title": "ياء",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-027-ي",
+              "symbol": "ي"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-lamalef",
+          "title": "لام ألف",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-028-لا",
+              "symbol": "لا"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-thaal",
+          "title": "ذال",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-029-ذ",
+              "symbol": "ذ"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-taa-marbuta",
+          "title": "تاء مربوطة",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-030-ة",
+              "symbol": "ة"
+            }
+          ]
+        },
+        {
+          "lesson_id": "ar-g1-letter-hamza-alef",
+          "title": "ألف بهمزة",
+          "required_mappings": [
+            {
+              "standard": "arabic_2002",
+              "entry_id": "letters-031-إ",
+              "symbol": "إ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "stage": "mapping_dependent",
+      "stage_label": "المستوى الأول: أرقام وترقيم (grade 1 numbers and punctuation)",
+      "blocked_until": "verification",
+      "note": "Numbers and punctuation approved by Iman on 2026-10-14 are taught in ar-g1-06 and ar-g1-07 as development lessons.",
+      "lessons": []
+    },
+    {
+      "order": 4,
+      "stage": "official",
+      "stage_label": "جاهزية رسمية (official readiness)",
+      "blocked_until": "verification",
+      "note": "A lesson becomes OFFICIAL only when every row in its required_mappings is VERIFIED against the 2002 reference and release_class is promoted. Today the verified count is 0, so every mapping-dependent lesson above is blocked.",
+      "lessons": []
+    }
+  ],
+  "updated": "2026-10-14",
+  "shipped_reviewed_lessons": [
+    "ar-g1-01",
+    "ar-g1-02",
+    "ar-g1-03",
+    "ar-g1-04",
+    "ar-g1-05",
+    "ar-g1-06",
+    "ar-g1-07",
+    "ar-g1-08",
+    "ar-g1-09",
+    "ar-g1-10",
+    "ar-g1-11"
+  ]
+}

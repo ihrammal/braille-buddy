@@ -1,0 +1,2791 @@
+{
+  "source_id": "ueb_rules_2024",
+  "records": [
+    {
+      "entry_id": "numbers-000-1",
+      "table": "numbers",
+      "symbol": "1",
+      "previous_braille": "⠁",
+      "candidate_braille": "⠁",
+      "candidate_cells": [
+        [
+          1
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-001-2",
+      "table": "numbers",
+      "symbol": "2",
+      "previous_braille": "⠃",
+      "candidate_braille": "⠃",
+      "candidate_cells": [
+        [
+          1,
+          2
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-002-3",
+      "table": "numbers",
+      "symbol": "3",
+      "previous_braille": "⠉",
+      "candidate_braille": "⠉",
+      "candidate_cells": [
+        [
+          1,
+          4
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-003-4",
+      "table": "numbers",
+      "symbol": "4",
+      "previous_braille": "⠙",
+      "candidate_braille": "⠙",
+      "candidate_cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-004-5",
+      "table": "numbers",
+      "symbol": "5",
+      "previous_braille": "⠑",
+      "candidate_braille": "⠑",
+      "candidate_cells": [
+        [
+          1,
+          5
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-005-6",
+      "table": "numbers",
+      "symbol": "6",
+      "previous_braille": "⠋",
+      "candidate_braille": "⠋",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-006-7",
+      "table": "numbers",
+      "symbol": "7",
+      "previous_braille": "⠛",
+      "candidate_braille": "⠛",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-007-8",
+      "table": "numbers",
+      "symbol": "8",
+      "previous_braille": "⠓",
+      "candidate_braille": "⠓",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-008-9",
+      "table": "numbers",
+      "symbol": "9",
+      "previous_braille": "⠊",
+      "candidate_braille": "⠊",
+      "candidate_cells": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "numbers-009-0",
+      "table": "numbers",
+      "symbol": "0",
+      "previous_braille": "⠚",
+      "candidate_braille": "⠚",
+      "candidate_cells": [
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6.1 digits in numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-000-.",
+      "table": "punctuation",
+      "symbol": ".",
+      "previous_braille": "⠲",
+      "candidate_braille": "⠲",
+      "candidate_cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-001-,",
+      "table": "punctuation",
+      "symbol": ",",
+      "previous_braille": "⠂",
+      "candidate_braille": "⠂",
+      "candidate_cells": [
+        [
+          2
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-002-;",
+      "table": "punctuation",
+      "symbol": ";",
+      "previous_braille": "⠆",
+      "candidate_braille": "⠆",
+      "candidate_cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-003-:",
+      "table": "punctuation",
+      "symbol": ":",
+      "previous_braille": "⠒",
+      "candidate_braille": "⠒",
+      "candidate_cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-004-!",
+      "table": "punctuation",
+      "symbol": "!",
+      "previous_braille": "⠖",
+      "candidate_braille": "⠖",
+      "candidate_cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-005-?",
+      "table": "punctuation",
+      "symbol": "?",
+      "previous_braille": "⠦",
+      "candidate_braille": "⠦",
+      "candidate_cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.5",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-006-'",
+      "table": "punctuation",
+      "symbol": "'",
+      "previous_braille": "⠄",
+      "candidate_braille": "⠄",
+      "candidate_cells": [
+        [
+          3
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.6",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-007--",
+      "table": "punctuation",
+      "symbol": "-",
+      "previous_braille": "⠤",
+      "candidate_braille": "⠤",
+      "candidate_cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-008-(",
+      "table": "punctuation",
+      "symbol": "(",
+      "previous_braille": "⠐⠣",
+      "candidate_braille": "⠐⠣",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-009-)",
+      "table": "punctuation",
+      "symbol": ")",
+      "previous_braille": "⠐⠜",
+      "candidate_braille": "⠐⠜",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-012-*",
+      "table": "punctuation",
+      "symbol": "*",
+      "previous_braille": "⠐⠔",
+      "candidate_braille": "⠐⠔",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.3",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-013-&",
+      "table": "punctuation",
+      "symbol": "&",
+      "previous_braille": "⠈⠯",
+      "candidate_braille": "⠈⠯",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_page": 49,
+      "source_section": "3.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-014-@",
+      "table": "punctuation",
+      "symbol": "@",
+      "previous_braille": "⠈⠁",
+      "candidate_braille": "⠈⠁",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 49,
+      "source_section": "3.7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-015-$",
+      "table": "punctuation",
+      "symbol": "$",
+      "previous_braille": "⠈⠎",
+      "candidate_braille": "⠈⠎",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_page": 49,
+      "source_section": "3.10",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-016-%",
+      "table": "punctuation",
+      "symbol": "%",
+      "previous_braille": "⠨⠴",
+      "candidate_braille": "⠨⠴",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.21",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-017-/",
+      "table": "punctuation",
+      "symbol": "/",
+      "previous_braille": "⠸⠌",
+      "candidate_braille": "⠸⠌",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.4",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-018-+",
+      "table": "punctuation",
+      "symbol": "+",
+      "previous_braille": "⠐⠖",
+      "candidate_braille": "⠐⠖",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-019-=",
+      "table": "punctuation",
+      "symbol": "=",
+      "previous_braille": "⠐⠶",
+      "candidate_braille": "⠐⠶",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-020-#",
+      "table": "punctuation",
+      "symbol": "#",
+      "previous_braille": "⠸⠹",
+      "candidate_braille": "⠸⠹",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.19",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-021-<",
+      "table": "punctuation",
+      "symbol": "<",
+      "previous_braille": "⠈⠣",
+      "candidate_braille": "⠈⠣",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-022->",
+      "table": "punctuation",
+      "symbol": ">",
+      "previous_braille": "⠈⠜",
+      "candidate_braille": "⠈⠜",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-023-_",
+      "table": "punctuation",
+      "symbol": "_",
+      "previous_braille": "⠨⠤",
+      "candidate_braille": "⠨⠤",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 104,
+      "source_section": "7.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-024-|",
+      "table": "punctuation",
+      "symbol": "|",
+      "previous_braille": "⠸⠳",
+      "candidate_braille": "⠸⠳",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ],
+      "source_page": 345,
+      "source_section": "Appendix 3 vertical bar",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-025-~",
+      "table": "punctuation",
+      "symbol": "~",
+      "previous_braille": "⠈⠔",
+      "candidate_braille": "⠈⠔",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.25",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-026-\\",
+      "table": "punctuation",
+      "symbol": "\\",
+      "previous_braille": "⠸⠡",
+      "candidate_braille": "⠸⠡",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-027-[",
+      "table": "punctuation",
+      "symbol": "[",
+      "previous_braille": "⠨⠣",
+      "candidate_braille": "⠨⠣",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-028-]",
+      "table": "punctuation",
+      "symbol": "]",
+      "previous_braille": "⠨⠜",
+      "candidate_braille": "⠨⠜",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-029-{",
+      "table": "punctuation",
+      "symbol": "{",
+      "previous_braille": "⠸⠣",
+      "candidate_braille": "⠸⠣",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-030-}",
+      "table": "punctuation",
+      "symbol": "}",
+      "previous_braille": "⠸⠜",
+      "candidate_braille": "⠸⠜",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "punctuation-031-^",
+      "table": "punctuation",
+      "symbol": "^",
+      "previous_braille": "⠈⠢",
+      "candidate_braille": "⠈⠢",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.6 caret, not a superscript indicator",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-000-+",
+      "table": "math",
+      "symbol": "+",
+      "previous_braille": "⠐⠖",
+      "candidate_braille": "⠐⠖",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-001-−",
+      "table": "math",
+      "symbol": "−",
+      "previous_braille": "⠐⠤",
+      "candidate_braille": "⠐⠤",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-002-×",
+      "table": "math",
+      "symbol": "×",
+      "previous_braille": "⠐⠦",
+      "candidate_braille": "⠐⠦",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-003-÷",
+      "table": "math",
+      "symbol": "÷",
+      "previous_braille": "⠐⠌",
+      "candidate_braille": "⠐⠌",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-004-=",
+      "table": "math",
+      "symbol": "=",
+      "previous_braille": "⠐⠶",
+      "candidate_braille": "⠐⠶",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-005-<",
+      "table": "math",
+      "symbol": "<",
+      "previous_braille": "⠈⠣",
+      "candidate_braille": "⠈⠣",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-006->",
+      "table": "math",
+      "symbol": ">",
+      "previous_braille": "⠈⠜",
+      "candidate_braille": "⠈⠜",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-007-≤",
+      "table": "math",
+      "symbol": "≤",
+      "previous_braille": "⠸⠈⠣",
+      "candidate_braille": "⠸⠈⠣",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 347,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-008-≥",
+      "table": "math",
+      "symbol": "≥",
+      "previous_braille": "⠸⠈⠜",
+      "candidate_braille": "⠸⠈⠜",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 347,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-009-±",
+      "table": "math",
+      "symbol": "±",
+      "previous_braille": "⠸⠖",
+      "candidate_braille": "⠸⠖",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_page": 345,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-010-(",
+      "table": "math",
+      "symbol": "(",
+      "previous_braille": "⠐⠣",
+      "candidate_braille": "⠐⠣",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-011-)",
+      "table": "math",
+      "symbol": ")",
+      "previous_braille": "⠐⠜",
+      "candidate_braille": "⠐⠜",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7.1",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-012-.",
+      "table": "math",
+      "symbol": ".",
+      "previous_braille": "⠲",
+      "candidate_braille": "⠲",
+      "candidate_cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-013-%",
+      "table": "math",
+      "symbol": "%",
+      "previous_braille": "⠨⠴",
+      "candidate_braille": "⠨⠴",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.21",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-014-:",
+      "table": "math",
+      "symbol": ":",
+      "previous_braille": "⠒",
+      "candidate_braille": "⠒",
+      "candidate_cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "source_page": 103,
+      "source_section": "7",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-015-√",
+      "table": "math",
+      "symbol": "√",
+      "previous_braille": "⠩",
+      "candidate_braille": "⠩",
+      "candidate_cells": [
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "source_page": 214,
+      "source_section": "11.5 opening radical; must be paired with closing radical",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-017-^",
+      "table": "math",
+      "symbol": "^",
+      "previous_braille": "⠈⠢",
+      "candidate_braille": "⠈⠢",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "source_page": 50,
+      "source_section": "3.6 caret, not a superscript indicator",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-018-_",
+      "table": "math",
+      "symbol": "_",
+      "previous_braille": "⠨⠤",
+      "candidate_braille": "⠨⠤",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 104,
+      "source_section": "7.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-019-−",
+      "table": "math",
+      "symbol": "−",
+      "previous_braille": "⠐⠤",
+      "candidate_braille": "⠐⠤",
+      "candidate_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 209,
+      "source_section": "11.2",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-020-∧",
+      "table": "math",
+      "symbol": "∧",
+      "previous_braille": "⠈⠦",
+      "candidate_braille": "⠈⠦",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_page": 335,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-021-∨",
+      "table": "math",
+      "symbol": "∨",
+      "previous_braille": "⠈⠖",
+      "candidate_braille": "⠈⠖",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_page": 335,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-022-∂",
+      "table": "math",
+      "symbol": "∂",
+      "previous_braille": "⠈⠙",
+      "candidate_braille": "⠈⠙",
+      "candidate_cells": [
+        [
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_page": 333,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-023-∫",
+      "table": "math",
+      "symbol": "∫",
+      "previous_braille": "⠮",
+      "candidate_braille": "⠮",
+      "candidate_cells": [
+        [
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_page": 324,
+      "source_section": "Appendix 3 integral; grade 1 mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-024-∞",
+      "table": "math",
+      "symbol": "∞",
+      "previous_braille": "⠼⠿",
+      "candidate_braille": "⠼⠿",
+      "candidate_cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 332,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-025-∈",
+      "table": "math",
+      "symbol": "∈",
+      "previous_braille": "⠘⠑",
+      "candidate_braille": "⠘⠑",
+      "candidate_cells": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source_page": 338,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-027-∠",
+      "table": "math",
+      "symbol": "∠",
+      "previous_braille": "⠸⠪",
+      "candidate_braille": "⠸⠪",
+      "candidate_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "source_page": 345,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-028-∥",
+      "table": "math",
+      "symbol": "∥",
+      "previous_braille": "⠼⠇",
+      "candidate_braille": "⠼⠇",
+      "candidate_cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_page": 332,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-029-⟂",
+      "table": "math",
+      "symbol": "⟂",
+      "previous_braille": "⠼⠤",
+      "candidate_braille": "⠼⠤",
+      "candidate_cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_page": 332,
+      "source_section": "Appendix 3 symbols list",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-030-△",
+      "table": "math",
+      "symbol": "△",
+      "previous_braille": "⠫⠼⠉",
+      "candidate_braille": "⠫⠼⠉",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "source_page": 216,
+      "source_section": "11.7 regular triangle; shape mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "math-031-○",
+      "table": "math",
+      "symbol": "○",
+      "previous_braille": "⠫⠿",
+      "candidate_braille": "⠫⠿",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 216,
+      "source_section": "11.7 circle; shape mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-000-m",
+      "table": "science",
+      "symbol": "m",
+      "previous_braille": "⠍",
+      "candidate_braille": "⠍",
+      "candidate_cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-001-km",
+      "table": "science",
+      "symbol": "km",
+      "previous_braille": "⠅⠍",
+      "candidate_braille": "⠅⠍",
+      "candidate_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-002-cm",
+      "table": "science",
+      "symbol": "cm",
+      "previous_braille": "⠉⠍",
+      "candidate_braille": "⠉⠍",
+      "candidate_cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-003-mm",
+      "table": "science",
+      "symbol": "mm",
+      "previous_braille": "⠍⠍",
+      "candidate_braille": "⠍⠍",
+      "candidate_cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-004-kg",
+      "table": "science",
+      "symbol": "kg",
+      "previous_braille": "⠅⠛",
+      "candidate_braille": "⠅⠛",
+      "candidate_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-005-g",
+      "table": "science",
+      "symbol": "g",
+      "previous_braille": "⠛",
+      "candidate_braille": "⠛",
+      "candidate_cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-006-s",
+      "table": "science",
+      "symbol": "s",
+      "previous_braille": "⠎",
+      "candidate_braille": "⠎",
+      "candidate_cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-007-A",
+      "table": "science",
+      "symbol": "A",
+      "previous_braille": "⠠⠁",
+      "candidate_braille": "⠠⠁",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-008-V",
+      "table": "science",
+      "symbol": "V",
+      "previous_braille": "⠠⠧",
+      "candidate_braille": "⠠⠧",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-009-W",
+      "table": "science",
+      "symbol": "W",
+      "previous_braille": "⠠⠺",
+      "candidate_braille": "⠠⠺",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-010-J",
+      "table": "science",
+      "symbol": "J",
+      "previous_braille": "⠠⠚",
+      "candidate_braille": "⠠⠚",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-011-N",
+      "table": "science",
+      "symbol": "N",
+      "previous_braille": "⠠⠝",
+      "candidate_braille": "⠠⠝",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-012-K",
+      "table": "science",
+      "symbol": "K",
+      "previous_braille": "⠠⠅",
+      "candidate_braille": "⠠⠅",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source_page": 73,
+      "source_section": "4.1 letters; section 8 capitals; ordinary unit abbreviations",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-013-α",
+      "table": "science",
+      "symbol": "α",
+      "previous_braille": "⠨⠁",
+      "candidate_braille": "⠨⠁",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-014-β",
+      "table": "science",
+      "symbol": "β",
+      "previous_braille": "⠨⠃",
+      "candidate_braille": "⠨⠃",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-015-γ",
+      "table": "science",
+      "symbol": "γ",
+      "previous_braille": "⠨⠛",
+      "candidate_braille": "⠨⠛",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-016-δ",
+      "table": "science",
+      "symbol": "δ",
+      "previous_braille": "⠨⠙",
+      "candidate_braille": "⠨⠙",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-017-λ",
+      "table": "science",
+      "symbol": "λ",
+      "previous_braille": "⠨⠇",
+      "candidate_braille": "⠨⠇",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-018-μ",
+      "table": "science",
+      "symbol": "μ",
+      "previous_braille": "⠨⠍",
+      "candidate_braille": "⠨⠍",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-019-π",
+      "table": "science",
+      "symbol": "π",
+      "previous_braille": "⠨⠏",
+      "candidate_braille": "⠨⠏",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_page": 80,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-020-σ",
+      "table": "science",
+      "symbol": "σ",
+      "previous_braille": "⠨⠎",
+      "candidate_braille": "⠨⠎",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_page": 81,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-021-φ",
+      "table": "science",
+      "symbol": "φ",
+      "previous_braille": "⠨⠋",
+      "candidate_braille": "⠨⠋",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_page": 81,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-022-ω",
+      "table": "science",
+      "symbol": "ω",
+      "previous_braille": "⠨⠺",
+      "candidate_braille": "⠨⠺",
+      "candidate_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 81,
+      "source_section": "4.5 Greek letters",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-023-H",
+      "table": "science",
+      "symbol": "H",
+      "previous_braille": "⠠⠓",
+      "candidate_braille": "⠠⠓",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-024-O",
+      "table": "science",
+      "symbol": "O",
+      "previous_braille": "⠠⠕",
+      "candidate_braille": "⠠⠕",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-025-C",
+      "table": "science",
+      "symbol": "C",
+      "previous_braille": "⠠⠉",
+      "candidate_braille": "⠠⠉",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-026-N",
+      "table": "science",
+      "symbol": "N",
+      "previous_braille": "⠠⠝",
+      "candidate_braille": "⠠⠝",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-027-Na",
+      "table": "science",
+      "symbol": "Na",
+      "previous_braille": "⠠⠝⠁",
+      "candidate_braille": "⠠⠝⠁",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-028-Cl",
+      "table": "science",
+      "symbol": "Cl",
+      "previous_braille": "⠠⠉⠇",
+      "candidate_braille": "⠠⠉⠇",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemical elements",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-029-H₂O",
+      "table": "science",
+      "symbol": "H₂O",
+      "previous_braille": "⠠⠓⠰⠢⠼⠃⠠⠕",
+      "candidate_braille": "⠠⠓⠰⠢⠼⠃⠠⠕",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemistry; 11.4 subscripts",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-030-CO₂",
+      "table": "science",
+      "symbol": "CO₂",
+      "previous_braille": "⠠⠉⠠⠕⠰⠢⠼⠃",
+      "candidate_braille": "⠠⠉⠠⠕⠰⠢⠼⠃",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_page": 218,
+      "source_section": "11.9.1 chemistry; 11.4 subscripts",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-031-₀",
+      "table": "science",
+      "symbol": "₀",
+      "previous_braille": "⠰⠢⠼⠚",
+      "candidate_braille": "⠰⠢⠼⠚",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-032-₁",
+      "table": "science",
+      "symbol": "₁",
+      "previous_braille": "⠰⠢⠼⠁",
+      "candidate_braille": "⠰⠢⠼⠁",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-033-₂",
+      "table": "science",
+      "symbol": "₂",
+      "previous_braille": "⠰⠢⠼⠃",
+      "candidate_braille": "⠰⠢⠼⠃",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-034-₃",
+      "table": "science",
+      "symbol": "₃",
+      "previous_braille": "⠰⠢⠼⠉",
+      "candidate_braille": "⠰⠢⠼⠉",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-035-₄",
+      "table": "science",
+      "symbol": "₄",
+      "previous_braille": "⠰⠢⠼⠙",
+      "candidate_braille": "⠰⠢⠼⠙",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-036-₅",
+      "table": "science",
+      "symbol": "₅",
+      "previous_braille": "⠰⠢⠼⠑",
+      "candidate_braille": "⠰⠢⠼⠑",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-037-₆",
+      "table": "science",
+      "symbol": "₆",
+      "previous_braille": "⠰⠢⠼⠋",
+      "candidate_braille": "⠰⠢⠼⠋",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-038-₇",
+      "table": "science",
+      "symbol": "₇",
+      "previous_braille": "⠰⠢⠼⠛",
+      "candidate_braille": "⠰⠢⠼⠛",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-039-₈",
+      "table": "science",
+      "symbol": "₈",
+      "previous_braille": "⠰⠢⠼⠓",
+      "candidate_braille": "⠰⠢⠼⠓",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-040-₉",
+      "table": "science",
+      "symbol": "₉",
+      "previous_braille": "⠰⠢⠼⠊",
+      "candidate_braille": "⠰⠢⠼⠊",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated subscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-0",
+      "table": "science",
+      "symbol": "⁰",
+      "previous_braille": "⠰⠔⠼⠚",
+      "candidate_braille": "⠰⠔⠼⠚",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-1",
+      "table": "science",
+      "symbol": "¹",
+      "previous_braille": "⠰⠔⠼⠁",
+      "candidate_braille": "⠰⠔⠼⠁",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-2",
+      "table": "science",
+      "symbol": "²",
+      "previous_braille": "⠰⠔⠼⠃",
+      "candidate_braille": "⠰⠔⠼⠃",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-3",
+      "table": "science",
+      "symbol": "³",
+      "previous_braille": "⠰⠔⠼⠉",
+      "candidate_braille": "⠰⠔⠼⠉",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-4",
+      "table": "science",
+      "symbol": "⁴",
+      "previous_braille": "⠰⠔⠼⠙",
+      "candidate_braille": "⠰⠔⠼⠙",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-5",
+      "table": "science",
+      "symbol": "⁵",
+      "previous_braille": "⠰⠔⠼⠑",
+      "candidate_braille": "⠰⠔⠼⠑",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-6",
+      "table": "science",
+      "symbol": "⁶",
+      "previous_braille": "⠰⠔⠼⠋",
+      "candidate_braille": "⠰⠔⠼⠋",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-7",
+      "table": "science",
+      "symbol": "⁷",
+      "previous_braille": "⠰⠔⠼⠛",
+      "candidate_braille": "⠰⠔⠼⠛",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-8",
+      "table": "science",
+      "symbol": "⁸",
+      "previous_braille": "⠰⠔⠼⠓",
+      "candidate_braille": "⠰⠔⠼⠓",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "science-superscript-9",
+      "table": "science",
+      "symbol": "⁹",
+      "previous_braille": "⠰⠔⠼⠊",
+      "candidate_braille": "⠰⠔⠼⠊",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "source_page": 213,
+      "source_section": "11.4.2 isolated superscript number",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-000-capital",
+      "table": "indicators",
+      "symbol": "capital",
+      "candidate_braille": "⠠",
+      "candidate_cells": [
+        [
+          6
+        ]
+      ],
+      "source_page": 117,
+      "source_section": "8.3.1 capital letter prefix",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-001-capital_word",
+      "table": "indicators",
+      "symbol": "capital_word",
+      "candidate_braille": "⠠⠠",
+      "candidate_cells": [
+        [
+          6
+        ],
+        [
+          6
+        ]
+      ],
+      "source_page": 117,
+      "source_section": "8 capitals word indicator",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-002-letter",
+      "table": "indicators",
+      "symbol": "letter",
+      "candidate_braille": "⠰",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ]
+      ],
+      "source_page": 85,
+      "source_section": "5.2 grade 1 symbol indicator; letter disambiguation",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-003-number",
+      "table": "indicators",
+      "symbol": "number",
+      "candidate_braille": "⠼",
+      "candidate_cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_page": 93,
+      "source_section": "6 numeric mode",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-004-grade1_symbol",
+      "table": "indicators",
+      "symbol": "grade1_symbol",
+      "candidate_braille": "⠰",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ]
+      ],
+      "source_page": 85,
+      "source_section": "5.2 grade 1 symbol indicator",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-005-grade1_passage",
+      "table": "indicators",
+      "symbol": "grade1_passage",
+      "candidate_braille": "⠰⠰⠰",
+      "candidate_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "source_page": 85,
+      "source_section": "5 grade 1 passage indicator",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    },
+    {
+      "entry_id": "indicators-radical-end",
+      "table": "indicators",
+      "symbol": "radical_end",
+      "candidate_braille": "⠬",
+      "candidate_cells": [
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_page": 214,
+      "source_section": "11.5 closing radical",
+      "review_status": "AWAITING_HUMAN_REVIEW"
+    }
+  ]
+}

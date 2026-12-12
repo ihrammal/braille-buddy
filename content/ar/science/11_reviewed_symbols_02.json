@@ -1,0 +1,241 @@
+{
+  "id": "ar-sci-11",
+  "language": "ar",
+  "category": "science",
+  "level": "science",
+  "order": 11,
+  "standard": "arabic_2002",
+  "title": "رموز العناصر الكيميائية — 2",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم رمز كل عنصر منفردًا، بما فيه خلية التمييز في بدايته. الصيغ الكيميائية والأيونات تحتاج دروسًا مستقلة.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-sci-10"
+  ],
+  "symbols": [
+    "بورون — B",
+    "باريوم — Ba",
+    "بريليوم — Be",
+    "بزموت — Bi",
+    "بركليوم — Bk",
+    "بروم — Br",
+    "كربون — C",
+    "كالسيوم — Ca"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "بورون — B",
+      "body": "بورون — B: 6 ثم 1-2. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 9."
+    },
+    {
+      "kind": "explanation",
+      "title": "باريوم — Ba",
+      "body": "باريوم — Ba: 5 ثم 1-2 ثم 1. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 10."
+    },
+    {
+      "kind": "explanation",
+      "title": "بريليوم — Be",
+      "body": "بريليوم — Be: 5 ثم 1-2 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 11."
+    },
+    {
+      "kind": "explanation",
+      "title": "بزموت — Bi",
+      "body": "بزموت — Bi: 5 ثم 1-2 ثم 2-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 12."
+    },
+    {
+      "kind": "explanation",
+      "title": "بركليوم — Bk",
+      "body": "بركليوم — Bk: 5 ثم 1-2 ثم 1-3. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 13."
+    },
+    {
+      "kind": "explanation",
+      "title": "بروم — Br",
+      "body": "بروم — Br: 5 ثم 1-2 ثم 1-2-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 14."
+    },
+    {
+      "kind": "explanation",
+      "title": "كربون — C",
+      "body": "كربون — C: 6 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 15."
+    },
+    {
+      "kind": "explanation",
+      "title": "كالسيوم — Ca",
+      "body": "كالسيوم — Ca: 5 ثم 1-4 ثم 1. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 16."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-sci-11-write-1",
+      "type": "write",
+      "symbol": "بورون — B",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-009",
+      "question": "اكتب خلايا الرمز المنفرد: بورون — B.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بورون — B.",
+      "explanation": "بورون — B: 6 ثم 1-2."
+    },
+    {
+      "id": "ar-sci-11-write-2",
+      "type": "write",
+      "symbol": "باريوم — Ba",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-010",
+      "question": "اكتب خلايا الرمز المنفرد: باريوم — Ba.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: باريوم — Ba.",
+      "explanation": "باريوم — Ba: 5 ثم 1-2 ثم 1."
+    },
+    {
+      "id": "ar-sci-11-write-3",
+      "type": "write",
+      "symbol": "بريليوم — Be",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-011",
+      "question": "اكتب خلايا الرمز المنفرد: بريليوم — Be.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بريليوم — Be.",
+      "explanation": "بريليوم — Be: 5 ثم 1-2 ثم 1-5."
+    },
+    {
+      "id": "ar-sci-11-write-4",
+      "type": "write",
+      "symbol": "بزموت — Bi",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-012",
+      "question": "اكتب خلايا الرمز المنفرد: بزموت — Bi.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بزموت — Bi.",
+      "explanation": "بزموت — Bi: 5 ثم 1-2 ثم 2-4."
+    },
+    {
+      "id": "ar-sci-11-write-5",
+      "type": "write",
+      "symbol": "بركليوم — Bk",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-013",
+      "question": "اكتب خلايا الرمز المنفرد: بركليوم — Bk.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بركليوم — Bk.",
+      "explanation": "بركليوم — Bk: 5 ثم 1-2 ثم 1-3."
+    },
+    {
+      "id": "ar-sci-11-write-6",
+      "type": "write",
+      "symbol": "بروم — Br",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-014",
+      "question": "اكتب خلايا الرمز المنفرد: بروم — Br.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بروم — Br.",
+      "explanation": "بروم — Br: 5 ثم 1-2 ثم 1-2-3-5."
+    },
+    {
+      "id": "ar-sci-11-write-7",
+      "type": "write",
+      "symbol": "كربون — C",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-015",
+      "question": "اكتب خلايا الرمز المنفرد: كربون — C.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: كربون — C.",
+      "explanation": "كربون — C: 6 ثم 1-4."
+    },
+    {
+      "id": "ar-sci-11-write-8",
+      "type": "write",
+      "symbol": "كالسيوم — Ca",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-016",
+      "question": "اكتب خلايا الرمز المنفرد: كالسيوم — Ca.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: كالسيوم — Ca.",
+      "explanation": "كالسيوم — Ca: 5 ثم 1-4 ثم 1."
+    }
+  ]
+}

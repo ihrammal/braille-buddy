@@ -1,0 +1,2006 @@
+{
+  "table": "math",
+  "language": "en",
+  "level": "math",
+  "category": "math",
+  "verification": "provisional",
+  "notes": "UEB technical (mathematical) notation.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "math-000-+",
+      "symbol": "+",
+      "braille_unicode": "⠐⠖",
+      "dot_numbers": [
+        5,
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "plus, addition of",
+      "language": "en",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-001-−",
+      "symbol": "−",
+      "braille_unicode": "⠐⠤",
+      "dot_numbers": [
+        5,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "minus, subtraction of, dash",
+      "language": "en",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-002-×",
+      "symbol": "×",
+      "braille_unicode": "⠐⠦",
+      "dot_numbers": [
+        5,
+        2,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "name": "times, multiplication of",
+      "language": "en",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-003-÷",
+      "symbol": "÷",
+      "braille_unicode": "⠐⠌",
+      "dot_numbers": [
+        5,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "name": "divided by, division of",
+      "language": "en",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-004-=",
+      "symbol": "=",
+      "braille_unicode": "⠐⠶",
+      "dot_numbers": [
+        5,
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "equals, equal to, as",
+      "language": "en",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "Dots 2-3-4-5-6. Provisional: the same cell is the groupsign for \"with\" in text, so this reading only applies inside a maths expression.",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-005-<",
+      "symbol": "<",
+      "braille_unicode": "⠈⠣",
+      "dot_numbers": [
+        4,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "less than",
+      "language": "en",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-006->",
+      "symbol": ">",
+      "braille_unicode": "⠈⠜",
+      "dot_numbers": [
+        4,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "greater than",
+      "language": "en",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-007-≤",
+      "symbol": "≤",
+      "braille_unicode": "⠸⠈⠣",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        4,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "less than or equal to",
+      "language": "en",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.347; printed p.319; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.347; printed p.319; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-008-≥",
+      "symbol": "≥",
+      "braille_unicode": "⠸⠈⠜",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        4,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "greater than or equal to",
+      "language": "en",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.347; printed p.319; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.347; printed p.319; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-009-±",
+      "symbol": "±",
+      "braille_unicode": "⠸⠖",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "plus or minus",
+      "language": "en",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.345; printed p.317; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.345; printed p.317; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-010-(",
+      "symbol": "(",
+      "braille_unicode": "⠐⠣",
+      "dot_numbers": [
+        5,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "opening parenthesis",
+      "language": "en",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "Dots 1-2-6.",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-011-)",
+      "symbol": ")",
+      "braille_unicode": "⠐⠜",
+      "dot_numbers": [
+        5,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "closing parenthesis",
+      "language": "en",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "Dots 3-4-5.",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-012-.",
+      "symbol": ".",
+      "braille_unicode": "⠲",
+      "dot_numbers": [
+        2,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "name": "decimal point in a number",
+      "language": "en",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-013-%",
+      "symbol": "%",
+      "braille_unicode": "⠨⠴",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "percent",
+      "language": "en",
+      "level": "math",
+      "category": "percent",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.21",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.21 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-014-:",
+      "symbol": ":",
+      "braille_unicode": "⠒",
+      "dot_numbers": [
+        2,
+        5
+      ],
+      "cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "name": "ratio",
+      "language": "en",
+      "level": "math",
+      "category": "ratio",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-015-√",
+      "symbol": "√",
+      "braille_unicode": "⠩",
+      "dot_numbers": [
+        1,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "name": "opening radical (square root)",
+      "language": "en",
+      "level": "math",
+      "category": "roots",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.214; printed p.186; 11.5 opening radical; must be paired with closing radical",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.214; printed p.186; 11.5 opening radical; must be paired with closing radical D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "symbol": "∛",
+      "dot_numbers": [],
+      "braille_unicode": "",
+      "name": "cube root",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "No mapping supplied; add the official UEB technical mapping.",
+      "verification": "placeholder",
+      "sources": [],
+      "category": "roots",
+      "variant": "",
+      "id": "math-016-∛"
+    },
+    {
+      "id": "math-017-^",
+      "symbol": "^",
+      "braille_unicode": "⠈⠢",
+      "dot_numbers": [
+        4,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "name": "caret (printed sign)",
+      "language": "en",
+      "level": "math",
+      "category": "exponents",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.6 caret, not a superscript indicator",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.6 caret, not a superscript indicator D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-018-_",
+      "symbol": "_",
+      "braille_unicode": "⠨⠤",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "underscore (printed sign)",
+      "language": "en",
+      "level": "math",
+      "category": "exponents",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.104; printed p.76; 7.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.104; printed p.76; 7.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-019-−",
+      "symbol": "−",
+      "braille_unicode": "⠐⠤",
+      "dot_numbers": [
+        5,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "negative sign in a numeral",
+      "language": "en",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "2",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-020-∧",
+      "symbol": "∧",
+      "braille_unicode": "⠈⠦",
+      "dot_numbers": [
+        4,
+        2,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "name": "and (logic), wedge",
+      "language": "en",
+      "level": "math",
+      "category": "logic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.335; printed p.307; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.335; printed p.307; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-021-∨",
+      "symbol": "∨",
+      "braille_unicode": "⠈⠖",
+      "dot_numbers": [
+        4,
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "or (logic), wedge",
+      "language": "en",
+      "level": "math",
+      "category": "logic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.335; printed p.307; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.335; printed p.307; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-022-∂",
+      "symbol": "∂",
+      "braille_unicode": "⠈⠙",
+      "dot_numbers": [
+        4,
+        1,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "name": "partial derivative, differential",
+      "language": "en",
+      "level": "math",
+      "category": "calculus",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.333; printed p.305; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.333; printed p.305; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-023-∫",
+      "symbol": "∫",
+      "braille_unicode": "⠮",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "name": "integral",
+      "language": "en",
+      "level": "math",
+      "category": "calculus",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.324; printed p.296; Appendix 3 integral; grade 1 mode",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.324; printed p.296; Appendix 3 integral; grade 1 mode D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-024-∞",
+      "symbol": "∞",
+      "braille_unicode": "⠼⠿",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "element of",
+      "language": "en",
+      "level": "math",
+      "category": "sets",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.332; printed p.304; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.332; printed p.304; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-025-∈",
+      "symbol": "∈",
+      "braille_unicode": "⠘⠑",
+      "dot_numbers": [
+        4,
+        5,
+        1,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "name": "member of (set theory)",
+      "language": "en",
+      "level": "math",
+      "category": "sets",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.338; printed p.310; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.338; printed p.310; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "symbol": "⊥",
+      "dot_numbers": [],
+      "braille_unicode": "",
+      "name": "therefore",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "No mapping supplied; add the official UEB technical mapping.",
+      "verification": "placeholder",
+      "sources": [],
+      "category": "logic",
+      "variant": "",
+      "id": "math-026-⊥"
+    },
+    {
+      "id": "math-027-∠",
+      "symbol": "∠",
+      "braille_unicode": "⠸⠪",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        2,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "name": "angle",
+      "language": "en",
+      "level": "math",
+      "category": "geometry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.345; printed p.317; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.345; printed p.317; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-028-∥",
+      "symbol": "∥",
+      "braille_unicode": "⠼⠇",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "name": "parallel to",
+      "language": "en",
+      "level": "math",
+      "category": "geometry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.332; printed p.304; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.332; printed p.304; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-029-⟂",
+      "symbol": "⟂",
+      "braille_unicode": "⠼⠤",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "perpendicular to",
+      "language": "en",
+      "level": "math",
+      "category": "geometry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.332; printed p.304; Appendix 3 symbols list",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.332; printed p.304; Appendix 3 symbols list D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-030-△",
+      "symbol": "△",
+      "braille_unicode": "⠫⠼⠉",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "name": "triangle",
+      "language": "en",
+      "level": "math",
+      "category": "geometry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.216; printed p.188; 11.7 regular triangle; shape mode",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.216; printed p.188; 11.7 regular triangle; shape mode D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "math-031-○",
+      "symbol": "○",
+      "braille_unicode": "⠫⠿",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "circle",
+      "language": "en",
+      "level": "math",
+      "category": "geometry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.216; printed p.188; 11.7 circle; shape mode",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.216; printed p.188; 11.7 circle; shape mode D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "symbol": "∠°",
+      "dot_numbers": [],
+      "braille_unicode": "",
+      "name": "degree",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "The old composite angle/degrees mapping has no supporting source. Not teachable until resolved.",
+      "verification": "conflicting",
+      "sources": [],
+      "category": "geometry",
+      "variant": "",
+      "id": "math-032-∠°",
+      "cells": []
+    },
+    {
+      "symbol": "a",
+      "dot_numbers": [
+        1
+      ],
+      "braille_unicode": "⠁",
+      "name": "variable a",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-033-a"
+    },
+    {
+      "symbol": "b",
+      "dot_numbers": [
+        1,
+        2
+      ],
+      "braille_unicode": "⠃",
+      "name": "variable b",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-034-b"
+    },
+    {
+      "symbol": "c",
+      "dot_numbers": [
+        1,
+        4
+      ],
+      "braille_unicode": "⠉",
+      "name": "variable c",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-035-c"
+    },
+    {
+      "symbol": "x",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠭",
+      "name": "variable x",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-036-x"
+    },
+    {
+      "symbol": "y",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠽",
+      "name": "variable y",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-037-y"
+    },
+    {
+      "symbol": "z",
+      "dot_numbers": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠵",
+      "name": "variable z",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "",
+      "verification": "provisional",
+      "sources": [],
+      "category": "variables",
+      "variant": "",
+      "id": "math-038-z"
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-007",
+      "symbol": "7 + 2 = 9",
+      "name": "7 + 2 = 9",
+      "pronunciation": "7 + 2 = 9",
+      "description": "7 + 2 = 9",
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠼⠛⠀⠐⠖⠀⠼⠃⠀⠐⠶⠀⠼⠊",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-context-20261022-007",
+          "page_or_section": "release-context-20261022-007",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 7: English exercise: 7 + 2 = 9\r\nمعرّف المراجعة: release-context-20261022-007\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-2-4-5 ثم فراغ ثم 5 ثم 2-3-5 ثم فراغ ثم 3-4-5-6 ثم 1-2 ثم فراغ ثم 5 ثم 2-3-5-6 ثم فراغ ثم 3-4-5-6 ثم 2-4\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 7: English exercise: 7 + 2 = 9\r\nمعرّف المراجعة: release-context-20261022-007\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-2-4-5 ثم فراغ ثم 5 ثم 2-3-5 ثم فراغ ثم 3-4-5-6 ثم 1-2 ثم فراغ ثم 5 ثم 2-3-5-6 ثم فراغ ثم 3-4-5-6 ثم 2-4\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-008",
+      "symbol": "2/5",
+      "name": "2/5",
+      "pronunciation": "2/5",
+      "description": "2/5",
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠼⠃⠸⠌⠼⠑",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-context-20261022-008",
+          "page_or_section": "release-context-20261022-008",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 8: English exercise: 2/5\r\nمعرّف المراجعة: release-context-20261022-008\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-2 ثم 4-5-6 ثم 3-4 ثم 3-4-5-6 ثم 1-5\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 8: English exercise: 2/5\r\nمعرّف المراجعة: release-context-20261022-008\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-2 ثم 4-5-6 ثم 3-4 ثم 3-4-5-6 ثم 1-5\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-009",
+      "symbol": "3^2",
+      "name": "3^2",
+      "pronunciation": "3^2",
+      "description": "3^2",
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠼⠉⠈⠢⠼⠃",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-context-20261022-009",
+          "page_or_section": "release-context-20261022-009",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 9: English exercise: 3^2\r\nمعرّف المراجعة: release-context-20261022-009\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-4 ثم 4 ثم 2-6 ثم 3-4-5-6 ثم 1-2\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 9: English exercise: 3^2\r\nمعرّف المراجعة: release-context-20261022-009\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 3-4-5-6 ثم 1-4 ثم 4 ثم 2-6 ثم 3-4-5-6 ثم 1-2\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\n"
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-010",
+      "symbol": "√25",
+      "name": "√25",
+      "pronunciation": "√25",
+      "description": "√25",
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠰⠩⠼⠃⠑⠬",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-context-20261022-010",
+          "page_or_section": "release-context-20261022-010",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 10: English exercise: √25\r\nمعرّف المراجعة: release-context-20261022-010\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 5-6 ثم 1-4-6 ثم 3-4-5-6 ثم 1-2 ثم 1-5 ثم 3-4-6\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\nنهاية الملف: 10 بنود.\r\nاسم المراجع وتاريخ المراجعة: إيمان رمال، 28/10/2026\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 10: English exercise: √25\r\nمعرّف المراجعة: release-context-20261022-010\r\nالمصدر: UEB Rules 2024 and existing math mappings; this new complete exercise is a generated draft, not a quoted source example.\r\nالنص أو ملاحظة المراجعة: المطلوب من المتعلم: اكتب التعبير كاملًا ببرايل. راجع جميع المؤشرات، والفراغات، وترتيب الخلايا، وحدود الكسر والأس والجذر. التسلسل أدناه خرج آلي مرشح؛ لم يُعتمد ولم يُضف إلى الدروس.\r\nالخلايا المرشحة بالترتيب: 5-6 ثم 1-4-6 ثم 3-4-5-6 ثم 1-2 ثم 1-5 ثم 3-4-6\r\nالقرار: موافق\r\nالتصحيح أو التعليق: \r\n\r\nنهاية الملف: 10 بنود.\r\nاسم المراجع وتاريخ المراجعة: إيمان رمال، 28/10/2026\r\n"
+    }
+  ]
+}

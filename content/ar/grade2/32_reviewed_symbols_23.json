@@ -1,0 +1,122 @@
+{
+  "id": "ar-g2-32",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 32,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 23",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-31"
+  ],
+  "symbols": [
+    "لم يعد",
+    "لم يكن",
+    "لم يتمكن",
+    "لم يلبث"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "لم يعد",
+      "body": "لم يعد: 4 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 28؛ المطبوعة 15؛ جدول الاختصارات، الصف الأصلي 184."
+    },
+    {
+      "kind": "explanation",
+      "title": "لم يكن",
+      "body": "لم يكن: 5 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 28؛ المطبوعة 15؛ جدول الاختصارات، الصف الأصلي 185."
+    },
+    {
+      "kind": "explanation",
+      "title": "لم يتمكن",
+      "body": "لم يتمكن: 6 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 28؛ المطبوعة 15؛ جدول الاختصارات، الصف الأصلي 186."
+    },
+    {
+      "kind": "explanation",
+      "title": "لم يلبث",
+      "body": "لم يلبث: 4-5 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 28؛ المطبوعة 15؛ جدول الاختصارات، الصف الأصلي 187."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-32-write-1",
+      "type": "write",
+      "symbol": "لم يعد",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-009-019",
+      "question": "اكتب خلايا الرمز المنفرد: لم يعد.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لم يعد.",
+      "explanation": "لم يعد: 4 ثم 1-5."
+    },
+    {
+      "id": "ar-g2-32-write-2",
+      "type": "write",
+      "symbol": "لم يكن",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-009-020",
+      "question": "اكتب خلايا الرمز المنفرد: لم يكن.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لم يكن.",
+      "explanation": "لم يكن: 5 ثم 1-5."
+    },
+    {
+      "id": "ar-g2-32-write-3",
+      "type": "write",
+      "symbol": "لم يتمكن",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-009-021",
+      "question": "اكتب خلايا الرمز المنفرد: لم يتمكن.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لم يتمكن.",
+      "explanation": "لم يتمكن: 6 ثم 1-5."
+    },
+    {
+      "id": "ar-g2-32-write-4",
+      "type": "write",
+      "symbol": "لم يلبث",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-009-022",
+      "question": "اكتب خلايا الرمز المنفرد: لم يلبث.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لم يلبث.",
+      "explanation": "لم يلبث: 4-5 ثم 1-5."
+    }
+  ]
+}

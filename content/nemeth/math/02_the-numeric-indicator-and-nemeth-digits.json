@@ -1,0 +1,451 @@
+{
+  "id": "nm-math-02",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 2,
+  "standard": "nemeth",
+  "title": "The numeric indicator and Nemeth digits",
+  "objective": "Write Nemeth digits, the numeric indicator, the decimal point and the mathematical comma.",
+  "introduction": "Nemeth digits use the shapes of the letters a to j moved to the lower part of the cell.",
+  "difficulty": 3,
+  "estimated_minutes": 15,
+  "symbols": [
+    "number",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0",
+    ".",
+    ",",
+    "3.14",
+    "−1",
+    "1,478.00"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Lower-cell digits",
+      "body": "Digit 1 is dot 2, digit 2 is dots 2-3, digit 3 is dots 2-5, and so on, down to digit 0, dots 3-5-6. (Rule 3.1.2, PDF page 28.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "The numeric indicator",
+      "body": "The numeric indicator, dots 3-4-5-6, is placed before a number that begins a line or follows a space. A number directly after a sign such as plus does not take it. (Rule 3, PDF pages 28 to 31.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Decimal point and comma",
+      "body": "The decimal point is dots 4-6 and the mathematical comma inside a numeral is dot 6. (Rule 3.2, PDF pages 28 and 29.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-02-w1",
+      "type": "write",
+      "symbol": "number",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-003-numeric-indicator",
+      "question": "Write the numeric indicator.",
+      "audio_text": "numeric indicator",
+      "explanation": "The numeric indicator is written 3-4-5-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w2",
+      "type": "write",
+      "symbol": "1",
+      "solution": [
+        [
+          2
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-020-nemeth-digit-1",
+      "question": "Write the 1 (Nemeth digit 1).",
+      "audio_text": "Nemeth digit 1",
+      "explanation": "The Nemeth digit 1 is written 2. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w3",
+      "type": "write",
+      "symbol": "2",
+      "solution": [
+        [
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-021-nemeth-digit-2",
+      "question": "Write the 2 (Nemeth digit 2).",
+      "audio_text": "Nemeth digit 2",
+      "explanation": "The Nemeth digit 2 is written 2-3. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w4",
+      "type": "write",
+      "symbol": "3",
+      "solution": [
+        [
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-022-nemeth-digit-3",
+      "question": "Write the 3 (Nemeth digit 3).",
+      "audio_text": "Nemeth digit 3",
+      "explanation": "The Nemeth digit 3 is written 2-5. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w5",
+      "type": "write",
+      "symbol": "4",
+      "solution": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-023-nemeth-digit-4",
+      "question": "Write the 4 (Nemeth digit 4).",
+      "audio_text": "Nemeth digit 4",
+      "explanation": "The Nemeth digit 4 is written 2-5-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w6",
+      "type": "write",
+      "symbol": "5",
+      "solution": [
+        [
+          2,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-024-nemeth-digit-5",
+      "question": "Write the 5 (Nemeth digit 5).",
+      "audio_text": "Nemeth digit 5",
+      "explanation": "The Nemeth digit 5 is written 2-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w7",
+      "type": "write",
+      "symbol": "6",
+      "solution": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-025-nemeth-digit-6",
+      "question": "Write the 6 (Nemeth digit 6).",
+      "audio_text": "Nemeth digit 6",
+      "explanation": "The Nemeth digit 6 is written 2-3-5. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w8",
+      "type": "write",
+      "symbol": "7",
+      "solution": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-026-nemeth-digit-7",
+      "question": "Write the 7 (Nemeth digit 7).",
+      "audio_text": "Nemeth digit 7",
+      "explanation": "The Nemeth digit 7 is written 2-3-5-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w9",
+      "type": "write",
+      "symbol": "8",
+      "solution": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-027-nemeth-digit-8",
+      "question": "Write the 8 (Nemeth digit 8).",
+      "audio_text": "Nemeth digit 8",
+      "explanation": "The Nemeth digit 8 is written 2-3-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w10",
+      "type": "write",
+      "symbol": "9",
+      "solution": [
+        [
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-028-nemeth-digit-9",
+      "question": "Write the 9 (Nemeth digit 9).",
+      "audio_text": "Nemeth digit 9",
+      "explanation": "The Nemeth digit 9 is written 3-5. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w11",
+      "type": "write",
+      "symbol": "0",
+      "solution": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-029-nemeth-digit-0",
+      "question": "Write the 0 (Nemeth digit 0).",
+      "audio_text": "Nemeth digit 0",
+      "explanation": "The Nemeth digit 0 is written 3-5-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w12",
+      "type": "write",
+      "symbol": ".",
+      "solution": [
+        [
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-030-decimal-point",
+      "question": "Write the . (decimal point).",
+      "audio_text": "decimal point",
+      "explanation": "The decimal point is written 4-6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-w13",
+      "type": "write",
+      "symbol": ",",
+      "solution": [
+        [
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-numbers-031-comma-mathematical",
+      "question": "Write the , (comma (mathematical)).",
+      "audio_text": "comma (mathematical)",
+      "explanation": "The comma (mathematical) is written 6. Source: PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols."
+    },
+    {
+      "id": "nm-math-02-i14",
+      "type": "identify",
+      "symbol": "5",
+      "choices": [
+        "5",
+        "1",
+        "2",
+        "3"
+      ],
+      "question": "Which sign is written 2-6?"
+    },
+    {
+      "id": "nm-math-02-i15",
+      "type": "identify",
+      "symbol": "8",
+      "choices": [
+        "8",
+        "1",
+        "2",
+        "3"
+      ],
+      "question": "Which sign is written 2-3-6?"
+    },
+    {
+      "id": "nm-math-02-x16",
+      "type": "write",
+      "symbol": "3.14",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-6",
+      "question": "Write in Nemeth Code, with the switch indicators: 3.14",
+      "audio_text": "3.14",
+      "explanation": "Rulebook Example 3-6, PDF page 30: 4-5-6, 1-4-6, space, 3-4-5-6, 2-5, 4-6, 2, 2-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-02-x17",
+      "type": "write",
+      "symbol": "−1",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-11",
+      "question": "Write in Nemeth Code, with the switch indicators: −1",
+      "audio_text": "−1",
+      "explanation": "Rulebook Example 3-11, PDF page 30: 4-5-6, 1-4-6, space, 3-6, 3-4-5-6, 2, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-02-x18",
+      "type": "write",
+      "symbol": "1,478.00",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-4",
+      "question": "Write in Nemeth Code, with the switch indicators: 1,478.00",
+      "audio_text": "1,478.00",
+      "explanation": "Rulebook Example 3-4, PDF page 29: 4-5-6, 1-4-6, space, 3-4-5-6, 2, 6, 2-5-6, 2-3-5-6, 2-3-6, 4-6, 3-5-6, 3-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "recorded_date": "2026-10-13",
+  "reviewer": "iman",
+  "documents": [
+    {
+      "source_id": "ueb_rules_2024",
+      "decision": "APPROVE",
+      "evidence": "User stated: ueb rules 2024 also approved. you can proceed with your work.",
+      "scope": "Document approval. The 26 alphabet items a-z were individually approved in the review sheet. Other individual mappings are not automatically promoted by document approval."
+    },
+    {
+      "source_id": "arabic_braille_2002_reference",
+      "inspection_method": "Direct visual inspection of supplied PDF page images 1-4",
+      "title": "نظام برايل العربي المطور",
+      "adopting_body": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+      "adoption_dates": "7-10 October 2002",
+      "printing_bodies_as_printed": "مطابع خادم الحرمين الشريفين لطباعة المصحف الشريف بطريقة برايل ومطابع التربية الخاصة بالأمانة العامة للتربية الخاصة",
+      "publication_year": null,
+      "notes": "Cover and inner title page disagree on the Hijri year; Gregorian adoption dates agree. The publication year of this copy has not been inferred from adoption year. PDF page 3 expressly describes the revised hamza-below-alef cell as dots 4 and 6. The user approved/corrected items 1-45 and explicitly authorized their use in lessons. Those rows are provisional human-reviewed transcriptions usable under development policy; unreviewed tables remain blocked."
+    }
+  ]
+}

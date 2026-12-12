@@ -1,0 +1,88 @@
+{
+  "id": "en-fnd-07",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 7,
+  "standard": "ueb",
+  "title": "Writing Braille",
+  "objective": "Understand how a brailler writes dots onto paper and how the sheet is held so the dots rise on top.",
+  "introduction": "A brailler has six keys, one for each dot. Pressing keys together pushes dots into the paper from the back, so the raised dots face up where the reader touches them.",
+  "difficulty": 2,
+  "estimated_minutes": 7,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "State how many keys a brailler has and what each is for",
+    "Explain that dots are pushed in from the back of the paper"
+  ],
+  "prerequisites": ["en-fnd-03"],
+  "paired_lesson_id": "ar-fnd-07",
+  "assessment_criteria": [
+    "Names the six keys by dot number",
+    "Says the side of the paper the dots are pushed from"
+  ],
+  "teacher_guidance": "If a real brailler is available, let the learner press one key and feel the dot appear on the read side. The same six-key idea underlies a slate and stylus, so the lesson transfers to any writing tool.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers, Writing Workout"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Six keys",
+      "body": "The keys of a brailler lie in two rows of three, one for each of the six dots. Pressing the key for dot 1 makes dot 1; pressing the keys for dots 1 and 2 together makes dots 1 and 2 in the same cell."
+    },
+    {
+      "kind": "explanation",
+      "title": "From the back of the paper",
+      "body": "The keys push the paper from the back, embossing a dot that rises on the top. The writer works from right to left across the keys, but the text is read from left to right."
+    },
+    {
+      "kind": "note",
+      "title": "The same six dots on a display",
+      "body": "On a braille display or screen the dots appear in the same numbered positions. Writing with keys and driving a display both use the very same cell numbering."
+    }
+  ],
+  "examples": [
+    { "note": "Six keys, one per dot" },
+    { "note": "Dots are pushed from the back of the paper" },
+    { "note": "Dots rise on the side the reader touches" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-07-e1",
+      "type": "multiple_choice",
+      "question": "How many keys does a standard brailler have?",
+      "choices": ["Six", "Three", "Eight", "Four"],
+      "answer": "Six",
+      "explanation": "There is one key for each of the six dots."
+    },
+    {
+      "id": "en-fnd-07-e2",
+      "type": "multiple_choice",
+      "question": "How do you write a cell with dots 1 and 2?",
+      "choices": ["Press the 1 and 2 keys together", "Press the 1 key twice", "Press every key", "Press the 4 and 5 keys together"],
+      "answer": "Press the 1 and 2 keys together",
+      "explanation": "Keys pressed together make their dots in the same cell."
+    },
+    {
+      "id": "en-fnd-07-e3",
+      "type": "multiple_choice",
+      "question": "From which side is the paper pushed to form the dots?",
+      "choices": ["The back", "The front", "The side", "The edge"],
+      "answer": "The back",
+      "explanation": "Dots are embossed from the back so they rise on the read side."
+    },
+    {
+      "id": "en-fnd-07-e4",
+      "type": "write",
+      "question": "Make the cell that has dots 1, 3 and 5 raised.",
+      "solution": ["1-3-5"],
+      "explanation": "Dots 1 and 3 are the outer left column and dot 5 sits in the middle of the right column."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

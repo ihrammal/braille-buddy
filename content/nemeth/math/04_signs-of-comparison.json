@@ -1,0 +1,432 @@
+{
+  "id": "nm-math-04",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 4,
+  "standard": "nemeth",
+  "title": "Signs of comparison",
+  "objective": "Write equals, not equal, greater than, less than, ratio and proportion, with a space on each side.",
+  "introduction": "Signs of comparison, unlike signs of operation, have a space before and after them.",
+  "difficulty": 3,
+  "estimated_minutes": 15,
+  "symbols": [
+    "=",
+    "≠",
+    ">",
+    "<",
+    "∶",
+    "∷",
+    "≡",
+    "∼",
+    "0 = x",
+    "x > y",
+    "1 : 2 :: 3 : 6"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Equals and its relatives",
+      "body": "Equals is dots 4-6 then 1-3. Not equal puts dots 3-4 in front of it. Greater than is dots 4-6 then dot 2; less than is dot 5 then dots 1-3. (Rule 21, PDF page 277.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Spacing",
+      "body": "Leave a space before and after a comparison sign. A number after that space takes the numeric indicator. (Examples 3-25 and 21-29, PDF pages 32 and 292.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-04-w1",
+      "type": "write",
+      "symbol": "=",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-039-equals-is-equal-to",
+      "question": "Write the = (equals (is equal to)).",
+      "audio_text": "equals (is equal to)",
+      "explanation": "The equals (is equal to) is written 4-6, 1-3. Source: PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w2",
+      "type": "write",
+      "symbol": "≠",
+      "solution": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-040-is-not-equal-to",
+      "question": "Write the ≠ (is not equal to).",
+      "audio_text": "is not equal to",
+      "explanation": "The is not equal to is written 3-4, 4-6, 1-3. Source: PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w3",
+      "type": "write",
+      "symbol": ">",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-041-greater-than",
+      "question": "Write the > (greater than).",
+      "audio_text": "greater than",
+      "explanation": "The greater than is written 4-6, 2. Source: PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w4",
+      "type": "write",
+      "symbol": "<",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-042-less-than",
+      "question": "Write the < (less than).",
+      "audio_text": "less than",
+      "explanation": "The less than is written 5, 1-3. Source: PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w5",
+      "type": "write",
+      "symbol": "∶",
+      "solution": [
+        [
+          5
+        ],
+        [
+          2
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-046-ratio-is-to",
+      "question": "Write the ∶ (ratio (is to)).",
+      "audio_text": "ratio (is to)",
+      "explanation": "The ratio (is to) is written 5, 2. Source: PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w6",
+      "type": "write",
+      "symbol": "∷",
+      "solution": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-047-proportion-as",
+      "question": "Write the ∷ (proportion (as)).",
+      "audio_text": "proportion (as)",
+      "explanation": "The proportion (as) is written 5-6, 2-3. Source: PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w7",
+      "type": "write",
+      "symbol": "≡",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-043-identity-is-congruent-to",
+      "question": "Write the ≡ (identity (is congruent to)).",
+      "audio_text": "identity (is congruent to)",
+      "explanation": "The identity (is congruent to) is written 4-5-6, 1-2-3. Source: PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-w8",
+      "type": "write",
+      "symbol": "∼",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-048-tilde-is-similar-to",
+      "question": "Write the ∼ (tilde (is similar to)).",
+      "audio_text": "tilde (is similar to)",
+      "explanation": "The tilde (is similar to) is written 4, 1-5-6. Source: PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison."
+    },
+    {
+      "id": "nm-math-04-i9",
+      "type": "identify",
+      "symbol": "=",
+      "choices": [
+        "=",
+        "≠",
+        ">",
+        "<"
+      ],
+      "question": "Which sign is written 4-6, 1-3?"
+    },
+    {
+      "id": "nm-math-04-i10",
+      "type": "identify",
+      "symbol": "<",
+      "choices": [
+        "<",
+        "=",
+        "≠",
+        ">"
+      ],
+      "question": "Which sign is written 5, 1-3?"
+    },
+    {
+      "id": "nm-math-04-x11",
+      "type": "write",
+      "symbol": "0 = x",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-25",
+      "question": "Write in Nemeth Code, with the switch indicators: 0 = x",
+      "audio_text": "0 = x",
+      "explanation": "Rulebook Example 3-25, PDF page 32: 4-5-6, 1-4-6, space, 3-4-5-6, 3-5-6, space, 4-6, 1-3, space, 1-3-4-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-04-x12",
+      "type": "write",
+      "symbol": "x > y",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-21-29",
+      "question": "Write in Nemeth Code, with the switch indicators: x > y",
+      "audio_text": "x > y",
+      "explanation": "Rulebook Example 21-29, PDF page 292: 4-5-6, 1-4-6, space, 1-3-4-6, space, 4-6, 2, space, 1-3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-04-x13",
+      "type": "write",
+      "symbol": "1 : 2 :: 3 : 6",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-21-34",
+      "question": "Write in Nemeth Code, with the switch indicators: 1 : 2 :: 3 : 6",
+      "audio_text": "1 : 2 :: 3 : 6",
+      "explanation": "Rulebook Example 21-34, PDF page 292: 4-5-6, 1-4-6, space, 3-4-5-6, 2, space, 5, 2, space, 3-4-5-6, 2-3, space, 5-6, 2-3, space, 3-4-5-6, 2-5, space, 5, 2, space, 3-4-5-6, 2-3-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

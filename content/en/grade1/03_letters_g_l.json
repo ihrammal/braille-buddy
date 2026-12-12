@@ -1,0 +1,195 @@
+{
+  "id": "en-g1-03",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 3,
+  "standard": "ueb",
+  "title": "Letters g to l",
+  "objective": "Read and write the six letters g, h, i, j, k and l.",
+  "introduction": "Compare these six patterns. Letters g, h and j include dot 5; k and l introduce dot 3.",
+  "difficulty": 1,
+  "estimated_minutes": 12,
+  "symbols": [
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The new dots",
+      "body": "g uses dots 1, 2, 4 and 5. h uses dots 1, 2 and 5. i uses dots 2 and 4. j uses dots 2, 4 and 5. k uses dots 1 and 3. l uses dots 1, 2 and 3."
+    },
+    {
+      "kind": "explanation",
+      "title": "Dot 5",
+      "body": "Dot 5 is the middle dot of the right column. Letters g, h and j use dot 5; compare their remaining raised dots."
+    },
+    {
+      "kind": "reading",
+      "title": "Read the words",
+      "body": "Read slowly, one cell at a time. Then read the whole word at normal speed."
+    },
+    {
+      "kind": "writing",
+      "title": "Write the letters",
+      "body": "Type the dot numbers for each letter, or use the six-key input."
+    },
+    {
+      "kind": "note",
+      "title": "Reviewed mappings",
+      "body": "These lowercase letter mappings were approved by Iman against UEB Rules 2024, section 4.1, printed page 45. This lesson uses the verified mappings it declares."
+    }
+  ],
+  "examples": [
+    {
+      "print": "ghij"
+    },
+    {
+      "print": "kl"
+    },
+    {
+      "print": "like"
+    },
+    {
+      "print": "hill"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-03-e1",
+      "type": "learn",
+      "symbol": "g"
+    },
+    {
+      "id": "en-g1-03-e2",
+      "type": "learn",
+      "symbol": "h"
+    },
+    {
+      "id": "en-g1-03-e3",
+      "type": "learn",
+      "symbol": "i"
+    },
+    {
+      "id": "en-g1-03-e4",
+      "type": "learn",
+      "symbol": "j"
+    },
+    {
+      "id": "en-g1-03-e5",
+      "type": "learn",
+      "symbol": "k"
+    },
+    {
+      "id": "en-g1-03-e6",
+      "type": "learn",
+      "symbol": "l"
+    },
+    {
+      "id": "en-g1-03-e7",
+      "type": "identify",
+      "symbol": "i",
+      "choices": [
+        "i",
+        "k",
+        "l",
+        "g"
+      ]
+    },
+    {
+      "id": "en-g1-03-e8",
+      "type": "identify",
+      "symbol": "h",
+      "choices": [
+        "g",
+        "h",
+        "i",
+        "j"
+      ]
+    },
+    {
+      "id": "en-g1-03-e9",
+      "type": "read",
+      "text": "like"
+    },
+    {
+      "id": "en-g1-03-e10",
+      "type": "read",
+      "text": "hill"
+    },
+    {
+      "id": "en-g1-03-e11",
+      "type": "write",
+      "text": "h"
+    },
+    {
+      "id": "en-g1-03-e12",
+      "type": "write",
+      "text": "l"
+    },
+    {
+      "id": "en-g1-03-e13",
+      "type": "match",
+      "symbol": "g"
+    },
+    {
+      "id": "en-g1-03-e14",
+      "type": "match",
+      "symbol": "j"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l"
+    ]
+  },
+  "curriculum_class": "official",
+  "release_class": "official",
+  "required_mappings": [
+    {
+      "standard": "ueb",
+      "entry_id": "letters-004-e",
+      "symbol": "e"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-006-g",
+      "symbol": "g"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-007-h",
+      "symbol": "h"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-008-i",
+      "symbol": "i"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-009-j",
+      "symbol": "j"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-010-k",
+      "symbol": "k"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-011-l",
+      "symbol": "l"
+    }
+  ]
+}

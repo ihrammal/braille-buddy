@@ -1,0 +1,342 @@
+{
+  "generated_by": "scripts/review_ueb.py",
+  "note": "The first six review batches. A batch is a unit of human work, not of approval: reviewer and review_date stay null until the batch is actually worked, and entries inside it are promoted one at a time through scripts/promote_verified.py.",
+  "counts": {
+    "batches": 6,
+    "entries": 127,
+    "groups": 11,
+    "empty_groups": [
+      "cell-fundamentals",
+      "shortforms"
+    ]
+  },
+  "batches": [
+    {
+      "batch_id": "UEB-BATCH-001",
+      "title": "Braille cell + alphabet",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 26,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 26,
+        "DISAGREEMENT_REVIEW": 0,
+        "SOURCE_LOCATION_MISSING": 0,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "verified": 26
+      },
+      "groups": [
+        {
+          "index": 1,
+          "group_id": "cell-fundamentals",
+          "title": "Braille cell fundamentals",
+          "count": 0
+        },
+        {
+          "index": 2,
+          "group_id": "alphabet",
+          "title": "alphabet",
+          "count": 26
+        }
+      ],
+      "entry_ids": [
+        "letters-000-a",
+        "letters-001-b",
+        "letters-002-c",
+        "letters-003-d",
+        "letters-004-e",
+        "letters-005-f",
+        "letters-006-g",
+        "letters-007-h",
+        "letters-008-i",
+        "letters-009-j",
+        "letters-010-k",
+        "letters-011-l",
+        "letters-012-m",
+        "letters-013-n",
+        "letters-014-o",
+        "letters-015-p",
+        "letters-016-q",
+        "letters-017-r",
+        "letters-018-s",
+        "letters-019-t",
+        "letters-020-u",
+        "letters-021-v",
+        "letters-022-w",
+        "letters-023-x",
+        "letters-024-y",
+        "letters-025-z"
+      ]
+    },
+    {
+      "batch_id": "UEB-BATCH-002",
+      "title": "Punctuation + capitalization",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 34,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 8,
+        "DISAGREEMENT_REVIEW": 13,
+        "SOURCE_LOCATION_MISSING": 13,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "provisional": 20,
+        "conflicting": 2,
+        "placeholder": 12
+      },
+      "groups": [
+        {
+          "index": 3,
+          "group_id": "punctuation",
+          "title": "punctuation",
+          "count": 32
+        },
+        {
+          "index": 4,
+          "group_id": "capitalization",
+          "title": "capitalization",
+          "count": 2
+        }
+      ],
+      "entry_ids": [
+        "indicators-000-capital",
+        "indicators-001-capital_word",
+        "punctuation-000-.",
+        "punctuation-001-,",
+        "punctuation-002-;",
+        "punctuation-003-:",
+        "punctuation-004-!",
+        "punctuation-005-?",
+        "punctuation-006-'",
+        "punctuation-007--",
+        "punctuation-008-(",
+        "punctuation-009-)",
+        "punctuation-010-\"",
+        "punctuation-011-\"",
+        "punctuation-017-/",
+        "punctuation-021-<",
+        "punctuation-022->",
+        "punctuation-026-\\",
+        "punctuation-027-[",
+        "punctuation-028-]",
+        "punctuation-029-{",
+        "punctuation-030-}",
+        "punctuation-023-_",
+        "punctuation-012-*",
+        "punctuation-013-&",
+        "punctuation-014-@",
+        "punctuation-015-$",
+        "punctuation-016-%",
+        "punctuation-018-+",
+        "punctuation-019-=",
+        "punctuation-020-#",
+        "punctuation-024-|",
+        "punctuation-025-~",
+        "punctuation-031-^"
+      ]
+    },
+    {
+      "batch_id": "UEB-BATCH-003",
+      "title": "Numbers + indicators",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 16,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 0,
+        "DISAGREEMENT_REVIEW": 0,
+        "SOURCE_LOCATION_MISSING": 16,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "provisional": 16
+      },
+      "groups": [
+        {
+          "index": 5,
+          "group_id": "numbers",
+          "title": "numbers",
+          "count": 10
+        },
+        {
+          "index": 6,
+          "group_id": "indicators",
+          "title": "indicators",
+          "count": 6
+        }
+      ],
+      "entry_ids": [
+        "indicators-002-letter",
+        "indicators-003-number",
+        "indicators-004-grade1_symbol",
+        "indicators-005-grade1_passage",
+        "indicators-006-group",
+        "indicators-007-numeric_item",
+        "numbers-000-1",
+        "numbers-001-2",
+        "numbers-002-3",
+        "numbers-003-4",
+        "numbers-004-5",
+        "numbers-005-6",
+        "numbers-006-7",
+        "numbers-007-8",
+        "numbers-008-9",
+        "numbers-009-0"
+      ]
+    },
+    {
+      "batch_id": "UEB-BATCH-004",
+      "title": "Grade 1",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 27,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 0,
+        "DISAGREEMENT_REVIEW": 0,
+        "SOURCE_LOCATION_MISSING": 27,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "provisional": 27
+      },
+      "groups": [
+        {
+          "index": 7,
+          "group_id": "grade-1",
+          "title": "Grade 1",
+          "count": 27
+        }
+      ],
+      "entry_ids": [
+        "grade1-000-a",
+        "grade1-001-b",
+        "grade1-002-c",
+        "grade1-003-d",
+        "grade1-004-e",
+        "grade1-005-f",
+        "grade1-006-g",
+        "grade1-007-h",
+        "grade1-008-i",
+        "grade1-009-j",
+        "grade1-010-k",
+        "grade1-011-l",
+        "grade1-012-m",
+        "grade1-013-n",
+        "grade1-014-o",
+        "grade1-015-p",
+        "grade1-016-q",
+        "grade1-017-r",
+        "grade1-018-s",
+        "grade1-019-t",
+        "grade1-020-u",
+        "grade1-021-v",
+        "grade1-022-w",
+        "grade1-023-x",
+        "grade1-024-y",
+        "grade1-025-z",
+        "grade1-026-0-9"
+      ]
+    },
+    {
+      "batch_id": "UEB-BATCH-005",
+      "title": "Grade 2 foundations",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 5,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 0,
+        "DISAGREEMENT_REVIEW": 0,
+        "SOURCE_LOCATION_MISSING": 5,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "provisional": 5
+      },
+      "groups": [
+        {
+          "index": 8,
+          "group_id": "grade-2-foundations",
+          "title": "Grade 2 foundations",
+          "count": 5
+        }
+      ],
+      "entry_ids": [
+        "grade2-019-the",
+        "grade2-020-and",
+        "grade2-021-for",
+        "grade2-022-of",
+        "grade2-023-with"
+      ]
+    },
+    {
+      "batch_id": "UEB-BATCH-006",
+      "title": "Contractions and shortforms",
+      "review_status": "PENDING",
+      "reviewer": null,
+      "review_date": null,
+      "count": 19,
+      "by_review_status": {
+        "PENDING_REVIEW": 0,
+        "SOURCE_MATCH_READY_FOR_REVIEW": 0,
+        "DISAGREEMENT_REVIEW": 0,
+        "SOURCE_LOCATION_MISSING": 19,
+        "EXTRACTION_UNCERTAIN": 0
+      },
+      "by_current_status": {
+        "provisional": 19
+      },
+      "groups": [
+        {
+          "index": 9,
+          "group_id": "contractions",
+          "title": "contractions",
+          "count": 14
+        },
+        {
+          "index": 10,
+          "group_id": "shortforms",
+          "title": "shortforms",
+          "count": 0
+        },
+        {
+          "index": 11,
+          "group_id": "contextual-rules",
+          "title": "contextual rules",
+          "count": 5
+        }
+      ],
+      "entry_ids": [
+        "grade2-002-th",
+        "grade2-003-wh",
+        "grade2-006-ed",
+        "grade2-008-en",
+        "grade2-012-ing",
+        "grade2-000-ch",
+        "grade2-001-sh",
+        "grade2-004-ou",
+        "grade2-005-ow",
+        "grade2-007-er",
+        "grade2-009-in",
+        "grade2-010-st",
+        "grade2-011-ar",
+        "grade2-013-ea",
+        "grade2-014-bb",
+        "grade2-015-cc",
+        "grade2-016-dd",
+        "grade2-017-ff",
+        "grade2-018-gg"
+      ]
+    }
+  ]
+}

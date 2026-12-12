@@ -1,0 +1,28 @@
+{
+  "id": "ueb",
+  "name": "Unified English Braille",
+  "language": "en",
+  "version": "ICEB Rules of Unified English Braille, Third Edition (2024) - TARGET, NOT YET CHECKED",
+  "description": "Unified English Braille, the English literary braille standard.",
+  "notes": "UNVERIFIED. No row in this dataset has been checked against the 2024 third edition, so nothing may claim to be verified and nothing may be used for official transcription. Rows are provisional where a plausible mapping is recorded and placeholder where no source was available. Provenance lives in metadata.json; this file is kept only for backward compatibility and the two must be kept in step.",
+  "sources": [
+    "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+  ],
+  "languages": {
+    "en": {
+      "standard": "ueb",
+      "default": true,
+      "native_name": "English"
+    }
+  },
+  "tables": {
+    "letters": "letters.json",
+    "numbers": "numbers.json",
+    "punctuation": "punctuation.json",
+    "indicators": "indicators.json",
+    "grade1": "grade1.json",
+    "grade2": "grade2.json",
+    "math": "math.json",
+    "science": "science.json"
+  }
+}

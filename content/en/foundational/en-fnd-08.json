@@ -1,0 +1,88 @@
+{
+  "id": "en-fnd-08",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 8,
+  "standard": "ueb",
+  "title": "Systematic reading",
+  "objective": "Read a line completely, in order, re-checking any cell that is uncertain.",
+  "introduction": "Steady reading covers every cell from the first to the last and re-checks a cell the moment it feels uncertain. Accuracy comes before speed.",
+  "difficulty": 2,
+  "estimated_minutes": 8,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "Cover every cell in a line in its true order",
+    "Re-check a cell by touch instead of guessing"
+  ],
+  "prerequisites": ["en-fnd-06"],
+  "paired_lesson_id": "ar-fnd-08",
+  "assessment_criteria": [
+    "Reads a short line with no cell skipped",
+    "Re-checks rather than guesses when uncertain"
+  ],
+  "teacher_guidance": "A common teaching device is a short passage where the reader says the cells aloud and the number of errors is counted. That reading-complete check gives the learner a concrete goal and the teacher a fair measure of how completely the lines were covered.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers, Reading Complete"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Cover every cell",
+      "body": "Every line of Braille is read cell by cell, and no cell is skipped. Even a short line gets a full sweep from its first cell to its last."
+    },
+    {
+      "kind": "explanation",
+      "title": "Re-check, then continue",
+      "body": "When a cell feels uncertain, feel it again before moving on. Guessing at one cell sets the next cell off balance, so a quick re-check is the faster habit."
+    },
+    {
+      "kind": "note",
+      "title": "Reading Complete",
+      "body": "A counting check reads a passage once and counts the errors. It rewards complete lines, not speed, which is exactly the habit beginners should build."
+    }
+  ],
+  "examples": [
+    { "note": "Cover every cell, first to last" },
+    { "note": "Re-check an uncertain cell by touch" },
+    { "note": "Early on, accuracy matters more than speed" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-08-e1",
+      "type": "multiple_choice",
+      "question": "To read steadily you should do which of these?",
+      "choices": ["Cover every cell from the first to the last", "Skip lines you dislike", "Read only the middle of lines", "Read only long words"],
+      "answer": "Cover every cell from the first to the last",
+      "explanation": "Complete coverage of the line is what steady reading means."
+    },
+    {
+      "id": "en-fnd-08-e2",
+      "type": "multiple_choice",
+      "question": "When a cell is uncertain, what does a good reader do?",
+      "choices": ["Re-checks it by touch", "Guesses and moves on", "Skips the whole line", "Gives up reading"],
+      "answer": "Re-checks it by touch",
+      "explanation": "A quick re-check by touch keeps the next cells in balance."
+    },
+    {
+      "id": "en-fnd-08-e3",
+      "type": "multiple_choice",
+      "question": "At the start, which matters more in reading?",
+      "choices": ["Accuracy", "Speed", "Volume", "Hand size"],
+      "answer": "Accuracy",
+      "explanation": "Speed grows on its own once the cells are read exactly."
+    },
+    {
+      "id": "en-fnd-08-e4",
+      "type": "write",
+      "question": "Make the cell that has its two middle dots raised.",
+      "solution": ["2-5"],
+      "explanation": "Dot 2 is the left-middle position and dot 5 is the right-middle position."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

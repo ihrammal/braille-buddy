@@ -1,0 +1,3064 @@
+{
+  "table": "science",
+  "language": "en",
+  "level": "science",
+  "category": "science",
+  "verification": "provisional",
+  "notes": "UEB technical notation for units, Greek letters and chemical formulas.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "science-000-m",
+      "symbol": "m",
+      "braille_unicode": "⠍",
+      "dot_numbers": [
+        1,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "name": "metre",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-001-km",
+      "symbol": "km",
+      "braille_unicode": "⠅⠍",
+      "dot_numbers": [
+        1,
+        3,
+        1,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "name": "kilometre",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-002-cm",
+      "symbol": "cm",
+      "braille_unicode": "⠉⠍",
+      "dot_numbers": [
+        1,
+        4,
+        1,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "name": "centimetre",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-003-mm",
+      "symbol": "mm",
+      "braille_unicode": "⠍⠍",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        1,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "name": "millimetre",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-004-kg",
+      "symbol": "kg",
+      "braille_unicode": "⠅⠛",
+      "dot_numbers": [
+        1,
+        3,
+        1,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "kilogram",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-005-g",
+      "symbol": "g",
+      "braille_unicode": "⠛",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "gram",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-006-s",
+      "symbol": "s",
+      "braille_unicode": "⠎",
+      "dot_numbers": [
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "second",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-007-A",
+      "symbol": "A",
+      "braille_unicode": "⠠⠁",
+      "dot_numbers": [
+        6,
+        1
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "ampere",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-008-V",
+      "symbol": "V",
+      "braille_unicode": "⠠⠧",
+      "dot_numbers": [
+        6,
+        1,
+        2,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "name": "volt",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-009-W",
+      "symbol": "W",
+      "braille_unicode": "⠠⠺",
+      "dot_numbers": [
+        6,
+        2,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "watt",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-010-J",
+      "symbol": "J",
+      "braille_unicode": "⠠⠚",
+      "dot_numbers": [
+        6,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "joule",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-011-N",
+      "symbol": "N",
+      "braille_unicode": "⠠⠝",
+      "dot_numbers": [
+        6,
+        1,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "newton",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-012-K",
+      "symbol": "K",
+      "braille_unicode": "⠠⠅",
+      "dot_numbers": [
+        6,
+        1,
+        3
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "name": "kelvin",
+      "language": "en",
+      "level": "science",
+      "category": "units",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.73; printed p.45; 4.1 letters; section 8 capitals; ordinary unit abbreviations D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-013-α",
+      "symbol": "α",
+      "braille_unicode": "⠨⠁",
+      "dot_numbers": [
+        4,
+        6,
+        1
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "alpha",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-014-β",
+      "symbol": "β",
+      "braille_unicode": "⠨⠃",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "name": "beta",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-015-γ",
+      "symbol": "γ",
+      "braille_unicode": "⠨⠛",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "gamma",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-016-δ",
+      "symbol": "δ",
+      "braille_unicode": "⠨⠙",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "name": "delta",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-017-λ",
+      "symbol": "λ",
+      "braille_unicode": "⠨⠇",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "name": "lambda",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-018-μ",
+      "symbol": "μ",
+      "braille_unicode": "⠨⠍",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "name": "mu",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-019-π",
+      "symbol": "π",
+      "braille_unicode": "⠨⠏",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "pi",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.80; printed p.52; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.80; printed p.52; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-020-σ",
+      "symbol": "σ",
+      "braille_unicode": "⠨⠎",
+      "dot_numbers": [
+        4,
+        6,
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "sigma",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.81; printed p.53; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.81; printed p.53; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-021-φ",
+      "symbol": "φ",
+      "braille_unicode": "⠨⠋",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "name": "phi",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.81; printed p.53; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.81; printed p.53; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-022-ω",
+      "symbol": "ω",
+      "braille_unicode": "⠨⠺",
+      "dot_numbers": [
+        4,
+        6,
+        2,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "omega",
+      "language": "en",
+      "level": "science",
+      "category": "greek",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.81; printed p.53; 4.5 Greek letters",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.81; printed p.53; 4.5 Greek letters D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-023-H",
+      "symbol": "H",
+      "braille_unicode": "⠠⠓",
+      "dot_numbers": [
+        6,
+        1,
+        2,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "name": "hydrogen",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-024-O",
+      "symbol": "O",
+      "braille_unicode": "⠠⠕",
+      "dot_numbers": [
+        6,
+        1,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "name": "oxygen",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-025-C",
+      "symbol": "C",
+      "braille_unicode": "⠠⠉",
+      "dot_numbers": [
+        6,
+        1,
+        4
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "name": "carbon",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-026-N",
+      "symbol": "N",
+      "braille_unicode": "⠠⠝",
+      "dot_numbers": [
+        6,
+        1,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "nitrogen",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "2",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-027-Na",
+      "symbol": "Na",
+      "braille_unicode": "⠠⠝⠁",
+      "dot_numbers": [
+        6,
+        1,
+        3,
+        4,
+        5,
+        1
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "sodium",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-028-Cl",
+      "symbol": "Cl",
+      "braille_unicode": "⠠⠉⠇",
+      "dot_numbers": [
+        6,
+        1,
+        4,
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "name": "chlorine",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemical elements",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemical elements D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-029-H₂O",
+      "symbol": "H₂O",
+      "braille_unicode": "⠠⠓⠰⠢⠼⠃⠠⠕",
+      "dot_numbers": [
+        6,
+        1,
+        2,
+        5,
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        6,
+        1,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "name": "water",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-030-CO₂",
+      "symbol": "CO₂",
+      "braille_unicode": "⠠⠉⠠⠕⠰⠢⠼⠃",
+      "dot_numbers": [
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        5,
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "name": "carbon dioxide",
+      "language": "en",
+      "level": "science",
+      "category": "chemistry",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.218; printed p.190; 11.9.1 chemistry; 11.4 subscripts D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-031-₀",
+      "symbol": "₀",
+      "braille_unicode": "⠰⠢⠼⠚",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "subscript 0",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-032-₁",
+      "symbol": "₁",
+      "braille_unicode": "⠰⠢⠼⠁",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "subscript 1",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-033-₂",
+      "symbol": "₂",
+      "braille_unicode": "⠰⠢⠼⠃",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "name": "subscript 2",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-034-₃",
+      "symbol": "₃",
+      "braille_unicode": "⠰⠢⠼⠉",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "name": "subscript 3",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-035-₄",
+      "symbol": "₄",
+      "braille_unicode": "⠰⠢⠼⠙",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "name": "subscript 4",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-036-₅",
+      "symbol": "₅",
+      "braille_unicode": "⠰⠢⠼⠑",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "name": "subscript 5",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-037-₆",
+      "symbol": "₆",
+      "braille_unicode": "⠰⠢⠼⠋",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "name": "subscript 6",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-038-₇",
+      "symbol": "₇",
+      "braille_unicode": "⠰⠢⠼⠛",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "subscript 7",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-039-₈",
+      "symbol": "₈",
+      "braille_unicode": "⠰⠢⠼⠓",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "name": "subscript 8",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-040-₉",
+      "symbol": "₉",
+      "braille_unicode": "⠰⠢⠼⠊",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "name": "subscript 9",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated subscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated subscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-0",
+      "symbol": "⁰",
+      "braille_unicode": "⠰⠔⠼⠚",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "superscript 0",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-1",
+      "symbol": "¹",
+      "braille_unicode": "⠰⠔⠼⠁",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "superscript 1",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-2",
+      "symbol": "²",
+      "braille_unicode": "⠰⠔⠼⠃",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "name": "superscript 2",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-3",
+      "symbol": "³",
+      "braille_unicode": "⠰⠔⠼⠉",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "name": "superscript 3",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-4",
+      "symbol": "⁴",
+      "braille_unicode": "⠰⠔⠼⠙",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "name": "superscript 4",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-5",
+      "symbol": "⁵",
+      "braille_unicode": "⠰⠔⠼⠑",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "name": "superscript 5",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-6",
+      "symbol": "⁶",
+      "braille_unicode": "⠰⠔⠼⠋",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "name": "superscript 6",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-7",
+      "symbol": "⁷",
+      "braille_unicode": "⠰⠔⠼⠛",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "name": "superscript 7",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-8",
+      "symbol": "⁸",
+      "braille_unicode": "⠰⠔⠼⠓",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        5
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "name": "superscript 8",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "science-superscript-9",
+      "symbol": "⁹",
+      "braille_unicode": "⠰⠔⠼⠊",
+      "dot_numbers": [
+        5,
+        6,
+        3,
+        5,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "name": "superscript 9",
+      "language": "en",
+      "level": "science",
+      "category": "science",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.213; printed p.185; 11.4.2 isolated superscript number",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.213; printed p.185; 11.4.2 isolated superscript number D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    }
+  ]
+}

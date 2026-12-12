@@ -1,0 +1,506 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/braille-studio/content/lesson.schema.json",
+  "title": "BrailleBuddy lesson",
+  "description": "Contract for one file under content/<language>/<category>/. The authority for validation is app/lessons/validate.py, which is hand written so the application keeps working offline with no third-party dependency; this schema documents the same contract for editors and for the scripts/validate_content.py report. Where the two ever disagree, the Python validator is what actually runs.",
+  "type": "object",
+  "required": [
+    "id",
+    "language",
+    "category",
+    "title",
+    "exercises"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable identifier, unique across the content tree. Convention <language>-<category prefix>-<ordinal>, e.g. en-g1-01.",
+      "pattern": "^[a-z]{2}-[a-z0-9]+-[0-9]+$"
+    },
+    "language": {
+      "type": "string",
+      "enum": [
+        "en",
+        "ar"
+      ],
+      "description": "Learning language. Independent of the UI language."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "foundational",
+        "grade1",
+        "grade2",
+        "math",
+        "science"
+      ],
+      "description": "The track the lesson belongs to. 'foundational' teaches the cell itself - shape, dot numbering, orientation, tactile discrimination and the mechanics of reading and writing - and consults no standards row, which is why it is a category of its own rather than the opening of grade1."
+    },
+    "level": {
+      "type": "string",
+      "description": "Translation level passed to the engine, e.g. grade1 or grade2."
+    },
+    "standard": {
+      "type": "string",
+      "description": "Overrides the standard bound to the language. Only needed when a lesson is not written for its language's default standard."
+    },
+    "release_class": {
+      "description": "What this lesson may be used for. A lesson may only be presented as an official standard if it declares 'official'; the default is 'development', so content that omits the field can never opt itself into official use by omission.",
+      "enum": [
+        "development",
+        "official"
+      ],
+      "default": "development"
+    },
+    "curriculum_class": {
+      "description": "How the lesson relates to the standards data it depends on. 'draft_foundational' is mapping-free draft material, 'draft_mapping_dependent' is the default and covers every lesson that teaches a language's transcription, and 'official' is reserved for material whose required mappings are all VERIFIED. 'official' may only be written together with release_class 'official'. Omitting the field always means draft_mapping_dependent.",
+      "enum": [
+        "draft_foundational",
+        "draft_mapping_dependent",
+        "official"
+      ],
+      "default": "draft_mapping_dependent"
+    },
+    "objectives": {
+      "type": "array",
+      "description": "The individual outcomes the lesson delivers, one per string. The one-line 'objective' above is the headline; this is the checklist the assessment is written against.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "prerequisites": {
+      "type": "array",
+      "description": "Lesson ids that should be finished first. Used by the report and by a teacher reading the file; the application does not enforce the order yet.",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{2}-[a-z0-9]+-[0-9]+$"
+      }
+    },
+    "paired_lesson_id": {
+      "type": "string",
+      "description": "The counterpart lesson in the other learning language, so the two tracks can be kept in step.",
+      "pattern": "^[a-z]{2}-[a-z0-9]+-[0-9]+$"
+    },
+    "assessment_criteria": {
+      "type": "array",
+      "description": "What counts as having learned this lesson, one criterion per string.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "teacher_guidance": {
+      "type": "string",
+      "description": "Advice for a teacher running the lesson: what to watch for, how to adapt it, what to do when a learner gets stuck. Review guidance in the pedagogical sense, unrelated to the standards review queue."
+    },
+    "pedagogical_sources": {
+      "type": "array",
+      "description": "Curriculum and pedagogical references this lesson was drafted from. Every source_id must exist in sources/registry.json. These are teaching sources: they carry no authority over any Braille mapping, so citing one can never verify a mapping.",
+      "items": {
+        "$ref": "#/$defs/pedagogicalSource"
+      }
+    },
+    "required_mappings": {
+      "type": "array",
+      "description": "Standards rows this lesson needs before it may be presented as verified. While any named row is not VERIFIED the lesson stays a draft, and a lesson declaring these cannot be opened as official material.",
+      "items": {
+        "$ref": "#/$defs/requiredMapping"
+      }
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "introduction": {
+      "type": "string",
+      "description": "Shown before the first step and spoken by the text to speech service."
+    },
+    "objective": {
+      "type": "string",
+      "description": "One line describing what the learner will be able to do afterwards."
+    },
+    "difficulty": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "estimated_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 5
+    },
+    "order": {
+      "type": "integer",
+      "description": "Position within the track. Ordinals normally come from the filename.",
+      "default": 0
+    },
+    "symbols": {
+      "type": "array",
+      "description": "Print characters this lesson teaches. Used for coverage scoring; an exercise may also declare its own symbol_key.",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "examples": {
+      "type": "array",
+      "description": "Free-form worked examples shown in the introduction.",
+      "items": {
+        "type": "object"
+      }
+    },
+    "sections": {
+      "type": "array",
+      "description": "Explanatory steps interleaved with the exercises. A string is shorthand for an explanation.",
+      "items": {
+        "oneOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "object",
+            "required": [
+              "body"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "explanation",
+                  "demonstration",
+                  "reading",
+                  "writing",
+                  "review",
+                  "assessment",
+                  "note"
+                ],
+                "default": "explanation"
+              },
+              "body": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "description": "Alias for body."
+              },
+              "title": {
+                "type": "string"
+              },
+              "braille": {
+                "type": "string",
+                "description": "Pre-rendered Braille Patterns text, for content authors who want to control the exact cells."
+              }
+            }
+          }
+        ]
+      }
+    },
+    "review": {
+      "type": "object",
+      "description": "Overrides for the spaced repetition box and interval used by this lesson.",
+      "additionalProperties": true
+    },
+    "exercises": {
+      "type": "array",
+      "description": "At least one exercise. A lesson with none is a dead end, and is also what a mis-spelled key looks like, so the validator rejects it.",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/exercise"
+      }
+    }
+  },
+  "$defs": {
+    "cell": {
+      "description": "One Braille cell as a list of dot numbers, 1 to 6.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 6
+      }
+    },
+    "cellSpec": {
+      "description": "A cell written as \"1-2-4\", \"124\" or as a Braille Patterns character.",
+      "type": "string",
+      "minLength": 1
+    },
+    "pedagogicalSource": {
+      "type": "object",
+      "required": [
+        "source_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A source registered in sources/registry.json. The curriculum report fails when it does not appear there."
+        },
+        "location": {
+          "type": "string",
+          "description": "Where in the source the evidence sits: a DOCX unit name, a PDF page number, a file path. Never invent one."
+        }
+      }
+    },
+    "requiredMapping": {
+      "type": "object",
+      "required": [
+        "standard",
+        "entry_id",
+        "symbol"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "standard": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The standards dataset the row lives in, e.g. ueb_rules_2024."
+        },
+        "entry_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The stable row id inside that dataset."
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The print symbol the row describes, for a human reading the list."
+        }
+      }
+    },
+    "exercise": {
+      "type": "object",
+      "required": [
+        "id",
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Unique within the lesson. Convention <lesson id>-e<ordinal>."
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "learn",
+            "identify",
+            "read",
+            "write",
+            "match",
+            "multiple_choice",
+            "listening",
+            "dictation",
+            "error_correction",
+            "speed"
+          ]
+        },
+        "prompt": {
+          "type": "string",
+          "description": "Overrides the generated question. Every question is otherwise built from a translation key so the UI can be translated."
+        },
+        "question": {
+          "type": "string",
+          "description": "Supplies the question line verbatim, for an exercise whose question cannot be derived from a translation key. Used by foundational exercises, which name no symbol and so give a translation key nothing to fill in. It replaces the question line only; 'prompt' still feeds the multiple-choice wording."
+        },
+        "instruction_key": {
+          "type": "string",
+          "description": "Translation key for the instruction line."
+        },
+        "symbol": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The single print character taught or tested."
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Print text, for exercises that work on more than one character."
+        },
+        "braille": {
+          "type": "string",
+          "description": "Pre-rendered Braille Patterns text, one character per cell."
+        },
+        "answer": {
+          "type": "string",
+          "description": "The answer for text-answer types. Cell-answer types ignore it and expose expected_answer in dot notation."
+        },
+        "reference_entry_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Reference row whose complete cells and symbol must match this isolated writing exercise."
+        },
+        "include_indicators": {
+          "type": "boolean",
+          "description": "Require the complete transcription in a writing exercise, including numeric and capital indicators."
+        },
+        "solution": {
+          "type": "array",
+          "description": "Explicit answer cells for cell-answer types. Use only when the standard cannot derive the answer, e.g. a multi-cell sign.",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/cell"
+              },
+              {
+                "$ref": "#/$defs/cellSpec"
+              }
+            ]
+          }
+        },
+        "choices": {
+          "type": "array",
+          "description": "Required for multiple_choice. Optional elsewhere; when a match exercise has none, distractors are generated from the standard.",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "pairs": {
+          "type": "array",
+          "description": "The match pairs. Defaults to pairing symbol with braille when omitted.",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2
+          }
+        },
+        "wrong": {
+          "type": "array",
+          "description": "Cells the learner must be able to identify in error_correction.",
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/cell"
+              },
+              {
+                "$ref": "#/$defs/cellSpec"
+              }
+            ]
+          }
+        },
+        "explanation": {
+          "type": "string",
+          "description": "Shown after the learner answers, correct or not."
+        },
+        "audio_text": {
+          "type": "string",
+          "description": "Spoken instead of the prompt, for listening and dictation."
+        },
+        "difficulty": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "hints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Time limit for speed exercises."
+        },
+        "symbol_key": {
+          "type": "string",
+          "description": "Overrides the coverage and review key. Leave unset unless the derived key would be wrong."
+        },
+        "optional": {
+          "type": "boolean",
+          "default": false,
+          "description": "Excluded from coverage and from lesson completion."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "enum": [
+                  "learn",
+                  "identify",
+                  "read",
+                  "write",
+                  "dictation",
+                  "error_correction",
+                  "speed",
+                  "listening"
+                ]
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "symbol"
+                ]
+              },
+              {
+                "required": [
+                  "text"
+                ]
+              },
+              {
+                "required": [
+                  "solution"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "multiple_choice"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "choices"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "match"
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "symbol"
+                ]
+              },
+              {
+                "required": [
+                  "text"
+                ]
+              },
+              {
+                "required": [
+                  "solution"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

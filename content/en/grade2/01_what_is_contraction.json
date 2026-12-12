@@ -1,0 +1,46 @@
+{
+  "id": "en-g2-01",
+  "language": "en",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 1,
+  "standard": "ueb",
+  "title": "What contraction means",
+  "objective": "Understand why contracted Braille replaces several letter cells with one.",
+  "introduction": "Grade 2 Braille is contracted. A contraction is a single cell or a group of cells that stands for two letters or more, or for a whole word. Contractions are the difference between reading slowly and reading at speed.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "symbols": ["ch", "sh", "th", "ed", "er"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Two kinds of contraction",
+      "body": "A groupsign stands for two or more letters and may be used inside a word. A wordsign stands for a whole word and may only be used when that word stands alone on its own."
+    },
+    {
+      "kind": "explanation",
+      "title": "Where a contraction may go",
+      "body": "Some groupsigns may only be used at the start of a word, some only at the end, and some only when the word is made up of nothing else. These rules are part of the data, not part of the program, so they are shown with every contraction in the reference section."
+    },
+    {
+      "kind": "note",
+      "title": "Accuracy first",
+      "body": "Never guess a contraction. If you are not sure, write the letters out one cell at a time. An uncontracted word is always better than a wrong contraction."
+    }
+  ],
+  "examples": [
+    { "print": "ch" },
+    { "print": "child" },
+    { "print": "sh" },
+    { "print": "ship" }
+  ],
+  "exercises": [
+    { "id": "en-g2-01-e1", "type": "learn", "symbol": "ch" },
+    { "id": "en-g2-01-e2", "type": "learn", "symbol": "sh" },
+    { "id": "en-g2-01-e3", "type": "learn", "symbol": "th" },
+    { "id": "en-g2-01-e4", "type": "identify", "symbol": "ch", "choices": ["ch", "sh", "th", "st"] },
+    { "id": "en-g2-01-e5", "type": "identify", "symbol": "sh", "choices": ["ch", "sh", "th", "st"] },
+    { "id": "en-g2-01-e6", "type": "read", "text": "much" }
+  ],
+  "review": { "reinforce": ["ch", "sh", "th"] }
+}

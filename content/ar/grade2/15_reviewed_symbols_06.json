@@ -1,0 +1,222 @@
+{
+  "id": "ar-g2-15",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 15,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 6",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-14"
+  ],
+  "symbols": [
+    "سوف",
+    "سياس",
+    "سريع",
+    "سائر",
+    "سبيل",
+    "شيء",
+    "شيئا",
+    "شديد"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "سوف",
+      "body": "سوف: 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 52."
+    },
+    {
+      "kind": "explanation",
+      "title": "سياس",
+      "body": "سياس: 4 ثم 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 53."
+    },
+    {
+      "kind": "explanation",
+      "title": "سريع",
+      "body": "سريع: 5 ثم 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 54."
+    },
+    {
+      "kind": "explanation",
+      "title": "سائر",
+      "body": "سائر: 4-5 ثم 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 55."
+    },
+    {
+      "kind": "explanation",
+      "title": "سبيل",
+      "body": "سبيل: 4-5-6 ثم 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 56."
+    },
+    {
+      "kind": "explanation",
+      "title": "شيء",
+      "body": "شيء: 1-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 57."
+    },
+    {
+      "kind": "explanation",
+      "title": "شيئا",
+      "body": "شيئا: 4 ثم 1-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 58."
+    },
+    {
+      "kind": "explanation",
+      "title": "شديد",
+      "body": "شديد: 5 ثم 1-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 59."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-15-write-1",
+      "type": "write",
+      "symbol": "سوف",
+      "solution": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-003-019",
+      "question": "اكتب خلايا الرمز المنفرد: سوف.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: سوف.",
+      "explanation": "سوف: 2-3-4."
+    },
+    {
+      "id": "ar-g2-15-write-2",
+      "type": "write",
+      "symbol": "سياس",
+      "solution": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-003-020",
+      "question": "اكتب خلايا الرمز المنفرد: سياس.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: سياس.",
+      "explanation": "سياس: 4 ثم 2-3-4."
+    },
+    {
+      "id": "ar-g2-15-write-3",
+      "type": "write",
+      "symbol": "سريع",
+      "solution": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-003-021",
+      "question": "اكتب خلايا الرمز المنفرد: سريع.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: سريع.",
+      "explanation": "سريع: 5 ثم 2-3-4."
+    },
+    {
+      "id": "ar-g2-15-write-4",
+      "type": "write",
+      "symbol": "سائر",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-003-022",
+      "question": "اكتب خلايا الرمز المنفرد: سائر.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: سائر.",
+      "explanation": "سائر: 4-5 ثم 2-3-4."
+    },
+    {
+      "id": "ar-g2-15-write-5",
+      "type": "write",
+      "symbol": "سبيل",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-004-001",
+      "question": "اكتب خلايا الرمز المنفرد: سبيل.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: سبيل.",
+      "explanation": "سبيل: 4-5-6 ثم 2-3-4."
+    },
+    {
+      "id": "ar-g2-15-write-6",
+      "type": "write",
+      "symbol": "شيء",
+      "solution": [
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-004-002",
+      "question": "اكتب خلايا الرمز المنفرد: شيء.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: شيء.",
+      "explanation": "شيء: 1-4-6."
+    },
+    {
+      "id": "ar-g2-15-write-7",
+      "type": "write",
+      "symbol": "شيئا",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-004-003",
+      "question": "اكتب خلايا الرمز المنفرد: شيئا.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: شيئا.",
+      "explanation": "شيئا: 4 ثم 1-4-6."
+    },
+    {
+      "id": "ar-g2-15-write-8",
+      "type": "write",
+      "symbol": "شديد",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-004-004",
+      "question": "اكتب خلايا الرمز المنفرد: شديد.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: شديد.",
+      "explanation": "شديد: 5 ثم 1-4-6."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "standard": "arabic_2002",
+  "name": "Arabic Braille 2002",
+  "language": "ar",
+  "edition": "نظام برايل العربي المطور، نظام أقر في أكتوبر 2002",
+  "authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+  "dataset_version": "2.1.0",
+  "last_verified": "",
+  "is_sample": false,
+  "verification": "provisional",
+  "languages": [
+    "ar"
+  ],
+  "sources": [],
+  "notes": "392 human-reviewed provisional mappings: letters and diacritics, numbers and punctuation, and the first technical batch. Includes 175 additional contraction reference entries and 103 chemical elements approved on 2026-10-18 and 2026-10-19; 36 isolated writing lessons available. Publication metadata remains incomplete. Contraction and chemical element entries support isolated writing lessons; automatic contextual translation remains disabled. Unreviewed rows remain blocked."
+}

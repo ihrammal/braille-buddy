@@ -1,0 +1,213 @@
+{
+  "id": "ar-g2-35",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 35,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 26",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-34"
+  ],
+  "symbols": [
+    "من",
+    "متى",
+    "ال",
+    "اللائي",
+    "الذي",
+    "الناس",
+    "التي",
+    "اللاتي"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "من",
+      "body": "من: 3-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 204."
+    },
+    {
+      "kind": "explanation",
+      "title": "متى",
+      "body": "متى: 2-3-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 205."
+    },
+    {
+      "kind": "explanation",
+      "title": "ال",
+      "body": "ال: 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 206."
+    },
+    {
+      "kind": "explanation",
+      "title": "اللائي",
+      "body": "اللائي: 4 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 207."
+    },
+    {
+      "kind": "explanation",
+      "title": "الذي",
+      "body": "الذي: 5 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 208."
+    },
+    {
+      "kind": "explanation",
+      "title": "الناس",
+      "body": "الناس: 6 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 29؛ المطبوعة 16؛ جدول الاختصارات، الصف الأصلي 209."
+    },
+    {
+      "kind": "explanation",
+      "title": "التي",
+      "body": "التي: 4-5 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 30؛ المطبوعة 17؛ جدول الاختصارات، الصف الأصلي 210."
+    },
+    {
+      "kind": "explanation",
+      "title": "اللاتي",
+      "body": "اللاتي: 5-6 ثم 1-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 30؛ المطبوعة 17؛ جدول الاختصارات، الصف الأصلي 211."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-35-write-1",
+      "type": "write",
+      "symbol": "من",
+      "solution": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-017",
+      "question": "اكتب خلايا الرمز المنفرد: من.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: من.",
+      "explanation": "من: 3-5-6."
+    },
+    {
+      "id": "ar-g2-35-write-2",
+      "type": "write",
+      "symbol": "متى",
+      "solution": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-018",
+      "question": "اكتب خلايا الرمز المنفرد: متى.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: متى.",
+      "explanation": "متى: 2-3-5-6."
+    },
+    {
+      "id": "ar-g2-35-write-3",
+      "type": "write",
+      "symbol": "ال",
+      "solution": [
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-019",
+      "question": "اكتب خلايا الرمز المنفرد: ال.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ال.",
+      "explanation": "ال: 1-4."
+    },
+    {
+      "id": "ar-g2-35-write-4",
+      "type": "write",
+      "symbol": "اللائي",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-020",
+      "question": "اكتب خلايا الرمز المنفرد: اللائي.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: اللائي.",
+      "explanation": "اللائي: 4 ثم 1-4."
+    },
+    {
+      "id": "ar-g2-35-write-5",
+      "type": "write",
+      "symbol": "الذي",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-021",
+      "question": "اكتب خلايا الرمز المنفرد: الذي.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: الذي.",
+      "explanation": "الذي: 5 ثم 1-4."
+    },
+    {
+      "id": "ar-g2-35-write-6",
+      "type": "write",
+      "symbol": "الناس",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-010-022",
+      "question": "اكتب خلايا الرمز المنفرد: الناس.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: الناس.",
+      "explanation": "الناس: 6 ثم 1-4."
+    },
+    {
+      "id": "ar-g2-35-write-7",
+      "type": "write",
+      "symbol": "التي",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-011-001",
+      "question": "اكتب خلايا الرمز المنفرد: التي.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: التي.",
+      "explanation": "التي: 4-5 ثم 1-4."
+    },
+    {
+      "id": "ar-g2-35-write-8",
+      "type": "write",
+      "symbol": "اللاتي",
+      "solution": [
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-011-002",
+      "question": "اكتب خلايا الرمز المنفرد: اللاتي.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: اللاتي.",
+      "explanation": "اللاتي: 5-6 ثم 1-4."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": "ar-sci-01",
+  "language": "ar",
+  "category": "science",
+  "level": "science",
+  "order": 1,
+  "standard": "arabic_2002",
+  "title": "وحدات القياس من المرجع المعتمد",
+  "objective": "تمييز الرموز المعتمدة وكتابة خلاياها كاملة.",
+  "introduction": "نتعلم الرموز كما وردت في المرجع المعتمد. يقتصر التدريب هنا على الرمز المعروض، ولا نفترض قواعد لتركيب تعبيرات جديدة.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "symbols": [
+    "مليمتر مكعب (مرجع Word)",
+    "سنتيمتر مكعب (مرجع Word)",
+    "متر مكعب (مرجع Word)",
+    "مليلتر (مرجع Word)",
+    "لتر (مرجع Word)",
+    "الكتلة (مرجع Word)"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "مليمتر مكعب",
+      "body": "مليمتر مكعب: 1-3-4 ثم 1-2-3 ثم 1-3-4 ثم 2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1000"
+    },
+    {
+      "kind": "explanation",
+      "title": "سنتيمتر مكعب",
+      "body": "سنتيمتر مكعب: 2-3-4 ثم 1-3-4 ثم 2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1001"
+    },
+    {
+      "kind": "explanation",
+      "title": "متر مكعب",
+      "body": "متر مكعب: 1-3-4 ثم 2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1003"
+    },
+    {
+      "kind": "explanation",
+      "title": "مليلتر",
+      "body": "مليلتر: 1-3-4 ثم 1-2-3 ثم 1-2-3. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1010"
+    },
+    {
+      "kind": "explanation",
+      "title": "لتر",
+      "body": "لتر: 1-2-3. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1013"
+    },
+    {
+      "kind": "explanation",
+      "title": "الكتلة",
+      "body": "الكتلة: 1-2-6 ثم 1-3 ثم 3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 1020"
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-sci-01-reviewed-1",
+      "type": "write",
+      "symbol": "مليمتر مكعب (مرجع Word)",
+      "solution": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-002",
+      "question": "اكتب جميع خلايا الرمز: مليمتر مكعب.",
+      "audio_text": "اكتب جميع خلايا الرمز: مليمتر مكعب.",
+      "explanation": "مليمتر مكعب: 1-3-4 ثم 1-2-3 ثم 1-3-4 ثم 2-5."
+    },
+    {
+      "id": "ar-sci-01-reviewed-2",
+      "type": "write",
+      "symbol": "سنتيمتر مكعب (مرجع Word)",
+      "solution": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-003",
+      "question": "اكتب جميع خلايا الرمز: سنتيمتر مكعب.",
+      "audio_text": "اكتب جميع خلايا الرمز: سنتيمتر مكعب.",
+      "explanation": "سنتيمتر مكعب: 2-3-4 ثم 1-3-4 ثم 2-5."
+    },
+    {
+      "id": "ar-sci-01-reviewed-3",
+      "type": "write",
+      "symbol": "متر مكعب (مرجع Word)",
+      "solution": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-005",
+      "question": "اكتب جميع خلايا الرمز: متر مكعب.",
+      "audio_text": "اكتب جميع خلايا الرمز: متر مكعب.",
+      "explanation": "متر مكعب: 1-3-4 ثم 2-5."
+    },
+    {
+      "id": "ar-sci-01-reviewed-4",
+      "type": "write",
+      "symbol": "مليلتر (مرجع Word)",
+      "solution": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-009",
+      "question": "اكتب جميع خلايا الرمز: مليلتر.",
+      "audio_text": "اكتب جميع خلايا الرمز: مليلتر.",
+      "explanation": "مليلتر: 1-3-4 ثم 1-2-3 ثم 1-2-3."
+    },
+    {
+      "id": "ar-sci-01-reviewed-5",
+      "type": "write",
+      "symbol": "لتر (مرجع Word)",
+      "solution": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-012",
+      "question": "اكتب جميع خلايا الرمز: لتر.",
+      "audio_text": "اكتب جميع خلايا الرمز: لتر.",
+      "explanation": "لتر: 1-2-3."
+    },
+    {
+      "id": "ar-sci-01-reviewed-6",
+      "type": "write",
+      "symbol": "الكتلة (مرجع Word)",
+      "solution": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-science-016",
+      "question": "اكتب جميع خلايا الرمز: الكتلة.",
+      "audio_text": "اكتب جميع خلايا الرمز: الكتلة.",
+      "explanation": "الكتلة: 1-2-6 ثم 1-3 ثم 3-4-5."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "m",
+      "kg",
+      "s"
+    ]
+  },
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g1-06"
+  ]
+}

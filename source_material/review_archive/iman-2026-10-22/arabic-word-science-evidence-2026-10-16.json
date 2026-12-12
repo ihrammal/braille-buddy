@@ -1,0 +1,7039 @@
+{
+  "source_path": "source_material/review_archive/iman-2026-10-22/نظام برايل العربي المطور (معدل).docx",
+  "sha256": "7ce9d0c933dc8992a5c70002330c502427456d453de1bf8d4fd2536464256b12",
+  "approval_basis": "Explicit user approval of supplied Word reference, chat 2026-10-16",
+  "production_changed": false,
+  "source_records": [
+    {
+      "section": "science",
+      "source_row": 1,
+      "source_block": 999,
+      "source_text": "1: الحجم- ح - 126-156-345    ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠱⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 2,
+      "source_block": 1000,
+      "source_text": "2: مليمتر مكعب - ملم أس3 – 134-123-134-25   ",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠍⠇⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 3,
+      "source_block": 1001,
+      "source_text": "3: سنتيمتر مكعب - سم أس3 – 234-134-25",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠎⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 4,
+      "source_block": 1002,
+      "source_text": "4: ديسيمتر مكعب – دسم أس3 – 145-234-134-25",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠙⠎⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 5,
+      "source_block": 1003,
+      "source_text": "5: متر مكعب – م أس3 – 134-25",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 6,
+      "source_block": 1004,
+      "source_text": "6: ديكامتر مكعب- دكم أس 3 – 145-13-134-25",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠙⠅⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 7,
+      "source_block": 1005,
+      "source_text": "7: هكتومتر مكعب – هكم أس3 – 125-13-134-25",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠓⠅⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 8,
+      "source_block": 1006,
+      "source_text": "8: كيلومتر مكعب – كلم أس3 – 13-123-134-25",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠅⠇⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 9,
+      "source_block": 1010,
+      "source_text": "9: مليلتر -ملل – 134-123-123",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠍⠇⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 10,
+      "source_block": 1011,
+      "source_text": "10: سنتيلتر- سل – 234-123",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠎⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 11,
+      "source_block": 1012,
+      "source_text": "11: ديسيلتر- دسل- 145-234-123",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠙⠎⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 12,
+      "source_block": 1013,
+      "source_text": "12: لتر - ل - 123",
+      "cells": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 13,
+      "source_block": 1014,
+      "source_text": "13: ديكالتر - دكل – 145-13-123",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠙⠅⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 14,
+      "source_block": 1015,
+      "source_text": "14: هكتولتر - هكل- 125-13-123",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠓⠅⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 15,
+      "source_block": 1016,
+      "source_text": "15: كيلولتر- كلل – 13-123-123",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠅⠇⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 16,
+      "source_block": 1020,
+      "source_text": "16: الكتلة – ك – 126-13-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠅⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 17,
+      "source_block": 1021,
+      "source_text": "17: مليجرام – ملجم – 134-123-245-134",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠍⠇⠚⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 18,
+      "source_block": 1022,
+      "source_text": "18: الجرام- جم – 245-134",
+      "cells": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠚⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 19,
+      "source_block": 1023,
+      "source_text": "19: الكيلو جرام  - كجم 13-245-134",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠅⠚⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 20,
+      "source_block": 1024,
+      "source_text": "20: الطن – طن – 23456-1345",
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠾⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 21,
+      "source_block": 1028,
+      "source_text": "21: الكثافة- ث – 126-1456-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠹⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 22,
+      "source_block": 1029,
+      "source_text": "22: جرام/ سنتميتر مكعب – جم/ سم أس3 – 245-134-34-234-134-25",
+      "cells": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠚⠍⠌⠎⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 23,
+      "source_block": 1030,
+      "source_text": "23: كيلوجرام/ متر مكعب –  كجم/م أس3 – 13-245-134-34-134-25",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠅⠚⠍⠌⠍⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 24,
+      "source_block": 1034,
+      "source_text": "24: السرعة-ع – 126-12356-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠷⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 25,
+      "source_block": 1035,
+      "source_text": "25: متر/ ثانية -  م/ث – 134-34-1456",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠍⠌⠹",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 26,
+      "source_block": 1036,
+      "source_text": "26: كيلو متر / ساعة - كلم/س – 13-123-134-34-234",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠅⠇⠍⠌⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 27,
+      "source_block": 1040,
+      "source_text": "27: المسافة – ف – 126-124-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠋⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 28,
+      "source_block": 1041,
+      "source_text": "28: مليمتر- ملم – 134-123-134",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠍⠇⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 29,
+      "source_block": 1043,
+      "source_text": "29: سنتيمتر – سم – 234-134",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠎⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 30,
+      "source_block": 1044,
+      "source_text": "30: ديسيمتر – دسم – 145-234-134",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠙⠎⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 31,
+      "source_block": 1045,
+      "source_text": "31: متر – م - 134",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 32,
+      "source_block": 1046,
+      "source_text": "32: ديكامتر- دكم – 145-13-134",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠙⠅⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 33,
+      "source_block": 1047,
+      "source_text": "33: هكتومتر – هكم – 125-13-134",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠓⠅⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 34,
+      "source_block": 1048,
+      "source_text": "34: كيلومتر – كلم – 13-123-134",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠅⠇⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 35,
+      "source_block": 1052,
+      "source_text": "35: الزمن - ز – 126-1356-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠵⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 36,
+      "source_block": 1053,
+      "source_text": "36: الدقيقة - د - 145",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 37,
+      "source_block": 1054,
+      "source_text": "37: الثانية- ث - 1456",
+      "cells": [
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠹",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 38,
+      "source_block": 1055,
+      "source_text": "38: الساعة- س - 234",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 39,
+      "source_block": 1059,
+      "source_text": "39: المساحة – س – 126-234-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠎⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 40,
+      "source_block": 1060,
+      "source_text": "40: مليمتر مربع – ملم أس2 – 134-123-134-23",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠍⠇⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 41,
+      "source_block": 1061,
+      "source_text": "41: سنتيمتر مربع – سم أس2 – 234-134-23",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠎⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 42,
+      "source_block": 1062,
+      "source_text": "42: ديسيمتر مربع- دسم أس2 – 145-234-134-23",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠙⠎⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 43,
+      "source_block": 1063,
+      "source_text": "43: متر مربع – م أس2 – 134-23",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 44,
+      "source_block": 1064,
+      "source_text": "44: ديكامتر مربع - دكم أس2 – 145-13-134-23",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠙⠅⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 45,
+      "source_block": 1065,
+      "source_text": "45: هكتومتر مربع- هكم أس2 – 125-13-134-23",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠓⠅⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 46,
+      "source_block": 1066,
+      "source_text": "46: كيلومتر مربع- كلم أس2 – 13-123-134-23",
+      "cells": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠅⠇⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 47,
+      "source_block": 1070,
+      "source_text": "47: الطاقة  - ط – 126-23456-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 48,
+      "source_block": 1071,
+      "source_text": "48: الشغل – ش – 126-146-345  ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠩⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 49,
+      "source_block": 1072,
+      "source_text": "49: الطاقة الحركية – طح – 126-23456-156-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠱⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 50,
+      "source_block": 1073,
+      "source_text": "50: الطاقة الكامنة  - طك – 126-23456-13-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠅⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 51,
+      "source_block": 1074,
+      "source_text": "51: الطاقة الكهربائية – طه – 126-23456-125-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠓⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 52,
+      "source_block": 1075,
+      "source_text": "52: الطاقة الحرارية – طر – 126-23456-1235-345  ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠗⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 53,
+      "source_block": 1076,
+      "source_text": "53: الطاقة الكيميائية – طم – 126-23456-134-345 ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠍⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 54,
+      "source_block": 1077,
+      "source_text": "54: الطاقة المغناطيسية – طغ – 126-23456-126-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠣⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 55,
+      "source_block": 1078,
+      "source_text": "55: الطاقة النووية  - طن – 126-23456-1345-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠝⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 56,
+      "source_block": 1079,
+      "source_text": "56: الطاقة الضوئية – طض – 126-23456-1246-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠫⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 57,
+      "source_block": 1080,
+      "source_text": "57: الطاقة الشمسية – طش – 126-23456-146-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠩⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 58,
+      "source_block": 1081,
+      "source_text": "58: الطاقة الصوتية – طص – 126-23456-12346-345  ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠯⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 59,
+      "source_block": 1082,
+      "source_text": "59: القوة – ق – 126-12345-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠟⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 60,
+      "source_block": 1083,
+      "source_text": "60: النيوتن – ن - 1345",
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 61,
+      "source_block": 1084,
+      "source_text": "61: الضغط – ض – 126-1246-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠫⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 62,
+      "source_block": 1085,
+      "source_text": "62: نيوتن لكل متر مربع – ن/م أس2 - 1345-34-134-23",
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠝⠌⠍⠆",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 63,
+      "source_block": 1086,
+      "source_text": "63: السعة الحرارية  - سع – 126-234-12356-345 ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠎⠷⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 64,
+      "source_block": 1087,
+      "source_text": "64: كمية الحرارة – ك – 126 -6-13-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠠⠅⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 65,
+      "source_block": 1088,
+      "source_text": "65: درجة الحرارة المطلقة – 126-356-23456-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠴⠾⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 66,
+      "source_block": 1089,
+      "source_text": "66: الحرارة النوعية  - ن – 126-1345-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠝⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 67,
+      "source_block": 1090,
+      "source_text": "67:  مقدار التغير في درجة الحرارة – 12456 -14-356",
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠻⠉⠴",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 68,
+      "source_block": 1091,
+      "source_text": "68:الرطوبة النسبية – ط س – 126-23456-234-345  ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠾⠎⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 69,
+      "source_block": 1092,
+      "source_text": "69: الذائبية – ذب – 126-2346-12-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠮⠃⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 70,
+      "source_block": 1093,
+      "source_text": "70: معامل التمدد الطولي - مل – 126-134-123-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠇⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 71,
+      "source_block": 1094,
+      "source_text": "71: معامل التمدد السطحي – مس – 126-134-234-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠎⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 72,
+      "source_block": 1095,
+      "source_text": "72: معامل التمدد الحجمي – مح – 126-134-156-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠱⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 73,
+      "source_block": 1096,
+      "source_text": "73: معامل التمدد الظاهري – مه – 126-134-125—345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠓⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 74,
+      "source_block": 1097,
+      "source_text": "74: معامل التمدد الحقيقي – مق – 126-134-12345-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠟⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 75,
+      "source_block": 1098,
+      "source_text": "75: معامل زيادة الضغط – مض – 126-134-1246-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠫⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 76,
+      "source_block": 1099,
+      "source_text": "76: معامل يونج  - مي – 126-134-24-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠊⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 77,
+      "source_block": 1100,
+      "source_text": "77: المكافئ الماني  - كم – 126-13-134-345 ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠅⠍⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 78,
+      "source_block": 1101,
+      "source_text": "78: القوة المتجهة لليمين  - ق مع رسم سهم لليمين – 12345-25-135",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠟⠒⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 79,
+      "source_block": 1102,
+      "source_text": "79: القوة المتجهة لليسار  - ق مع رسم سهم لليسار – 12345-246-25",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠟⠪⠒",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 80,
+      "source_block": 1103,
+      "source_text": "80: القوة المتجهة للأعلى – ق مع رسم سهم للأعلى – 12345-25-24",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠟⠒⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 81,
+      "source_block": 1104,
+      "source_text": "81: القوة المتجهة للأسفل – ق مع رسم سهم للأسفل – 12345-25-26",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "braille": "⠟⠒⠢",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 82,
+      "source_block": 1105,
+      "source_text": "82: الجاذبية الأرضية  - ج – 126-245-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠚⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 83,
+      "source_block": 1106,
+      "source_text": "83: الثقل  -ثق – 126-1456-12345-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠹⠟⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 84,
+      "source_block": 1107,
+      "source_text": "84: الاستطالة – رسم مثلث ثم ل – 12456-14-123",
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠻⠉⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 85,
+      "source_block": 1108,
+      "source_text": "85: الميكرون  - رسم موجة – 46-134",
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠨⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 86,
+      "source_block": 1109,
+      "source_text": "86: انجستروم – A – 45-1",
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠘⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 87,
+      "source_block": 1110,
+      "source_text": "87: الهرتز – Hz – 125-1356",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠓⠵",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 88,
+      "source_block": 1111,
+      "source_text": "88: أمبير (وحدة قياس شدة التيّار) – أ - 34",
+      "cells": [
+        [
+          3,
+          4
+        ]
+      ],
+      "braille": "⠌",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 89,
+      "source_block": 1112,
+      "source_text": "89: المقاومة الكهربائية – مك – 126-134-13-345",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠣⠍⠅⠜",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 90,
+      "source_block": 1113,
+      "source_text": "90: وحدة قياس المقاومة – أوم – 34-2456-134 ",
+      "cells": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠌⠺⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "science",
+      "source_row": 91,
+      "source_block": 1114,
+      "source_text": "91: وحدة قياس الجهد أو فرق الجهد - الفولت V - 1236",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠧",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 1,
+      "source_block": 1123,
+      "source_text": "1- أكتينيوم: Ac- 5- 1- 14",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "braille": "⠐⠁⠉",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 2,
+      "source_block": 1124,
+      "source_text": "2- فضة: Ag 5- 1- 1245",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠁⠛",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 3,
+      "source_block": 1125,
+      "source_text": "3- ألمنيوم: Al 5- 1- 123 ",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠐⠁⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 4,
+      "source_block": 1126,
+      "source_text": "4- أمريكيوم: Am 5- 1- 134 ",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠁⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 5,
+      "source_block": 1128,
+      "source_text": "5- أرجون: Ar 5- 1- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠁⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 6,
+      "source_block": 1129,
+      "source_text": "6- زرنيخ: AS 5- 1- 234",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠁⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 7,
+      "source_block": 1130,
+      "source_text": "7- أستاتين: At 5- 1- 2345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠁⠞",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 8,
+      "source_block": 1131,
+      "source_text": "8- الذهب: Au 5- 1- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠁⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 9,
+      "source_block": 1132,
+      "source_text": "9- بورون: B 6- 12",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠠⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 10,
+      "source_block": 1133,
+      "source_text": "10- باريوم: Ba 5- 12- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠃⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 11,
+      "source_block": 1134,
+      "source_text": "11- بريليوم: Be 5- 12- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠃⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 12,
+      "source_block": 1135,
+      "source_text": "12- بزموت: Bi 5- 12- 24 ",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠃⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 13,
+      "source_block": 1136,
+      "source_text": "13- بركليوم: Bk 5- 12- 13",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "braille": "⠐⠃⠅",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 14,
+      "source_block": 1137,
+      "source_text": "14- بروم: Br 5- 12- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠃⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 15,
+      "source_block": 1138,
+      "source_text": "15- كربون: C 6- 14",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "braille": "⠠⠉",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 16,
+      "source_block": 1139,
+      "source_text": "16- كالسيوم: Ca 5- 14- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠉⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 17,
+      "source_block": 1140,
+      "source_text": "17- كاديوم: Cd 5- 14- 145",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠉⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 18,
+      "source_block": 1141,
+      "source_text": "18- سيريوم: Ce 5- 14- 15 ",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠉⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 19,
+      "source_block": 1142,
+      "source_text": "19- كالفورنيوم: Cf 5- 14- 124",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠉⠋",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 20,
+      "source_block": 1143,
+      "source_text": "20- كلور: Cl 5- 14- 123",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠐⠉⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 21,
+      "source_block": 1144,
+      "source_text": "21- كوريوم: Cm 5- 14- 134",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠉⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 22,
+      "source_block": 1145,
+      "source_text": "22- كوبلت: Co 5- 14- 135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠉⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 23,
+      "source_block": 1146,
+      "source_text": "23- كروم: Cr 5- 14- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠉⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 24,
+      "source_block": 1147,
+      "source_text": "24- سيزيوم: Cs 5- 14- 234",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠉⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 25,
+      "source_block": 1148,
+      "source_text": "25- نحاس: Cu 5- 14- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠉⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 26,
+      "source_block": 1149,
+      "source_text": "26- دسبروزيوم: Dy 5- 145- 13456",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠐⠙⠽",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 27,
+      "source_block": 1150,
+      "source_text": "27- إربيوم: Er 5- 15- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠑⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 28,
+      "source_block": 1151,
+      "source_text": "28- أينشتانيوم: Es 5- 15- 234",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠑⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 29,
+      "source_block": 1152,
+      "source_text": "29- يوروبيوم: Eu 5- 15- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠑⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 30,
+      "source_block": 1153,
+      "source_text": "30- فلور: F 6- 124",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "braille": "⠠⠋",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 31,
+      "source_block": 1154,
+      "source_text": "31- حديد: Fe 5- 124- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠋⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 32,
+      "source_block": 1155,
+      "source_text": "32- فرميوم: Fm 5- 124- 134",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠋⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 33,
+      "source_block": 1156,
+      "source_text": "33- فرانسيوم: Fr 5- 124- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠋⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 34,
+      "source_block": 1157,
+      "source_text": "34- جالييوم: Ga 5- 1245- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠛⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 35,
+      "source_block": 1158,
+      "source_text": "35- جادولينيوم: Gd 5- 1245- 145",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠛⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 36,
+      "source_block": 1159,
+      "source_text": "36- جرمانيوم: Ge 5- 1245- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠛⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 37,
+      "source_block": 1160,
+      "source_text": "37- هيدروجين: H 6- 125",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "braille": "⠠⠓",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 38,
+      "source_block": 1161,
+      "source_text": "38- هيليوم: He 5- 125- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠓⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 39,
+      "source_block": 1162,
+      "source_text": "39- هفنيوم: Hf 5- 125- 124",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠓⠋",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 40,
+      "source_block": 1163,
+      "source_text": "40- زنبق: Hg 5- 125- 1245",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠓⠛",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 41,
+      "source_block": 1164,
+      "source_text": "41- هولميوم: Ho 5- 125- 135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠓⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 42,
+      "source_block": 1165,
+      "source_text": "42- يود: I 6- 24",
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠠⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 43,
+      "source_block": 1166,
+      "source_text": "43- إنديوم: In 5- 24- 1345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠊⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 44,
+      "source_block": 1167,
+      "source_text": "44- أريديوم: Ir 5- 24- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠊⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 45,
+      "source_block": 1168,
+      "source_text": "45- بوتاسيوم: K 6- 13",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "braille": "⠠⠅",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 46,
+      "source_block": 1169,
+      "source_text": "46- كريبتون: Kr 5- 13- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠅⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 47,
+      "source_block": 1170,
+      "source_text": "47- لانثانوم: La 5- 123- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠇⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 48,
+      "source_block": 1171,
+      "source_text": "48- ليثيوم: Li 5- 123- 24",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠇⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 49,
+      "source_block": 1172,
+      "source_text": "49- لورانسيوم: Lr 5- 123- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠇⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 50,
+      "source_block": 1173,
+      "source_text": "50- لوتينيوم: Lu 5- 123- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠇⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 51,
+      "source_block": 1174,
+      "source_text": "51- مندليفيوم: Md 5- 134- 145",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠍⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 52,
+      "source_block": 1175,
+      "source_text": "52- مغنيسيوم: Mg 5- 134- 1245",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠍⠛",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 53,
+      "source_block": 1176,
+      "source_text": "53- منجنيز: Mn 5- 134- 1345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠍⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 54,
+      "source_block": 1177,
+      "source_text": "54- موليبدن: Mo 5- 134- 135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠍⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 55,
+      "source_block": 1178,
+      "source_text": "55- نيتروجين: N 6- 1345",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠠⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 56,
+      "source_block": 1179,
+      "source_text": "56- صوديوم: Na 5- 1345- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠝⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 57,
+      "source_block": 1180,
+      "source_text": "57- نيوبيوم: Nb 5- 1345- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠝⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 58,
+      "source_block": 1181,
+      "source_text": "58- نيوديميوم: Nd 5- 1345- 145",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠝⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 59,
+      "source_block": 1182,
+      "source_text": "59- نيون: Ne 5- 1345- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠝⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 60,
+      "source_block": 1183,
+      "source_text": "60- نيكل: Ni 5- 1345- 24",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠝⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 61,
+      "source_block": 1184,
+      "source_text": "61- نوبليوم: No 5- 1345- 135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠝⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 62,
+      "source_block": 1185,
+      "source_text": "62- نبتونيوم: Np 5- 1345- 1234",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠝⠏",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 63,
+      "source_block": 1186,
+      "source_text": "63- أكسجين: O 6- 135",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠠⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 64,
+      "source_block": 1187,
+      "source_text": "64- أوزميوم: Os 5- 135- 234",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠕⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 65,
+      "source_block": 1188,
+      "source_text": "65- فوسفور: P 6- 1234",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠠⠏",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 66,
+      "source_block": 1189,
+      "source_text": "66- بروتكتينيوم: Pa 5- 1234- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠏⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 67,
+      "source_block": 1190,
+      "source_text": "67- رصاص: Pb 5- 1234- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠏⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 68,
+      "source_block": 1191,
+      "source_text": "68- بلاديوم: Pd 5- 1234- 145",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠏⠙",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 69,
+      "source_block": 1192,
+      "source_text": "69- بروموثيوم: Pm، 5- 1234- 134",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠏⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 70,
+      "source_block": 1193,
+      "source_text": "70- بولونيوم: Po 5- 1234- 135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠏⠕",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 71,
+      "source_block": 1194,
+      "source_text": "71- براسيوديميوم: Pr 5- 1234- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠏⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 72,
+      "source_block": 1195,
+      "source_text": "72- بلاتين: Pt 5- 1234- 2345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠏⠞",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 73,
+      "source_block": 1196,
+      "source_text": "73- بلوتونيوم: Pu 5- 1234- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠏⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 74,
+      "source_block": 1197,
+      "source_text": "74- راديوم: Ra 5- 1235- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠗⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 75,
+      "source_block": 1198,
+      "source_text": "75- روبيديوم: Rb 5- 1235- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠗⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 76,
+      "source_block": 1199,
+      "source_text": "76- رينيوم: Re 5- 1235- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠗⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 77,
+      "source_block": 1200,
+      "source_text": "77- روديوم: Rh 5- 1235- 125",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "braille": "⠐⠗⠓",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 78,
+      "source_block": 1201,
+      "source_text": "78- رادون: Rn 5- 1235- 1345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠗⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 79,
+      "source_block": 1202,
+      "source_text": "79- روثينيوم: Ru 5- 1235- 136",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠐⠗⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 80,
+      "source_block": 1203,
+      "source_text": "80- كبريت: S 6- 234",
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠠⠎",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 81,
+      "source_block": 1204,
+      "source_text": "81- أنتيمون: Sb 5- 234- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠎⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 82,
+      "source_block": 1205,
+      "source_text": "82- سكانديوم: Sc 5- 234- 14",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "braille": "⠐⠎⠉",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 83,
+      "source_block": 1206,
+      "source_text": "83- سيلينيوم: Se 5- 234- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠎⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 84,
+      "source_block": 1207,
+      "source_text": "84- سليكون: Si 5- 234- 24",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠎⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 85,
+      "source_block": 1208,
+      "source_text": "85- ساماريوم: Sm 5- 234- 134",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠎⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 86,
+      "source_block": 1209,
+      "source_text": "86- قصدير: Sn 5- 234- 1345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠎⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 87,
+      "source_block": 1210,
+      "source_text": "87- سترونشيوم: Sr 5- 234- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠎⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 88,
+      "source_block": 1211,
+      "source_text": "88- تانتالم: Ta 5- 2345- 1",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ]
+      ],
+      "braille": "⠐⠞⠁",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 89,
+      "source_block": 1212,
+      "source_text": "89- تريبيوم: Tb 5- 2345- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠞⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 90,
+      "source_block": 1213,
+      "source_text": "90- تكنيتيوم: Tc 5- 2345- 14",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "braille": "⠐⠞⠉",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 91,
+      "source_block": 1214,
+      "source_text": "91- تيلوريوم: Te 5- 2345- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠞⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 92,
+      "source_block": 1215,
+      "source_text": "92- ثوريوم: Th 5- 2345- 125",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "braille": "⠐⠞⠓",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 93,
+      "source_block": 1216,
+      "source_text": "93- تيتانيوم: Ti 5- 2345- 24",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "braille": "⠐⠞⠊",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 94,
+      "source_block": 1217,
+      "source_text": "94- ثاليوم: Tl 5- 2345- 123",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠐⠞⠇",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 95,
+      "source_block": 1218,
+      "source_text": "95- ثوليوم: Tm 5- 2345- 134",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "braille": "⠐⠞⠍",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 96,
+      "source_block": 1219,
+      "source_text": "96- يورانيوم: U 6- 136",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠠⠥",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 97,
+      "source_block": 1220,
+      "source_text": "97- فانيديوم: V 6- 1236",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠠⠧",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 98,
+      "source_block": 1221,
+      "source_text": "98- تنجستن: W 6- 2456",
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠠⠺",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 99,
+      "source_block": 1222,
+      "source_text": "99- زينون: Xe 5- 1346- 15",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "braille": "⠐⠭⠑",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 100,
+      "source_block": 1223,
+      "source_text": "100- يتريوم: Y 6- 13456",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠠⠽",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 101,
+      "source_block": 1224,
+      "source_text": "101- يتربيوم: Yb 5- 13456- 12",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "braille": "⠐⠽⠃",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 102,
+      "source_block": 1225,
+      "source_text": "102- زنك: Zn 5- 1356- 1345",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "braille": "⠐⠵⠝",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    },
+    {
+      "section": "elements",
+      "source_row": 103,
+      "source_block": 1226,
+      "source_text": "103- زركونيوم: Zr 5- 1356- 1235",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠵⠗",
+      "approval_basis": "User explicitly approved supplied Word reference in chat on 2026-10-16",
+      "status": "USER_APPROVED_SOURCE_TRANSCRIPTION"
+    }
+  ],
+  "differences": [
+    {
+      "source_row": 16,
+      "name": "الكتلة",
+      "previous_review_id": "arabic-science-review-002-008",
+      "previous_cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "word_cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "word_block": 1020,
+      "word_source_text": "16: الكتلة – ك – 126-13-345"
+    },
+    {
+      "source_row": 22,
+      "name": "جرام لكل سنتيمتر مكعب",
+      "previous_review_id": "arabic-science-review-002-014",
+      "previous_cells": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "word_cells": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "word_block": 1029,
+      "word_source_text": "22: جرام/ سنتميتر مكعب – جم/ سم أس3 – 245-134-34-234-134-25"
+    },
+    {
+      "source_row": 23,
+      "name": "كيلوجرام لكل متر مكعب",
+      "previous_review_id": "arabic-science-review-002-015",
+      "previous_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "word_cells": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "word_block": 1030,
+      "word_source_text": "23: كيلوجرام/ متر مكعب –  كجم/م أس3 – 13-245-134-34-134-25"
+    },
+    {
+      "source_row": 74,
+      "name": "معامل التمدد الحقيقي",
+      "previous_review_id": "arabic-science-review-002-066",
+      "previous_cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "word_cells": [
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "word_block": 1097,
+      "word_source_text": "74: معامل التمدد الحقيقي – مق – 126-134-12345-345"
+    },
+    {
+      "source_row": 90,
+      "name": "أوم، وحدة المقاومة",
+      "previous_review_id": "arabic-science-review-002-082",
+      "previous_cells": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "word_cells": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "word_block": 1113,
+      "word_source_text": "90: وحدة قياس المقاومة – أوم – 34-2456-134 "
+    }
+  ],
+  "examples": [
+    {
+      "name": "أكسيد النيتروجين",
+      "source_block": 1231,
+      "source_text": "  مثال: أكسيد النيتروجين — No – 6-1345-135  ",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠠⠝⠕"
+    },
+    {
+      "name": "أكسيد النحاس",
+      "source_block": 1234,
+      "source_text": "Cuo – 5-14-136-135",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠐⠉⠥⠕"
+    },
+    {
+      "name": "حمض الهيدروكلوريك",
+      "source_block": 1237,
+      "source_text": "Hcl – 6-125-5-14-123",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠠⠓⠐⠉⠇"
+    },
+    {
+      "name": "كلوريد الصوديوم",
+      "source_block": 1240,
+      "source_text": "Nacl – 5-1345-1-5-14-123",
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "braille": "⠐⠝⠁⠐⠉⠇"
+    },
+    {
+      "name": "خمس جزيئات من أكسيد النحاس",
+      "source_block": 1248,
+      "source_text": "5Cuo – 3456-15-5- 14- 136- 135",
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠼⠑⠐⠉⠥⠕"
+    },
+    {
+      "name": "جزيء الأكسجين",
+      "source_block": 1251,
+      "source_text": "O2 – 6-135-23",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠠⠕⠆"
+    },
+    {
+      "name": "جزيء الماء",
+      "source_block": 1253,
+      "source_text": "H2O – 6-125-23-135",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠠⠓⠆⠕"
+    },
+    {
+      "name": "أيون الهيدروجين",
+      "source_block": 1259,
+      "source_text": "H+ - 6-125-56-235",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠠⠓⠰⠖"
+    },
+    {
+      "name": "الكبريتات",
+      "source_block": 1261,
+      "source_text": "So4 – 6- 234- 135- 256- 56- 36- 36",
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "braille": "⠠⠎⠕⠲⠰⠤⠤"
+    },
+    {
+      "name": "الأمونيوم",
+      "source_block": 1264,
+      "source_text": "NH4+ – 12356- 6- 1345- 125- 256- 23456- 56- 235",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠷⠠⠝⠓⠲⠾⠰⠖"
+    },
+    {
+      "name": "الأكسجين: الكتلة والعدد الذري",
+      "source_block": 1274,
+      "source_text": "6-135-3456—1—124-236",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "braille": "⠠⠕⠼⠁⠋⠦"
+    },
+    {
+      "name": "سهم التفاعل العكسي",
+      "source_block": 1279,
+      "source_text": "- 246-25-135",
+      "cells": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠪⠒⠕"
+    },
+    {
+      "name": "سهم النواتج",
+      "source_block": 1282,
+      "source_text": "- 25-135",
+      "cells": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "braille": "⠒⠕"
+    },
+    {
+      "name": "الإيثان",
+      "source_block": 1297,
+      "source_text": "6-125-25-14-4-14-125-25 ",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "braille": "⠠⠓⠒⠉⠈⠉⠓⠒"
+    },
+    {
+      "name": "الإيثيلين",
+      "source_block": 1301,
+      "source_text": " 6-125-23-14-45-14-125-23",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠠⠓⠆⠉⠘⠉⠓⠆"
+    },
+    {
+      "name": "الأسيتيلين",
+      "source_block": 1305,
+      "source_text": "6-125-14-456-14-125",
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "braille": "⠠⠓⠉⠸⠉⠓"
+    },
+    {
+      "name": "وحدة الكتلة الذرية",
+      "source_block": 1309,
+      "source_text": "رمز وحدة الكتلة الذرية- و.ك.ذ – 245- 256- 13- 256- 2346- 256",
+      "cells": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "braille": "⠚⠲⠅⠲⠮⠲"
+    },
+    {
+      "name": "عامل H2 فوق السهم",
+      "source_block": 1333,
+      "source_text": "  H2 وضعت فوق السهم – 25-135-346- 6- 125-23",
+      "cells": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "braille": "⠒⠕⠬⠠⠓⠆"
+    }
+  ],
+  "ambiguous_sequences": [
+    {
+      "source_block": 1255,
+      "source_text": "Ca(OH)2 – 5-14-ا-126-135-125-345-23",
+      "issue": "Arabic letter ف or ا occurs in the cell sequence; preserve literally and clarify interpretation before normalization."
+    },
+    {
+      "source_block": 1270,
+      "source_text": "Na (2,8,1) – 5-1345-1 فراغ 126-3456-12-3456-125-3456-ا-345",
+      "issue": "Arabic letter ف or ا occurs in the cell sequence; preserve literally and clarify interpretation before normalization."
+    },
+    {
+      "source_block": 1288,
+      "source_text": "رمز الصلبS   – 126-ف-234-345",
+      "issue": "Arabic letter ف or ا occurs in the cell sequence; preserve literally and clarify interpretation before normalization."
+    },
+    {
+      "source_block": 1289,
+      "source_text": "رمز المحلولaq   – 126-ا-12345-345",
+      "issue": "Arabic letter ف or ا occurs in the cell sequence; preserve literally and clarify interpretation before normalization."
+    },
+    {
+      "source_block": 1323,
+      "source_text": "ثابت أفوجادرو – ث أ – 126 فراغ 1456-ا-345",
+      "issue": "Arabic letter ف or ا occurs in the cell sequence; preserve literally and clarify interpretation before normalization."
+    }
+  ],
+  "science_section_text": [
+    {
+      "block": 962,
+      "text": "    الفصل الرابع"
+    },
+    {
+      "block": 963,
+      "text": "    العلوم الطبيعية"
+    },
+    {
+      "block": 965,
+      "text": "  يشتمل هذا الفصل على:"
+    },
+    {
+      "block": 966,
+      "text": "  1. ضوابط استخدام رموز العلوم الطبيعية."
+    },
+    {
+      "block": 967,
+      "text": "  2.  الرموز المستخدمة في العلوم الطبيعية."
+    },
+    {
+      "block": 968,
+      "text": "  3. طريقة كتابة العناصر الكيميائية ورموزها."
+    },
+    {
+      "block": 969,
+      "text": "  4. طريقة كتابة صيغ المركبات."
+    },
+    {
+      "block": 970,
+      "text": "  5. طريقة كتابة الصيغ الجزيئية. "
+    },
+    {
+      "block": 971,
+      "text": "  6. طريقة كتابة التوزيع الإلكتروني."
+    },
+    {
+      "block": 972,
+      "text": "  7.  الأسهم في المعادلات الكيميائية."
+    },
+    {
+      "block": 973,
+      "text": "  8. الرموز الدالة على حالة المواد الكيميائية واتجاه الغاز المتصاعد والمادة المترسبة."
+    },
+    {
+      "block": 974,
+      "text": "  9. طريقة كتابة الروابط الكيميائية بين ذرات المركبات."
+    },
+    {
+      "block": 975,
+      "text": "  10. بعض الرموز التي تتعلق بعناصر الجدول الدوري وتركيزات التفاعلات الكيميائية."
+    },
+    {
+      "block": 976,
+      "text": "  11. بعض الثوابت الكيميائية."
+    },
+    {
+      "block": 977,
+      "text": "  ملاحظة :"
+    },
+    {
+      "block": 978,
+      "text": "  1- تم تكرار بعض الرموز التي وردت في الفصل الثالث الخاص بالرياضيات في هذا الفصل للحاجة الماسة لها في العلوم الطبيعية. "
+    },
+    {
+      "block": 979,
+      "text": " أولا: ضوابط استخدام رموز العلوم الطبيعية:"
+    },
+    {
+      "block": 980,
+      "text": "  1. استخدام الخلية الواحدة مقدم على استخدام الخليتين بحيث تعطى الأولوية للرموز الشائعة المتكررة."
+    },
+    {
+      "block": 981,
+      "text": "  2. يكون للعملية وتفرعاتها رمز واحد."
+    },
+    {
+      "block": 982,
+      "text": "  3. تؤخذ رموز الوحدات من اللغة العربية ما أمكن ذلك."
+    },
+    {
+      "block": 983,
+      "text": "  4. تغطية معظم الرموز التي يحتاجها الكفيف في الوطن العربي."
+    },
+    {
+      "block": 984,
+      "text": "  5. إذا كان عدد خلايا الرمز مقاربا لحروفه الأصلية فلا يختصر وتكتب حروفه كاملة مثل: يوم، سنة، طن، شهر."
+    },
+    {
+      "block": 985,
+      "text": " 6. يوضع رمز كل ظاهرة طبيعية بين قوسين هلاليين، ما عدا أنواع القوى المتجهة فتكتب دون أقواس"
+    },
+    {
+      "block": 986,
+      "text": "  7. يستخدم خط الكسر 34 في الوحدات المركبة."
+    },
+    {
+      "block": 987,
+      "text": "  8. توضع الأمثلة لتوضيح بعض الرموز."
+    },
+    {
+      "block": 988,
+      "text": "  9. الأصل عدم ترك فراغات ما لم ينص على ذلك عند الرمز."
+    },
+    {
+      "block": 989,
+      "text": "  10. ليس هناك علامة تجزئة في المعادلات الكيميائية ، وعند الحاجة للتجزئة لضيق السطر، يجب أن يكون ذلك قبل رمز علامة الموجب أو قبل السهم المشير إلى ناتج التفاعل."
+    },
+    {
+      "block": 990,
+      "text": "  11. جميع رموز الوحدات تأتي بعد العدد ويكون بينهما فراغ."
+    },
+    {
+      "block": 991,
+      "text": "  12. أن يحاكي الرمز ببرايل الرمز بالخط العادي ما أمكن ذلك."
+    },
+    {
+      "block": 992,
+      "text": "  13. عدم استخدام رموز الاختصارات عند نثر القوانين."
+    },
+    {
+      "block": 993,
+      "text": "  14. تعتمد جميع رموز الرياضيات للعلوم والعكس صحيح. "
+    },
+    {
+      "block": 995,
+      "text": "    ثانياً: الرموز المستخدمة في العلوم الطبيعية"
+    },
+    {
+      "block": 996,
+      "text": "     الحجم ووحداته"
+    },
+    {
+      "block": 998,
+      "text": "الرقم التسلسلي: أسم الرمز – الرمز - النقاط"
+    },
+    {
+      "block": 999,
+      "text": "1: الحجم- ح - 126-156-345    "
+    },
+    {
+      "block": 1000,
+      "text": "2: مليمتر مكعب - ملم أس3 – 134-123-134-25   "
+    },
+    {
+      "block": 1001,
+      "text": "3: سنتيمتر مكعب - سم أس3 – 234-134-25"
+    },
+    {
+      "block": 1002,
+      "text": "4: ديسيمتر مكعب – دسم أس3 – 145-234-134-25"
+    },
+    {
+      "block": 1003,
+      "text": "5: متر مكعب – م أس3 – 134-25"
+    },
+    {
+      "block": 1004,
+      "text": "6: ديكامتر مكعب- دكم أس 3 – 145-13-134-25"
+    },
+    {
+      "block": 1005,
+      "text": "7: هكتومتر مكعب – هكم أس3 – 125-13-134-25"
+    },
+    {
+      "block": 1006,
+      "text": "8: كيلومتر مكعب – كلم أس3 – 13-123-134-25"
+    },
+    {
+      "block": 1008,
+      "text": "    وحدات السعة"
+    },
+    {
+      "block": 1010,
+      "text": "9: مليلتر -ملل – 134-123-123"
+    },
+    {
+      "block": 1011,
+      "text": "10: سنتيلتر- سل – 234-123"
+    },
+    {
+      "block": 1012,
+      "text": "11: ديسيلتر- دسل- 145-234-123"
+    },
+    {
+      "block": 1013,
+      "text": "12: لتر - ل - 123"
+    },
+    {
+      "block": 1014,
+      "text": "13: ديكالتر - دكل – 145-13-123"
+    },
+    {
+      "block": 1015,
+      "text": "14: هكتولتر - هكل- 125-13-123"
+    },
+    {
+      "block": 1016,
+      "text": "15: كيلولتر- كلل – 13-123-123"
+    },
+    {
+      "block": 1018,
+      "text": "    الكتلة ووحداتها"
+    },
+    {
+      "block": 1020,
+      "text": "16: الكتلة – ك – 126-13-345"
+    },
+    {
+      "block": 1021,
+      "text": "17: مليجرام – ملجم – 134-123-245-134"
+    },
+    {
+      "block": 1022,
+      "text": "18: الجرام- جم – 245-134"
+    },
+    {
+      "block": 1023,
+      "text": "19: الكيلو جرام  - كجم 13-245-134"
+    },
+    {
+      "block": 1024,
+      "text": "20: الطن – طن – 23456-1345"
+    },
+    {
+      "block": 1026,
+      "text": "    الكثافة ووحداتها"
+    },
+    {
+      "block": 1028,
+      "text": "21: الكثافة- ث – 126-1456-345"
+    },
+    {
+      "block": 1029,
+      "text": "22: جرام/ سنتميتر مكعب – جم/ سم أس3 – 245-134-34-234-134-25"
+    },
+    {
+      "block": 1030,
+      "text": "23: كيلوجرام/ متر مكعب –  كجم/م أس3 – 13-245-134-34-134-25"
+    },
+    {
+      "block": 1032,
+      "text": "    السرعة ووحداتها"
+    },
+    {
+      "block": 1034,
+      "text": "24: السرعة-ع – 126-12356-345"
+    },
+    {
+      "block": 1035,
+      "text": "25: متر/ ثانية -  م/ث – 134-34-1456"
+    },
+    {
+      "block": 1036,
+      "text": "26: كيلو متر / ساعة - كلم/س – 13-123-134-34-234"
+    },
+    {
+      "block": 1038,
+      "text": "    المسافة ووحداتها"
+    },
+    {
+      "block": 1040,
+      "text": "27: المسافة – ف – 126-124-345"
+    },
+    {
+      "block": 1041,
+      "text": "28: مليمتر- ملم – 134-123-134"
+    },
+    {
+      "block": 1042,
+      "text": "مثال: 13 ملم – 3456-ا-14 فراغ 134-123-134"
+    },
+    {
+      "block": 1043,
+      "text": "29: سنتيمتر – سم – 234-134"
+    },
+    {
+      "block": 1044,
+      "text": "30: ديسيمتر – دسم – 145-234-134"
+    },
+    {
+      "block": 1045,
+      "text": "31: متر – م - 134"
+    },
+    {
+      "block": 1046,
+      "text": "32: ديكامتر- دكم – 145-13-134"
+    },
+    {
+      "block": 1047,
+      "text": "33: هكتومتر – هكم – 125-13-134"
+    },
+    {
+      "block": 1048,
+      "text": "34: كيلومتر – كلم – 13-123-134"
+    },
+    {
+      "block": 1050,
+      "text": "    الزمن ووحداته"
+    },
+    {
+      "block": 1052,
+      "text": "35: الزمن - ز – 126-1356-345"
+    },
+    {
+      "block": 1053,
+      "text": "36: الدقيقة - د - 145"
+    },
+    {
+      "block": 1054,
+      "text": "37: الثانية- ث - 1456"
+    },
+    {
+      "block": 1055,
+      "text": "38: الساعة- س - 234"
+    },
+    {
+      "block": 1057,
+      "text": "    المساحة ووحداتها"
+    },
+    {
+      "block": 1059,
+      "text": "39: المساحة – س – 126-234-345"
+    },
+    {
+      "block": 1060,
+      "text": "40: مليمتر مربع – ملم أس2 – 134-123-134-23"
+    },
+    {
+      "block": 1061,
+      "text": "41: سنتيمتر مربع – سم أس2 – 234-134-23"
+    },
+    {
+      "block": 1062,
+      "text": "42: ديسيمتر مربع- دسم أس2 – 145-234-134-23"
+    },
+    {
+      "block": 1063,
+      "text": "43: متر مربع – م أس2 – 134-23"
+    },
+    {
+      "block": 1064,
+      "text": "44: ديكامتر مربع - دكم أس2 – 145-13-134-23"
+    },
+    {
+      "block": 1065,
+      "text": "45: هكتومتر مربع- هكم أس2 – 125-13-134-23"
+    },
+    {
+      "block": 1066,
+      "text": "46: كيلومتر مربع- كلم أس2 – 13-123-134-23"
+    },
+    {
+      "block": 1068,
+      "text": "    أنواع الطاقة"
+    },
+    {
+      "block": 1070,
+      "text": "47: الطاقة  - ط – 126-23456-345"
+    },
+    {
+      "block": 1071,
+      "text": "48: الشغل – ش – 126-146-345  "
+    },
+    {
+      "block": 1072,
+      "text": "49: الطاقة الحركية – طح – 126-23456-156-345"
+    },
+    {
+      "block": 1073,
+      "text": "50: الطاقة الكامنة  - طك – 126-23456-13-345"
+    },
+    {
+      "block": 1074,
+      "text": "51: الطاقة الكهربائية – طه – 126-23456-125-345"
+    },
+    {
+      "block": 1075,
+      "text": "52: الطاقة الحرارية – طر – 126-23456-1235-345  "
+    },
+    {
+      "block": 1076,
+      "text": "53: الطاقة الكيميائية – طم – 126-23456-134-345 "
+    },
+    {
+      "block": 1077,
+      "text": "54: الطاقة المغناطيسية – طغ – 126-23456-126-345"
+    },
+    {
+      "block": 1078,
+      "text": "55: الطاقة النووية  - طن – 126-23456-1345-345"
+    },
+    {
+      "block": 1079,
+      "text": "56: الطاقة الضوئية – طض – 126-23456-1246-345"
+    },
+    {
+      "block": 1080,
+      "text": "57: الطاقة الشمسية – طش – 126-23456-146-345"
+    },
+    {
+      "block": 1081,
+      "text": "58: الطاقة الصوتية – طص – 126-23456-12346-345  "
+    },
+    {
+      "block": 1082,
+      "text": "59: القوة – ق – 126-12345-345"
+    },
+    {
+      "block": 1083,
+      "text": "60: النيوتن – ن - 1345"
+    },
+    {
+      "block": 1084,
+      "text": "61: الضغط – ض – 126-1246-345"
+    },
+    {
+      "block": 1085,
+      "text": "62: نيوتن لكل متر مربع – ن/م أس2 - 1345-34-134-23"
+    },
+    {
+      "block": 1086,
+      "text": "63: السعة الحرارية  - سع – 126-234-12356-345 "
+    },
+    {
+      "block": 1087,
+      "text": "64: كمية الحرارة – ك – 126 -6-13-345"
+    },
+    {
+      "block": 1088,
+      "text": "65: درجة الحرارة المطلقة – 126-356-23456-345"
+    },
+    {
+      "block": 1089,
+      "text": "66: الحرارة النوعية  - ن – 126-1345-345"
+    },
+    {
+      "block": 1090,
+      "text": "67:  مقدار التغير في درجة الحرارة – 12456 -14-356"
+    },
+    {
+      "block": 1091,
+      "text": "68:الرطوبة النسبية – ط س – 126-23456-234-345  "
+    },
+    {
+      "block": 1092,
+      "text": "69: الذائبية – ذب – 126-2346-12-345"
+    },
+    {
+      "block": 1093,
+      "text": "70: معامل التمدد الطولي - مل – 126-134-123-345"
+    },
+    {
+      "block": 1094,
+      "text": "71: معامل التمدد السطحي – مس – 126-134-234-345"
+    },
+    {
+      "block": 1095,
+      "text": "72: معامل التمدد الحجمي – مح – 126-134-156-345"
+    },
+    {
+      "block": 1096,
+      "text": "73: معامل التمدد الظاهري – مه – 126-134-125—345"
+    },
+    {
+      "block": 1097,
+      "text": "74: معامل التمدد الحقيقي – مق – 126-134-12345-345"
+    },
+    {
+      "block": 1098,
+      "text": "75: معامل زيادة الضغط – مض – 126-134-1246-345"
+    },
+    {
+      "block": 1099,
+      "text": "76: معامل يونج  - مي – 126-134-24-345"
+    },
+    {
+      "block": 1100,
+      "text": "77: المكافئ الماني  - كم – 126-13-134-345 "
+    },
+    {
+      "block": 1101,
+      "text": "78: القوة المتجهة لليمين  - ق مع رسم سهم لليمين – 12345-25-135"
+    },
+    {
+      "block": 1102,
+      "text": "79: القوة المتجهة لليسار  - ق مع رسم سهم لليسار – 12345-246-25"
+    },
+    {
+      "block": 1103,
+      "text": "80: القوة المتجهة للأعلى – ق مع رسم سهم للأعلى – 12345-25-24"
+    },
+    {
+      "block": 1104,
+      "text": "81: القوة المتجهة للأسفل – ق مع رسم سهم للأسفل – 12345-25-26"
+    },
+    {
+      "block": 1105,
+      "text": "82: الجاذبية الأرضية  - ج – 126-245-345"
+    },
+    {
+      "block": 1106,
+      "text": "83: الثقل  -ثق – 126-1456-12345-345"
+    },
+    {
+      "block": 1107,
+      "text": "84: الاستطالة – رسم مثلث ثم ل – 12456-14-123"
+    },
+    {
+      "block": 1108,
+      "text": "85: الميكرون  - رسم موجة – 46-134"
+    },
+    {
+      "block": 1109,
+      "text": "86: انجستروم – A – 45-1"
+    },
+    {
+      "block": 1110,
+      "text": "87: الهرتز – Hz – 125-1356"
+    },
+    {
+      "block": 1111,
+      "text": "88: أمبير (وحدة قياس شدة التيّار) – أ - 34"
+    },
+    {
+      "block": 1112,
+      "text": "89: المقاومة الكهربائية – مك – 126-134-13-345"
+    },
+    {
+      "block": 1113,
+      "text": "90: وحدة قياس المقاومة – أوم – 34-2456-134 "
+    },
+    {
+      "block": 1114,
+      "text": "91: وحدة قياس الجهد أو فرق الجهد - الفولت V - 1236"
+    },
+    {
+      "block": 1116,
+      "text": "    ثانيا:- طريقة كتابة العناصر الكيميائية ورموزها"
+    },
+    {
+      "block": 1118,
+      "text": "  1. إذا كان رمز العنصر مكوناً من حرف واحد يسبق بنقطة (6)"
+    },
+    {
+      "block": 1119,
+      "text": "  2. إذا كان رمز العنصر مكوناً من حرفين يسبق بنقطة (5)"
+    },
+    {
+      "block": 1121,
+      "text": "    رموز العناصر الكيميائية مرتبة أبجديا حسب اللغة الإنجليزية"
+    },
+    {
+      "block": 1123,
+      "text": "1- أكتينيوم: Ac- 5- 1- 14"
+    },
+    {
+      "block": 1124,
+      "text": "2- فضة: Ag 5- 1- 1245"
+    },
+    {
+      "block": 1125,
+      "text": "3- ألمنيوم: Al 5- 1- 123 "
+    },
+    {
+      "block": 1126,
+      "text": "4- أمريكيوم: Am 5- 1- 134 "
+    },
+    {
+      "block": 1128,
+      "text": "5- أرجون: Ar 5- 1- 1235"
+    },
+    {
+      "block": 1129,
+      "text": "6- زرنيخ: AS 5- 1- 234"
+    },
+    {
+      "block": 1130,
+      "text": "7- أستاتين: At 5- 1- 2345"
+    },
+    {
+      "block": 1131,
+      "text": "8- الذهب: Au 5- 1- 136"
+    },
+    {
+      "block": 1132,
+      "text": "9- بورون: B 6- 12"
+    },
+    {
+      "block": 1133,
+      "text": "10- باريوم: Ba 5- 12- 1"
+    },
+    {
+      "block": 1134,
+      "text": "11- بريليوم: Be 5- 12- 15"
+    },
+    {
+      "block": 1135,
+      "text": "12- بزموت: Bi 5- 12- 24 "
+    },
+    {
+      "block": 1136,
+      "text": "13- بركليوم: Bk 5- 12- 13"
+    },
+    {
+      "block": 1137,
+      "text": "14- بروم: Br 5- 12- 1235"
+    },
+    {
+      "block": 1138,
+      "text": "15- كربون: C 6- 14"
+    },
+    {
+      "block": 1139,
+      "text": "16- كالسيوم: Ca 5- 14- 1"
+    },
+    {
+      "block": 1140,
+      "text": "17- كاديوم: Cd 5- 14- 145"
+    },
+    {
+      "block": 1141,
+      "text": "18- سيريوم: Ce 5- 14- 15 "
+    },
+    {
+      "block": 1142,
+      "text": "19- كالفورنيوم: Cf 5- 14- 124"
+    },
+    {
+      "block": 1143,
+      "text": "20- كلور: Cl 5- 14- 123"
+    },
+    {
+      "block": 1144,
+      "text": "21- كوريوم: Cm 5- 14- 134"
+    },
+    {
+      "block": 1145,
+      "text": "22- كوبلت: Co 5- 14- 135"
+    },
+    {
+      "block": 1146,
+      "text": "23- كروم: Cr 5- 14- 1235"
+    },
+    {
+      "block": 1147,
+      "text": "24- سيزيوم: Cs 5- 14- 234"
+    },
+    {
+      "block": 1148,
+      "text": "25- نحاس: Cu 5- 14- 136"
+    },
+    {
+      "block": 1149,
+      "text": "26- دسبروزيوم: Dy 5- 145- 13456"
+    },
+    {
+      "block": 1150,
+      "text": "27- إربيوم: Er 5- 15- 1235"
+    },
+    {
+      "block": 1151,
+      "text": "28- أينشتانيوم: Es 5- 15- 234"
+    },
+    {
+      "block": 1152,
+      "text": "29- يوروبيوم: Eu 5- 15- 136"
+    },
+    {
+      "block": 1153,
+      "text": "30- فلور: F 6- 124"
+    },
+    {
+      "block": 1154,
+      "text": "31- حديد: Fe 5- 124- 15"
+    },
+    {
+      "block": 1155,
+      "text": "32- فرميوم: Fm 5- 124- 134"
+    },
+    {
+      "block": 1156,
+      "text": "33- فرانسيوم: Fr 5- 124- 1235"
+    },
+    {
+      "block": 1157,
+      "text": "34- جالييوم: Ga 5- 1245- 1"
+    },
+    {
+      "block": 1158,
+      "text": "35- جادولينيوم: Gd 5- 1245- 145"
+    },
+    {
+      "block": 1159,
+      "text": "36- جرمانيوم: Ge 5- 1245- 15"
+    },
+    {
+      "block": 1160,
+      "text": "37- هيدروجين: H 6- 125"
+    },
+    {
+      "block": 1161,
+      "text": "38- هيليوم: He 5- 125- 15"
+    },
+    {
+      "block": 1162,
+      "text": "39- هفنيوم: Hf 5- 125- 124"
+    },
+    {
+      "block": 1163,
+      "text": "40- زنبق: Hg 5- 125- 1245"
+    },
+    {
+      "block": 1164,
+      "text": "41- هولميوم: Ho 5- 125- 135"
+    },
+    {
+      "block": 1165,
+      "text": "42- يود: I 6- 24"
+    },
+    {
+      "block": 1166,
+      "text": "43- إنديوم: In 5- 24- 1345"
+    },
+    {
+      "block": 1167,
+      "text": "44- أريديوم: Ir 5- 24- 1235"
+    },
+    {
+      "block": 1168,
+      "text": "45- بوتاسيوم: K 6- 13"
+    },
+    {
+      "block": 1169,
+      "text": "46- كريبتون: Kr 5- 13- 1235"
+    },
+    {
+      "block": 1170,
+      "text": "47- لانثانوم: La 5- 123- 1"
+    },
+    {
+      "block": 1171,
+      "text": "48- ليثيوم: Li 5- 123- 24"
+    },
+    {
+      "block": 1172,
+      "text": "49- لورانسيوم: Lr 5- 123- 1235"
+    },
+    {
+      "block": 1173,
+      "text": "50- لوتينيوم: Lu 5- 123- 136"
+    },
+    {
+      "block": 1174,
+      "text": "51- مندليفيوم: Md 5- 134- 145"
+    },
+    {
+      "block": 1175,
+      "text": "52- مغنيسيوم: Mg 5- 134- 1245"
+    },
+    {
+      "block": 1176,
+      "text": "53- منجنيز: Mn 5- 134- 1345"
+    },
+    {
+      "block": 1177,
+      "text": "54- موليبدن: Mo 5- 134- 135"
+    },
+    {
+      "block": 1178,
+      "text": "55- نيتروجين: N 6- 1345"
+    },
+    {
+      "block": 1179,
+      "text": "56- صوديوم: Na 5- 1345- 1"
+    },
+    {
+      "block": 1180,
+      "text": "57- نيوبيوم: Nb 5- 1345- 12"
+    },
+    {
+      "block": 1181,
+      "text": "58- نيوديميوم: Nd 5- 1345- 145"
+    },
+    {
+      "block": 1182,
+      "text": "59- نيون: Ne 5- 1345- 15"
+    },
+    {
+      "block": 1183,
+      "text": "60- نيكل: Ni 5- 1345- 24"
+    },
+    {
+      "block": 1184,
+      "text": "61- نوبليوم: No 5- 1345- 135"
+    },
+    {
+      "block": 1185,
+      "text": "62- نبتونيوم: Np 5- 1345- 1234"
+    },
+    {
+      "block": 1186,
+      "text": "63- أكسجين: O 6- 135"
+    },
+    {
+      "block": 1187,
+      "text": "64- أوزميوم: Os 5- 135- 234"
+    },
+    {
+      "block": 1188,
+      "text": "65- فوسفور: P 6- 1234"
+    },
+    {
+      "block": 1189,
+      "text": "66- بروتكتينيوم: Pa 5- 1234- 1"
+    },
+    {
+      "block": 1190,
+      "text": "67- رصاص: Pb 5- 1234- 12"
+    },
+    {
+      "block": 1191,
+      "text": "68- بلاديوم: Pd 5- 1234- 145"
+    },
+    {
+      "block": 1192,
+      "text": "69- بروموثيوم: Pm، 5- 1234- 134"
+    },
+    {
+      "block": 1193,
+      "text": "70- بولونيوم: Po 5- 1234- 135"
+    },
+    {
+      "block": 1194,
+      "text": "71- براسيوديميوم: Pr 5- 1234- 1235"
+    },
+    {
+      "block": 1195,
+      "text": "72- بلاتين: Pt 5- 1234- 2345"
+    },
+    {
+      "block": 1196,
+      "text": "73- بلوتونيوم: Pu 5- 1234- 136"
+    },
+    {
+      "block": 1197,
+      "text": "74- راديوم: Ra 5- 1235- 1"
+    },
+    {
+      "block": 1198,
+      "text": "75- روبيديوم: Rb 5- 1235- 12"
+    },
+    {
+      "block": 1199,
+      "text": "76- رينيوم: Re 5- 1235- 15"
+    },
+    {
+      "block": 1200,
+      "text": "77- روديوم: Rh 5- 1235- 125"
+    },
+    {
+      "block": 1201,
+      "text": "78- رادون: Rn 5- 1235- 1345"
+    },
+    {
+      "block": 1202,
+      "text": "79- روثينيوم: Ru 5- 1235- 136"
+    },
+    {
+      "block": 1203,
+      "text": "80- كبريت: S 6- 234"
+    },
+    {
+      "block": 1204,
+      "text": "81- أنتيمون: Sb 5- 234- 12"
+    },
+    {
+      "block": 1205,
+      "text": "82- سكانديوم: Sc 5- 234- 14"
+    },
+    {
+      "block": 1206,
+      "text": "83- سيلينيوم: Se 5- 234- 15"
+    },
+    {
+      "block": 1207,
+      "text": "84- سليكون: Si 5- 234- 24"
+    },
+    {
+      "block": 1208,
+      "text": "85- ساماريوم: Sm 5- 234- 134"
+    },
+    {
+      "block": 1209,
+      "text": "86- قصدير: Sn 5- 234- 1345"
+    },
+    {
+      "block": 1210,
+      "text": "87- سترونشيوم: Sr 5- 234- 1235"
+    },
+    {
+      "block": 1211,
+      "text": "88- تانتالم: Ta 5- 2345- 1"
+    },
+    {
+      "block": 1212,
+      "text": "89- تريبيوم: Tb 5- 2345- 12"
+    },
+    {
+      "block": 1213,
+      "text": "90- تكنيتيوم: Tc 5- 2345- 14"
+    },
+    {
+      "block": 1214,
+      "text": "91- تيلوريوم: Te 5- 2345- 15"
+    },
+    {
+      "block": 1215,
+      "text": "92- ثوريوم: Th 5- 2345- 125"
+    },
+    {
+      "block": 1216,
+      "text": "93- تيتانيوم: Ti 5- 2345- 24"
+    },
+    {
+      "block": 1217,
+      "text": "94- ثاليوم: Tl 5- 2345- 123"
+    },
+    {
+      "block": 1218,
+      "text": "95- ثوليوم: Tm 5- 2345- 134"
+    },
+    {
+      "block": 1219,
+      "text": "96- يورانيوم: U 6- 136"
+    },
+    {
+      "block": 1220,
+      "text": "97- فانيديوم: V 6- 1236"
+    },
+    {
+      "block": 1221,
+      "text": "98- تنجستن: W 6- 2456"
+    },
+    {
+      "block": 1222,
+      "text": "99- زينون: Xe 5- 1346- 15"
+    },
+    {
+      "block": 1223,
+      "text": "100- يتريوم: Y 6- 13456"
+    },
+    {
+      "block": 1224,
+      "text": "101- يتربيوم: Yb 5- 13456- 12"
+    },
+    {
+      "block": 1225,
+      "text": "102- زنك: Zn 5- 1356- 1345"
+    },
+    {
+      "block": 1226,
+      "text": "103- زركونيوم: Zr 5- 1356- 1235"
+    },
+    {
+      "block": 1228,
+      "text": "    رابعاً:- طريقة كتابة صيغ المركبات"
+    },
+    {
+      "block": 1230,
+      "text": "  1. إذا كانت مكونات المركب من عنصرين: رمز كل عنصر خلية واحدة، يسبق الأول منهما بالنقطة (6) وتلغى النقطة (6) من الثاني"
+    },
+    {
+      "block": 1231,
+      "text": "  مثال: أكسيد النيتروجين — No – 6-1345-135  "
+    },
+    {
+      "block": 1232,
+      "text": "  2. إذا كانت مكونات المركب من عنصرين: العنصر الأول رمزه من خليتين، ورمز العنصر الثاني من خلية واحدة، يسبق الأول بالنقطة (5) والثاني تلغى منه النقطة (6)."
+    },
+    {
+      "block": 1233,
+      "text": "مثال: أكسيد النحاس"
+    },
+    {
+      "block": 1234,
+      "text": "Cuo – 5-14-136-135"
+    },
+    {
+      "block": 1235,
+      "text": "  3. إذا كانت مكونات المركب من عنصرين: العنصر الأول رمزه خلية واحدة، والثاني رمزه خليتين، يسبق الأول بالنقطة (6) والثاني بالنقطة (5)."
+    },
+    {
+      "block": 1236,
+      "text": "مثال: حمض الهيدروكلوريك"
+    },
+    {
+      "block": 1237,
+      "text": "Hcl – 6-125-5-14-123"
+    },
+    {
+      "block": 1238,
+      "text": "  4. إذا كانت مكونات المركب من عنصرين: ورمز كل عنصر خليتين، يسبق كل رمز بالنقطة (5)."
+    },
+    {
+      "block": 1239,
+      "text": "مثال: كلوريد الصوديوم"
+    },
+    {
+      "block": 1240,
+      "text": "Nacl – 5-1345-1-5-14-123"
+    },
+    {
+      "block": 1243,
+      "text": "    خامساً:- كتابة الصيغ الجزيئية"
+    },
+    {
+      "block": 1245,
+      "text": "1- طريقة كتابة الصيغ الجزيئية التي يسبقها عدد:"
+    },
+    {
+      "block": 1246,
+      "text": " يكتب العدد مسبوقاً بعلامة الحساب، ثم تكتب صيغة الجزيء دون فراغ."
+    },
+    {
+      "block": 1247,
+      "text": "مثال: خمس جزئيات من أكسيد النحاس"
+    },
+    {
+      "block": 1248,
+      "text": "5Cuo – 3456-15-5- 14- 136- 135"
+    },
+    {
+      "block": 1249,
+      "text": "2- الرقم المتصل بالرمز والدال على عدد الذرات، يكتب برقم نازل دون علامة حساب بعد الرمز مباشرة."
+    },
+    {
+      "block": 1250,
+      "text": "مثال1: جزيء الأكسجين"
+    },
+    {
+      "block": 1251,
+      "text": "O2 – 6-135-23"
+    },
+    {
+      "block": 1252,
+      "text": "مثال2: جزيء الماء"
+    },
+    {
+      "block": 1253,
+      "text": "H2O – 6-125-23-135"
+    },
+    {
+      "block": 1254,
+      "text": "مثال3: هيدروكسيد الكالسيوم"
+    },
+    {
+      "block": 1255,
+      "text": "Ca(OH)2 – 5-14-ا-126-135-125-345-23"
+    },
+    {
+      "block": 1257,
+      "text": "3- لكتابة الأيون، يوضع مميز العنصر، ثم رمز العنصر، ثم إشارة الموجب أو السالب حسب الأيون، وإذا كانت أكثر من شحنة تكرر الإشارة بعدد الشحنات ونفس الطريقة تستخدم مع الجذور."
+    },
+    {
+      "block": 1258,
+      "text": "مثال1: أيون الهيدروجين"
+    },
+    {
+      "block": 1259,
+      "text": "H+ - 6-125-56-235"
+    },
+    {
+      "block": 1260,
+      "text": "مثال2: الكبريتات "
+    },
+    {
+      "block": 1261,
+      "text": "So4 – 6- 234- 135- 256- 56- 36- 36"
+    },
+    {
+      "block": 1262,
+      "text": "4- يستخدم قوس المربع في الشقوق ذات التكافؤ المشترك."
+    },
+    {
+      "block": 1263,
+      "text": "مثال: الأمونيوم"
+    },
+    {
+      "block": 1264,
+      "text": "NH4+ – 12356- 6- 1345- 125- 256- 23456- 56- 235"
+    },
+    {
+      "block": 1266,
+      "text": "    سادسا: طريقة كتابة التوزيع الإلكتروني"
+    },
+    {
+      "block": 1268,
+      "text": "لكتابة التوزيع الإلكتروني لعنصر ما، يكتب رمز العنصر، ثم قوس هلالي، ثم علامة حساب يليها عدد الإلكترونات في المستوى الأول، ثم علامة حساب، ثم عدد الإلكترونات في المستوى الثاني، ثم علامة حساب، ثم عدد الإلكترونات في المستوى الثالث، وهكذا ثم يغلق بقوس هلالي."
+    },
+    {
+      "block": 1269,
+      "text": "  مثال: التوزيع الإلكتروني لذرة الصوديوم Na والتي تحتوي (11) إلكترون:"
+    },
+    {
+      "block": 1270,
+      "text": "Na (2,8,1) – 5-1345-1 فراغ 126-3456-12-3456-125-3456-ا-345"
+    },
+    {
+      "block": 1272,
+      "text": "لكتابة رمز العنصر وعدد الكتلة، والعدد الذري لعنصر ما، توضع النقطة (5) أو (6) حسب رمز العنصر، ثم علامة حساب يليها عدد الكتلة كبسط ثم العدد الذري كمقام مباشرة بأرقام نازلة."
+    },
+    {
+      "block": 1273,
+      "text": "  مثال: ذرة الأكسجين  عددها الذري 8، وعدد الكتلة 16، ويمكن تمثيلها كما يلي:"
+    },
+    {
+      "block": 1274,
+      "text": "6-135-3456—1—124-236"
+    },
+    {
+      "block": 1276,
+      "text": "    سابعا:- الأسهم في المعادلات الكيميائية يشار إلى اتجاه التفاعل بأسهم."
+    },
+    {
+      "block": 1278,
+      "text": "  1- في التفاعلات العكسية يستخدم رسم السهم ذا اتجاهين ويترك فراغ قبله وبعده."
+    },
+    {
+      "block": 1279,
+      "text": "- 246-25-135"
+    },
+    {
+      "block": 1281,
+      "text": "  2- في التفاعلات التي تعطي نواتج، يستخدم رسم سهم باتجاه واحد ويترك فراغ قبله وبعده."
+    },
+    {
+      "block": 1282,
+      "text": "- 25-135"
+    },
+    {
+      "block": 1284,
+      "text": "    ثامناً: الرموز الدالة على حالة المواد الكيميائية واتجاه الغاز المتصاعد والمادة المترسبة:"
+    },
+    {
+      "block": 1286,
+      "text": "رمز الغازg   – 126-1245-345"
+    },
+    {
+      "block": 1287,
+      "text": "رمز السائل L – 126-123-345"
+    },
+    {
+      "block": 1288,
+      "text": "رمز الصلبS   – 126-ف-234-345"
+    },
+    {
+      "block": 1289,
+      "text": "رمز المحلولaq   – 126-ا-12345-345"
+    },
+    {
+      "block": 1290,
+      "text": "لاتجاه الغاز المتصاعد يستخدم – 25-24"
+    },
+    {
+      "block": 1291,
+      "text": "المواد المترسبة في نواتج التفاعل يستخدم – 25-26"
+    },
+    {
+      "block": 1293,
+      "text": "    تاسعاً: طريقة كتابة الروابط الكيميائية بين المركبات"
+    },
+    {
+      "block": 1295,
+      "text": "إذا كانت الرابطة أحادية توضع النقطة (4) بين الذرتين المرتبطين وبدون فراغ."
+    },
+    {
+      "block": 1296,
+      "text": "  مثال: الإيثان"
+    },
+    {
+      "block": 1297,
+      "text": "6-125-25-14-4-14-125-25 "
+    },
+    {
+      "block": 1299,
+      "text": "إذا كانت الرابطة ثنائية توضع النقطة (5، 4) بين الذرتين المرتبطين دون فراغ."
+    },
+    {
+      "block": 1300,
+      "text": "  مثال: الإيثيلين"
+    },
+    {
+      "block": 1301,
+      "text": " 6-125-23-14-45-14-125-23"
+    },
+    {
+      "block": 1303,
+      "text": "إذا كانت الرابطة ثلاثية توضع النقطة (6، 5، 4) بين الذرتين المرتبطتين دون فراغ."
+    },
+    {
+      "block": 1304,
+      "text": "  مثال: الأسيتيلين"
+    },
+    {
+      "block": 1305,
+      "text": "6-125-14-456-14-125"
+    },
+    {
+      "block": 1307,
+      "text": "    عاشراً: بعض الرموز التي تتعلق بعناصر الجدول الدوري وتركيزات التفاعلات الكيميائية"
+    },
+    {
+      "block": 1309,
+      "text": "رمز وحدة الكتلة الذرية- و.ك.ذ – 245- 256- 13- 256- 2346- 256"
+    },
+    {
+      "block": 1310,
+      "text": "رمز الإلكترون- إ – 123456- 1"
+    },
+    {
+      "block": 1311,
+      "text": "رمز البروتون- ب – 123456- 12"
+    },
+    {
+      "block": 1312,
+      "text": "رمز النيترون- ن - 1345"
+    },
+    {
+      "block": 1313,
+      "text": "الأس الهيدروجيني – PH – 126- 1234- 6- 125- 345"
+    },
+    {
+      "block": 1314,
+      "text": "  ملاحظة: يكتب رمز الأس الهيدروجيني ويترك بعده فراغ ثم رقم الأس الهيدروجيني."
+    },
+    {
+      "block": 1315,
+      "text": "رمز المولارية - M – 126- 6- 134- 345"
+    },
+    {
+      "block": 1316,
+      "text": "المولالية – m – 126- 134- 345"
+    },
+    {
+      "block": 1317,
+      "text": "العيارية – N – 126- 6- 1345- 345"
+    },
+    {
+      "block": 1319,
+      "text": "    إحدى عشر: بعض الثوابت الكيميائية:"
+    },
+    {
+      "block": 1321,
+      "text": "  الثوابت الكيميائية تكتب بين قوسين هلاليين، ويترك فراغ بعد القوس الأول، ثم رمز الثابت، ويغلق القوس، ثم علامة يساوي ثم رقم الثابت."
+    },
+    {
+      "block": 1322,
+      "text": "ثابت بلانك – ث ب – 126 فراغ 1456-12-345"
+    },
+    {
+      "block": 1323,
+      "text": "ثابت أفوجادرو – ث أ – 126 فراغ 1456-ا-345"
+    },
+    {
+      "block": 1324,
+      "text": "ثابت الغاز – ث غ – 126 فراغ 1456-126-345"
+    },
+    {
+      "block": 1325,
+      "text": "ثابت فاراداي – ث ف – 126 فراغ 1456-124-345"
+    },
+    {
+      "block": 1327,
+      "text": "    ملاحظات عامة:"
+    },
+    {
+      "block": 1329,
+      "text": "العمليات الحسابية تستخدم بنفس الطريقة الرياضية."
+    },
+    {
+      "block": 1330,
+      "text": "الأسهم المستخدمة في المعادلات الكيميائية يترك فراغ قبلها وبعدها."
+    },
+    {
+      "block": 1331,
+      "text": "إذا كان فوق السهم عامل ما، كحرارة أو رمز لعنصر ما، يوضع بعد السهم مباشرة علامة الأس، ثم العامل، ثم فراغ، ثم النواتج."
+    },
+    {
+      "block": 1332,
+      "text": "  مثال:"
+    },
+    {
+      "block": 1333,
+      "text": "  H2 وضعت فوق السهم – 25-135-346- 6- 125-23"
+    },
+    {
+      "block": 1334,
+      "text": "4. في التوزيع الإلكتروني، يترك فراغ بين رمز العنصر والقوسين اللذين وزعت الإلكترونات بينهما."
+    },
+    {
+      "block": 1335,
+      "text": "5. الأرقام الدالة على عدد الذرات وهي يمين رمز العنصر، وتأتي بأرقام نازلة، لا تميز بعلامة حساب."
+    },
+    {
+      "block": 1336,
+      "text": "6. الأرقام التي تسبق الجزيء تسبق بعلامة حساب، ولا يترك فراغ بين رمز الصيغة والرقم."
+    }
+  ]
+}

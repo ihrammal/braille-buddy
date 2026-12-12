@@ -1,0 +1,16 @@
+{
+  "standard": "ueb",
+  "name": "Unified English Braille",
+  "language": "en",
+  "edition": "Rules of Unified English Braille, Third Edition (2024)",
+  "authority": "International Council on English Braille (ICEB)",
+  "dataset_version": "2.0.0",
+  "last_verified": "",
+  "is_sample": false,
+  "verification": "provisional",
+  "languages": [
+    "en"
+  ],
+  "sources": [],
+  "notes": "TARGET EDITION, NOT YET CHECKED. metadata.json names the edition this dataset is meant to converge on: ICEB, Rules of Unified English Braille, Third Edition (2024). No row has been checked against that publication - the project does not hold a copy - so every row is 'provisional' and the learner-safety policy keeps the material out of official instruction. Technical areas (mathematics, science, computer notation) additionally depend on separate ICEB guidance, which is tracked as its own future source and is not yet represented here. 'last_verified' stays empty until a reviewer records a real date."
+}

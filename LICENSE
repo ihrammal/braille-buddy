@@ -1,0 +1,86 @@
+BrailleBuddy - End-User Licence Agreement
+Copyright (c) 2026 Iman Rammal. All rights reserved.
+
+1. Trial. You may install BrailleBuddy and use all of its features free of
+   charge for 30 days from the first time it is opened on your computer.
+   After the trial, lessons, practice and final exams stay locked until a
+   licence key is entered. Your progress, the Braille reference, Help,
+   Settings and certificates already earned remain available and are not
+   deleted.
+
+2. Licence. To keep using lessons, practice and final exams after the trial,
+   buy a licence from Iman Rammal (iman.rammal@gmail.com). A licence key is
+   issued to the named person or organisation, for the period stated in the
+   key (lifetime unless an expiry date is shown). You may install it on
+   computers you personally use, or, for an organisation licence, on the
+   organisation's computers.
+
+3. Restrictions. You may not sell, rent, share or publish licence keys; remove
+   or bypass the trial or licence check; or redistribute modified copies of
+   BrailleBuddy. You may copy the unmodified installer to give someone a
+   trial.
+
+4. Teaching content. The lessons, exercises, exams, explanations and
+   certificate design are the original work of Iman Rammal and may not be
+   copied out of the program except for your own study. Braille standards
+   referred to in the program belong to their publishers.
+
+5. Certificates. Certificates are records of course completion inside
+   BrailleBuddy. They are not an official qualification or accreditation.
+
+6. Third-party components. BrailleBuddy includes open-source components under
+   their own licences (see THIRD-PARTY-NOTICES.md and the licences folder).
+   Nothing in this agreement limits your rights under those licences,
+   including your right to replace the Qt / PySide6 libraries with your own
+   versions.
+
+7. Privacy. BrailleBuddy does not send your data anywhere. Progress, results
+   and certificates stay on your computer.
+
+8. No warranty. BrailleBuddy is provided "as is", without warranty of any
+   kind. To the extent the law allows, Iman Rammal is not liable for any
+   damages arising from its use.
+
+Earlier development copies that were distributed under the MIT licence keep
+the rights that licence gave for those copies.
+
+---------------------------------------------------------------------------
+
+BrailleBuddy - اتفاقية ترخيص المستخدم
+حقوق النشر (c) 2026 إيمان رمّال. جميع الحقوق محفوظة.
+
+1. الفترة التجريبية: يحق لك تثبيت BrailleBuddy واستخدام جميع مزاياه مجانًا
+   مدة 30 يومًا من أول تشغيل له على حاسوبك. بعد انتهاء الفترة التجريبية تُقفل
+   الدروس والتدريب والاختبارات النهائية حتى إدخال مفتاح ترخيص. يبقى تقدّمك
+   ومرجع برايل والمساعدة والإعدادات والشهادات التي حصلت عليها متاحة، ولا
+   يُحذف شيء.
+
+2. الترخيص: لمتابعة استخدام الدروس والتدريب والاختبارات النهائية بعد الفترة
+   التجريبية، اشترِ ترخيصًا من إيمان رمّال (iman.rammal@gmail.com). يصدر
+   مفتاح الترخيص باسم الشخص أو الجهة المذكورة، للمدة المذكورة في المفتاح
+   (دائم ما لم يُذكر تاريخ انتهاء). يمكنك تثبيته على الحواسيب التي تستخدمها
+   شخصيًا، أو على حواسيب الجهة في حالة ترخيص الجهات.
+
+3. القيود: لا يجوز بيع مفاتيح الترخيص أو تأجيرها أو مشاركتها أو نشرها، ولا
+   إزالة فحص الفترة التجريبية أو الترخيص أو تجاوزه، ولا توزيع نسخ معدّلة من
+   البرنامج. يجوز نسخ ملف التثبيت الأصلي دون تعديل لإعطاء غيرك فترة تجريبية.
+
+4. المحتوى التعليمي: الدروس والتمارين والاختبارات والشروح وتصميم الشهادة عمل
+   أصلي لإيمان رمّال، ولا يجوز نسخها خارج البرنامج إلا لدراستك الشخصية.
+   معايير برايل المشار إليها في البرنامج ملك لناشريها.
+
+5. الشهادات: الشهادات سجلّ لإتمام الدورة داخل BrailleBuddy، وليست مؤهلًا
+   رسميًا أو اعتمادًا.
+
+6. المكوّنات الخارجية: يتضمن البرنامج مكوّنات مفتوحة المصدر بتراخيصها الخاصة
+   (انظر THIRD-PARTY-NOTICES.md ومجلد التراخيص). لا يقيّد هذا الاتفاق حقوقك
+   بموجب تلك التراخيص، بما في ذلك حق استبدال مكتبات Qt / PySide6.
+
+7. الخصوصية: لا يرسل البرنامج بياناتك إلى أي جهة. يبقى التقدّم والنتائج
+   والشهادات على حاسوبك.
+
+8. إخلاء المسؤولية: يُقدَّم البرنامج "كما هو" دون أي ضمان. وفي الحدود التي
+   يسمح بها القانون، لا تتحمّل إيمان رمّال مسؤولية أي ضرر ينتج عن استخدامه.
+
+النسخ التطويرية السابقة التي وُزّعت بترخيص MIT تحتفظ بالحقوق التي منحها ذلك
+الترخيص لتلك النسخ.

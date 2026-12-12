@@ -1,0 +1,113 @@
+{
+  "id": "en-math-01",
+  "language": "en",
+  "category": "math",
+  "level": "math",
+  "order": 1,
+  "standard": "ueb",
+  "title": "Mathematical signs: the four operations",
+  "objective": "Identify and write the signs for addition, subtraction, multiplication and division.",
+  "introduction": "Mathematical Braille is a notation, not a way of doing arithmetic. This section teaches you to recognise the notation so you can read and write it correctly.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "symbols": [
+    "+",
+    "−",
+    "×",
+    "÷"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The four operations",
+      "body": "UEB uses two cells for each operation sign: plus is dot 5 followed by dots 2-3-5; minus is dot 5 followed by dots 3-6; multiplication is dot 5 followed by dots 2-3-6; division is dot 5 followed by dots 3-4. These are UEB symbols, not Nemeth symbols. Source: UEB 2024, section 11.2, printed page 181, PDF page 209."
+    },
+    {
+      "kind": "explanation",
+      "title": "Reading an expression",
+      "body": "Read from left to right. Each separate number begins with the numeric indicator. Follow the printed spaces around operation signs. The complete transcription of 3 + 4 includes a numeric indicator before both numbers. These mappings are source-backed drafts awaiting individual review."
+    }
+  ],
+  "examples": [
+    {
+      "print": "3 + 4"
+    },
+    {
+      "print": "9 − 2"
+    },
+    {
+      "print": "6 × 7"
+    },
+    {
+      "print": "8 ÷ 2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-math-01-e1",
+      "type": "learn",
+      "symbol": "+"
+    },
+    {
+      "id": "en-math-01-e2",
+      "type": "learn",
+      "symbol": "−"
+    },
+    {
+      "id": "en-math-01-e3",
+      "type": "learn",
+      "symbol": "×"
+    },
+    {
+      "id": "en-math-01-e4",
+      "type": "learn",
+      "symbol": "÷"
+    },
+    {
+      "id": "en-math-01-e5",
+      "type": "identify",
+      "symbol": "+",
+      "choices": [
+        "+",
+        "−",
+        "×",
+        "÷"
+      ]
+    },
+    {
+      "id": "en-math-01-e6",
+      "type": "identify",
+      "symbol": "÷",
+      "choices": [
+        "+",
+        "−",
+        "×",
+        "÷"
+      ]
+    },
+    {
+      "id": "en-math-01-e7",
+      "type": "match",
+      "symbol": "×"
+    },
+    {
+      "id": "en-math-01-e8",
+      "type": "read",
+      "text": "3 + 4"
+    },
+    {
+      "id": "en-math-01-e9",
+      "type": "write",
+      "text": "5 + 2",
+      "include_indicators": true
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "+",
+      "−",
+      "×",
+      "÷"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+# BrailleBuddy - runtime + development requirements
+# Python 3.12 or newer is required.
+
+PySide6>=6.8
+pyttsx3>=2.90; sys_platform == "win32"
+pytest>=8.0
+pytest-qt>=4.4
+PyMuPDF>=1.24  # development-only source-reference review
+pyinstaller>=6.6

@@ -1,0 +1,1647 @@
+{
+  "table": "punctuation",
+  "language": "en",
+  "level": "grade1",
+  "category": "punctuation",
+  "verification": "provisional",
+  "notes": "Rows marked requires_verification intentionally carry no cell.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "punctuation-000-.",
+      "symbol": ".",
+      "braille_unicode": "⠲",
+      "dot_numbers": [
+        2,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "name": "period",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a.b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-001-,",
+      "symbol": ",",
+      "braille_unicode": "⠂",
+      "dot_numbers": [
+        2
+      ],
+      "cells": [
+        [
+          2
+        ]
+      ],
+      "name": "comma",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a,b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-002-;",
+      "symbol": ";",
+      "braille_unicode": "⠆",
+      "dot_numbers": [
+        2,
+        3
+      ],
+      "cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "name": "semicolon",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a;b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-003-:",
+      "symbol": ":",
+      "braille_unicode": "⠒",
+      "dot_numbers": [
+        2,
+        5
+      ],
+      "cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "name": "colon",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a:b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-004-!",
+      "symbol": "!",
+      "braille_unicode": "⠖",
+      "dot_numbers": [
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "exclamation mark",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a!b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-005-?",
+      "symbol": "?",
+      "braille_unicode": "⠦",
+      "dot_numbers": [
+        2,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "name": "question mark",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a?b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.5",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.5 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-006-'",
+      "symbol": "'",
+      "braille_unicode": "⠄",
+      "dot_numbers": [
+        3
+      ],
+      "cells": [
+        [
+          3
+        ]
+      ],
+      "name": "apostrophe",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a'b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.6",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.6 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-007--",
+      "symbol": "-",
+      "braille_unicode": "⠤",
+      "dot_numbers": [
+        3,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "hyphen",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a-b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-008-(",
+      "symbol": "(",
+      "braille_unicode": "⠐⠣",
+      "dot_numbers": [
+        5,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "opening parenthesis",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a(b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-009-)",
+      "symbol": ")",
+      "braille_unicode": "⠐⠜",
+      "dot_numbers": [
+        5,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "closing parenthesis",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a)b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "symbol": "\"",
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "name": "opening double quotation mark",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a\"b"
+      ],
+      "notes": "PHASE 2: the opening and closing double quotation marks are recorded with different cells and no source in the project adjudicates between them. Both rows are marked 'conflicting' so neither may be taught until a reviewer checks them against the ICEB rulebook.",
+      "verification": "conflicting",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "variant": "open",
+      "id": "punctuation-010-\"",
+      "source_unparsed": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ]
+    },
+    {
+      "symbol": "\"",
+      "dot_numbers": [
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠴",
+      "name": "closing double quotation mark",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a\"b"
+      ],
+      "notes": "PHASE 2: the opening and closing double quotation marks are recorded with different cells and no source in the project adjudicates between them. Both rows are marked 'conflicting' so neither may be taught until a reviewer checks them against the ICEB rulebook.",
+      "verification": "conflicting",
+      "sources": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ],
+      "variant": "close",
+      "id": "punctuation-011-\"",
+      "source_unparsed": [
+        "Unified English Braille (UEB) rulebook, alphabetic and numeric cells"
+      ]
+    },
+    {
+      "id": "punctuation-012-*",
+      "symbol": "*",
+      "braille_unicode": "⠐⠔",
+      "dot_numbers": [
+        5,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "name": "asterisk",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a*b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.3",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.3 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-013-&",
+      "symbol": "&",
+      "braille_unicode": "⠈⠯",
+      "dot_numbers": [
+        4,
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "name": "ampersand",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a&b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.49; printed p.21; 3.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.49; printed p.21; 3.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-014-@",
+      "symbol": "@",
+      "braille_unicode": "⠈⠁",
+      "dot_numbers": [
+        4,
+        1
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1
+        ]
+      ],
+      "name": "at sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a@b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.49; printed p.21; 3.7",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.49; printed p.21; 3.7 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-015-$",
+      "symbol": "$",
+      "braille_unicode": "⠈⠎",
+      "dot_numbers": [
+        4,
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "dollar sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a$b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.49; printed p.21; 3.10",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.49; printed p.21; 3.10 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-016-%",
+      "symbol": "%",
+      "braille_unicode": "⠨⠴",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "percent sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a%b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.21",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.21 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "symbol": "/",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        3,
+        4
+      ],
+      "braille_unicode": "⠸⠌",
+      "name": "solidus",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a/b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [
+        "UEB Third Edition 2024, PDF p.103; printed p.75; 7.4"
+      ],
+      "variant": "",
+      "id": "punctuation-017-/",
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "braille references/Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "7.4; printed p.75; PDF p.103",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Source transcription checked by Codex on 2026-10-14; individual human review pending."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-018-+",
+      "symbol": "+",
+      "braille_unicode": "⠐⠖",
+      "dot_numbers": [
+        5,
+        2,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "name": "plus sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a+b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-019-=",
+      "symbol": "=",
+      "braille_unicode": "⠐⠶",
+      "dot_numbers": [
+        5,
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "equals sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "Dots 2-3-4-5-6. Provisional: the same cell is the groupsign for \"with\" in text.",
+      "examples": [
+        "a=b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-020-#",
+      "symbol": "#",
+      "braille_unicode": "⠸⠹",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "number sign",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a#b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.19",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.19 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-021-<",
+      "symbol": "<",
+      "braille_unicode": "⠈⠣",
+      "dot_numbers": [
+        4,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "less-than sign (mathematics notation)",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a<b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-022->",
+      "symbol": ">",
+      "braille_unicode": "⠈⠜",
+      "dot_numbers": [
+        4,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "greater-than sign (mathematics notation)",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a>b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.209; printed p.181; 11.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.209; printed p.181; 11.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-023-_",
+      "symbol": "_",
+      "braille_unicode": "⠨⠤",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "underline",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a_b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.104; printed p.76; 7.2",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.104; printed p.76; 7.2 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-024-|",
+      "symbol": "|",
+      "braille_unicode": "⠸⠳",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        2,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ],
+      "name": "vertical bar",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a|b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.345; printed p.317; Appendix 3 vertical bar",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.345; printed p.317; Appendix 3 vertical bar D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-025-~",
+      "symbol": "~",
+      "braille_unicode": "⠈⠔",
+      "dot_numbers": [
+        4,
+        3,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          3,
+          5
+        ]
+      ],
+      "name": "tilde",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a~b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.25",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.25 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-026-\\",
+      "symbol": "\\",
+      "braille_unicode": "⠸⠡",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "name": "reverse solidus",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a\\b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-027-[",
+      "symbol": "[",
+      "braille_unicode": "⠨⠣",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "opening square bracket",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a[b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-028-]",
+      "symbol": "]",
+      "braille_unicode": "⠨⠜",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "closing square bracket",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a]b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-029-{",
+      "symbol": "{",
+      "braille_unicode": "⠸⠣",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "opening curly bracket",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a{b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-030-}",
+      "symbol": "}",
+      "braille_unicode": "⠸⠜",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "closing curly bracket",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a}b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.103; printed p.75; 7.1",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.103; printed p.75; 7.1 D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "punctuation-031-^",
+      "symbol": "^",
+      "braille_unicode": "⠈⠢",
+      "dot_numbers": [
+        4,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "name": "caret",
+      "language": "en",
+      "level": "grade1",
+      "category": "punctuation",
+      "pronunciation": "",
+      "description": "",
+      "examples": [
+        "a^b"
+      ],
+      "notes": "Source-backed draft correction; individual human review pending.",
+      "verification": "verified",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "ueb_rules_2024",
+          "source_title": "Rules of Unified English Braille",
+          "source_authority": "International Council on English Braille",
+          "source_version": "Third Edition",
+          "source_year": "2024",
+          "source_location": "D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+          "page_or_section": "PDF p.50; printed p.22; 3.6 caret, not a superscript indicator",
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": ""
+        }
+      ],
+      "source_citation": "International Council on English Braille Rules of Unified English Braille Third Edition 2024 - PDF p.50; printed p.22; 3.6 caret, not a superscript indicator D:\\ai programming\\learn braille\\braille references\\Rules-of-Unified-English-Braille-2024.pdf",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    }
+  ]
+}

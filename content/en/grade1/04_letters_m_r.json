@@ -1,0 +1,190 @@
+{
+  "id": "en-g1-04",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 4,
+  "standard": "ueb",
+  "title": "Letters m to r",
+  "objective": "Learn letters m, n, o, p, q and r.",
+  "introduction": "These six letters are the last group before the last six of the alphabet.",
+  "difficulty": 2,
+  "estimated_minutes": 12,
+  "symbols": [
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The patterns",
+      "body": "m uses dots 1, 3 and 4. n uses dots 1, 3, 4 and 5. o uses dots 1, 3 and 5. p uses dots 1, 2, 3 and 4. q uses dots 1, 2, 3, 4 and 5. r uses dots 1, 2, 3 and 5."
+    },
+    {
+      "kind": "explanation",
+      "title": "Comparing m and p",
+      "body": "m is dots 1, 3, 4. p is dots 1, 2, 3, 4. The only difference is dot 2. Learning pairs like this makes the letters much easier to feel."
+    },
+    {
+      "kind": "reading",
+      "title": "Read the words",
+      "body": "Read each word slowly, then at normal speed."
+    },
+    {
+      "kind": "note",
+      "title": "Reviewed mappings",
+      "body": "These lowercase letter mappings were approved by Iman against UEB Rules 2024, section 4.1, printed page 45. This lesson uses the verified mappings it declares."
+    }
+  ],
+  "examples": [
+    {
+      "print": "mnop"
+    },
+    {
+      "print": "qr"
+    },
+    {
+      "print": "name"
+    },
+    {
+      "print": "more"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-04-e1",
+      "type": "learn",
+      "symbol": "m"
+    },
+    {
+      "id": "en-g1-04-e2",
+      "type": "learn",
+      "symbol": "n"
+    },
+    {
+      "id": "en-g1-04-e3",
+      "type": "learn",
+      "symbol": "o"
+    },
+    {
+      "id": "en-g1-04-e4",
+      "type": "learn",
+      "symbol": "p"
+    },
+    {
+      "id": "en-g1-04-e5",
+      "type": "learn",
+      "symbol": "q"
+    },
+    {
+      "id": "en-g1-04-e6",
+      "type": "learn",
+      "symbol": "r"
+    },
+    {
+      "id": "en-g1-04-e7",
+      "type": "identify",
+      "symbol": "o",
+      "choices": [
+        "m",
+        "n",
+        "o",
+        "p"
+      ]
+    },
+    {
+      "id": "en-g1-04-e8",
+      "type": "identify",
+      "symbol": "r",
+      "choices": [
+        "q",
+        "r",
+        "p",
+        "m"
+      ]
+    },
+    {
+      "id": "en-g1-04-e9",
+      "type": "read",
+      "text": "name"
+    },
+    {
+      "id": "en-g1-04-e10",
+      "type": "read",
+      "text": "more"
+    },
+    {
+      "id": "en-g1-04-e11",
+      "type": "write",
+      "text": "n"
+    },
+    {
+      "id": "en-g1-04-e12",
+      "type": "write",
+      "text": "p"
+    },
+    {
+      "id": "en-g1-04-e13",
+      "type": "error_correction",
+      "symbol": "n"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "m",
+      "n",
+      "o",
+      "p",
+      "q",
+      "r"
+    ]
+  },
+  "curriculum_class": "official",
+  "release_class": "official",
+  "required_mappings": [
+    {
+      "standard": "ueb",
+      "entry_id": "letters-000-a",
+      "symbol": "a"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-004-e",
+      "symbol": "e"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-012-m",
+      "symbol": "m"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-013-n",
+      "symbol": "n"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-014-o",
+      "symbol": "o"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-015-p",
+      "symbol": "p"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-016-q",
+      "symbol": "q"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-017-r",
+      "symbol": "r"
+    }
+  ]
+}

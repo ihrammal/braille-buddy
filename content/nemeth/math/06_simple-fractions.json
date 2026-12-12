@@ -1,0 +1,346 @@
+{
+  "id": "nm-math-06",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 6,
+  "standard": "nemeth",
+  "title": "Simple fractions",
+  "objective": "Write a simple fraction with opening and closing fraction indicators.",
+  "introduction": "A fraction is enclosed between an opening and a closing fraction indicator.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "simple fraction opening indicator",
+    "simple fraction closing indicator",
+    "horizontal fraction line",
+    "diagonal fraction line",
+    "1 over 3 (horizontal fraction line)",
+    "a + b over c (horizontal fraction line)",
+    "1/3 (slash, numerator and denominator on the same level)",
+    "x times 3 over 8"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Opening, line, closing",
+      "body": "The simple fraction opening indicator is dots 1-4-5-6, the horizontal fraction line is dots 3-4, and the closing indicator is dots 3-4-5-6. (Rule 13, PDF page 155.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Slash fractions",
+      "body": "When print uses a slash, the diagonal fraction line, dots 4-5-6 then 3-4, is used instead. When numerator and denominator are on the same level as the rest, the fraction indicators are not used. (Rule 13, PDF pages 157 and 158.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-06-w1",
+      "type": "write",
+      "symbol": "simple fraction opening indicator",
+      "solution": [
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-007-simple-fraction-opening-indicator",
+      "question": "Write the simple fraction, opening indicator.",
+      "audio_text": "simple fraction, opening indicator",
+      "explanation": "The simple fraction, opening indicator is written 1-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-06-w2",
+      "type": "write",
+      "symbol": "simple fraction closing indicator",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-008-simple-fraction-closing-indicator",
+      "question": "Write the simple fraction, closing indicator.",
+      "audio_text": "simple fraction, closing indicator",
+      "explanation": "The simple fraction, closing indicator is written 3-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-06-w3",
+      "type": "write",
+      "symbol": "horizontal fraction line",
+      "solution": [
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-009-horizontal-fraction-line",
+      "question": "Write the horizontal fraction line.",
+      "audio_text": "horizontal fraction line",
+      "explanation": "The horizontal fraction line is written 3-4. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-06-w4",
+      "type": "write",
+      "symbol": "diagonal fraction line",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-010-diagonal-fraction-line-slash",
+      "question": "Write the diagonal fraction line (slash).",
+      "audio_text": "diagonal fraction line (slash)",
+      "explanation": "The diagonal fraction line (slash) is written 4-5-6, 3-4. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-06-x5",
+      "type": "write",
+      "symbol": "1 over 3 (horizontal fraction line)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-1",
+      "question": "Write in Nemeth Code, with the switch indicators: 1 over 3 (horizontal fraction line)",
+      "audio_text": "1 over 3 (horizontal fraction line)",
+      "explanation": "Rulebook Example 13-1, PDF page 156: 4-5-6, 1-4-6, space, 1-4-5-6, 2, 3-4, 2-5, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-06-x6",
+      "type": "write",
+      "symbol": "a + b over c (horizontal fraction line)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-3",
+      "question": "Write in Nemeth Code, with the switch indicators: a + b over c (horizontal fraction line)",
+      "audio_text": "a + b over c (horizontal fraction line)",
+      "explanation": "Rulebook Example 13-3, PDF page 156: 4-5-6, 1-4-6, space, 1-4-5-6, 1, 3-4-6, 1-2, 3-4, 1-4, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-06-x7",
+      "type": "write",
+      "symbol": "1/3 (slash, numerator and denominator on the same level)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-10",
+      "question": "Write in Nemeth Code, with the switch indicators: 1/3 (slash, numerator and denominator on the same level)",
+      "audio_text": "1/3 (slash, numerator and denominator on the same level)",
+      "explanation": "Rulebook Example 13-10, PDF page 158: 4-5-6, 1-4-6, space, 3-4-5-6, 2, 4-5-6, 3-4, 2-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-06-x8",
+      "type": "write",
+      "symbol": "x times 3 over 8",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-20",
+      "question": "Write in Nemeth Code, with the switch indicators: x times 3 over 8",
+      "audio_text": "x times 3 over 8",
+      "explanation": "Rulebook Example 13-20, PDF page 160: 4-5-6, 1-4-6, space, 1-3-4-6, 1-4-5-6, 2-5, 3-4, 2-3-6, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "ar-sci-15",
+  "language": "ar",
+  "category": "science",
+  "level": "science",
+  "order": 15,
+  "standard": "arabic_2002",
+  "title": "رموز العناصر الكيميائية — 6",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم رمز كل عنصر منفردًا، بما فيه خلية التمييز في بدايته. الصيغ الكيميائية والأيونات تحتاج دروسًا مستقلة.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-sci-14"
+  ],
+  "symbols": [
+    "هولميوم — Ho",
+    "يود — I",
+    "إنديوم — In",
+    "إريديوم — Ir",
+    "بوتاسيوم — K",
+    "كريبتون — Kr",
+    "لانثانوم — La",
+    "ليثيوم — Li"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "هولميوم — Ho",
+      "body": "هولميوم — Ho: 5 ثم 1-2-5 ثم 1-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 41."
+    },
+    {
+      "kind": "explanation",
+      "title": "يود — I",
+      "body": "يود — I: 6 ثم 2-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 42."
+    },
+    {
+      "kind": "explanation",
+      "title": "إنديوم — In",
+      "body": "إنديوم — In: 5 ثم 2-4 ثم 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 43."
+    },
+    {
+      "kind": "explanation",
+      "title": "إريديوم — Ir",
+      "body": "إريديوم — Ir: 5 ثم 2-4 ثم 1-2-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 44."
+    },
+    {
+      "kind": "explanation",
+      "title": "بوتاسيوم — K",
+      "body": "بوتاسيوم — K: 6 ثم 1-3. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 45."
+    },
+    {
+      "kind": "explanation",
+      "title": "كريبتون — Kr",
+      "body": "كريبتون — Kr: 5 ثم 1-3 ثم 1-2-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 46."
+    },
+    {
+      "kind": "explanation",
+      "title": "لانثانوم — La",
+      "body": "لانثانوم — La: 5 ثم 1-2-3 ثم 1. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 47."
+    },
+    {
+      "kind": "explanation",
+      "title": "ليثيوم — Li",
+      "body": "ليثيوم — Li: 5 ثم 1-2-3 ثم 2-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 48."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-sci-15-write-1",
+      "type": "write",
+      "symbol": "هولميوم — Ho",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-041",
+      "question": "اكتب خلايا الرمز المنفرد: هولميوم — Ho.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: هولميوم — Ho.",
+      "explanation": "هولميوم — Ho: 5 ثم 1-2-5 ثم 1-3-5."
+    },
+    {
+      "id": "ar-sci-15-write-2",
+      "type": "write",
+      "symbol": "يود — I",
+      "solution": [
+        [
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-042",
+      "question": "اكتب خلايا الرمز المنفرد: يود — I.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: يود — I.",
+      "explanation": "يود — I: 6 ثم 2-4."
+    },
+    {
+      "id": "ar-sci-15-write-3",
+      "type": "write",
+      "symbol": "إنديوم — In",
+      "solution": [
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-043",
+      "question": "اكتب خلايا الرمز المنفرد: إنديوم — In.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: إنديوم — In.",
+      "explanation": "إنديوم — In: 5 ثم 2-4 ثم 1-3-4-5."
+    },
+    {
+      "id": "ar-sci-15-write-4",
+      "type": "write",
+      "symbol": "إريديوم — Ir",
+      "solution": [
+        [
+          5
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-044",
+      "question": "اكتب خلايا الرمز المنفرد: إريديوم — Ir.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: إريديوم — Ir.",
+      "explanation": "إريديوم — Ir: 5 ثم 2-4 ثم 1-2-3-5."
+    },
+    {
+      "id": "ar-sci-15-write-5",
+      "type": "write",
+      "symbol": "بوتاسيوم — K",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-045",
+      "question": "اكتب خلايا الرمز المنفرد: بوتاسيوم — K.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: بوتاسيوم — K.",
+      "explanation": "بوتاسيوم — K: 6 ثم 1-3."
+    },
+    {
+      "id": "ar-sci-15-write-6",
+      "type": "write",
+      "symbol": "كريبتون — Kr",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-046",
+      "question": "اكتب خلايا الرمز المنفرد: كريبتون — Kr.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: كريبتون — Kr.",
+      "explanation": "كريبتون — Kr: 5 ثم 1-3 ثم 1-2-3-5."
+    },
+    {
+      "id": "ar-sci-15-write-7",
+      "type": "write",
+      "symbol": "لانثانوم — La",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-047",
+      "question": "اكتب خلايا الرمز المنفرد: لانثانوم — La.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: لانثانوم — La.",
+      "explanation": "لانثانوم — La: 5 ثم 1-2-3 ثم 1."
+    },
+    {
+      "id": "ar-sci-15-write-8",
+      "type": "write",
+      "symbol": "ليثيوم — Li",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-048",
+      "question": "اكتب خلايا الرمز المنفرد: ليثيوم — Li.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ليثيوم — Li.",
+      "explanation": "ليثيوم — Li: 5 ثم 1-2-3 ثم 2-4."
+    }
+  ]
+}

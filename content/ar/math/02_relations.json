@@ -1,0 +1,202 @@
+{
+  "id": "ar-math-02",
+  "language": "ar",
+  "category": "math",
+  "level": "math",
+  "order": 2,
+  "standard": "arabic_2002",
+  "title": "علاقات المقارنة والأقواس",
+  "objective": "تمييز الرموز المعتمدة وكتابة خلاياها كاملة.",
+  "introduction": "نتعلم الرموز كما وردت في المرجع المعتمد. يقتصر التدريب هنا على الرمز المعروض، ولا نفترض قواعد لتركيب تعبيرات جديدة.",
+  "difficulty": 4,
+  "estimated_minutes": 12,
+  "symbols": [
+    "less_than",
+    "less_or_equal",
+    "greater_than",
+    "greater_or_equal",
+    "open_parenthesis",
+    "close_parenthesis",
+    "open_square_bracket"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "أصغر من",
+      "body": "أصغر من: 2-4-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.37; printed p.24; table row 14; ar-technical-001-math-014"
+    },
+    {
+      "kind": "explanation",
+      "title": "أصغر من أو يساوي",
+      "body": "أصغر من أو يساوي: 2-4-6 ثم 2-3-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 15; ar-technical-001-math-015"
+    },
+    {
+      "kind": "explanation",
+      "title": "أكبر من",
+      "body": "أكبر من: 1-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 16; ar-technical-001-math-016"
+    },
+    {
+      "kind": "explanation",
+      "title": "أكبر من أو يساوي",
+      "body": "أكبر من أو يساوي: 1-3-5 ثم 2-3-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 17; ar-technical-001-math-017"
+    },
+    {
+      "kind": "explanation",
+      "title": "فتح القوس الهلالي أو الصغير",
+      "body": "فتح القوس الهلالي أو الصغير: 1-2-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 18; ar-technical-001-math-018"
+    },
+    {
+      "kind": "explanation",
+      "title": "قفل القوس الهلالي أو الصغير",
+      "body": "قفل القوس الهلالي أو الصغير: 3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 19; ar-technical-001-math-019"
+    },
+    {
+      "kind": "explanation",
+      "title": "فتح القوس المربع أو المتوسط",
+      "body": "فتح القوس المربع أو المتوسط: 1-2-3-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف p.38; printed p.25; table row 20; ar-technical-001-math-020"
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-math-02-reviewed-1",
+      "type": "write",
+      "symbol": "less_than",
+      "solution": [
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-014",
+      "question": "اكتب جميع خلايا الرمز: أصغر من.",
+      "audio_text": "اكتب جميع خلايا الرمز: أصغر من.",
+      "explanation": "أصغر من: 2-4-6."
+    },
+    {
+      "id": "ar-math-02-reviewed-2",
+      "type": "write",
+      "symbol": "less_or_equal",
+      "solution": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-015",
+      "question": "اكتب جميع خلايا الرمز: أصغر من أو يساوي.",
+      "audio_text": "اكتب جميع خلايا الرمز: أصغر من أو يساوي.",
+      "explanation": "أصغر من أو يساوي: 2-4-6 ثم 2-3-5-6."
+    },
+    {
+      "id": "ar-math-02-reviewed-3",
+      "type": "write",
+      "symbol": "greater_than",
+      "solution": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-016",
+      "question": "اكتب جميع خلايا الرمز: أكبر من.",
+      "audio_text": "اكتب جميع خلايا الرمز: أكبر من.",
+      "explanation": "أكبر من: 1-3-5."
+    },
+    {
+      "id": "ar-math-02-reviewed-4",
+      "type": "write",
+      "symbol": "greater_or_equal",
+      "solution": [
+        [
+          1,
+          3,
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-017",
+      "question": "اكتب جميع خلايا الرمز: أكبر من أو يساوي.",
+      "audio_text": "اكتب جميع خلايا الرمز: أكبر من أو يساوي.",
+      "explanation": "أكبر من أو يساوي: 1-3-5 ثم 2-3-5-6."
+    },
+    {
+      "id": "ar-math-02-reviewed-5",
+      "type": "write",
+      "symbol": "open_parenthesis",
+      "solution": [
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-018",
+      "question": "اكتب جميع خلايا الرمز: فتح القوس الهلالي أو الصغير.",
+      "audio_text": "اكتب جميع خلايا الرمز: فتح القوس الهلالي أو الصغير.",
+      "explanation": "فتح القوس الهلالي أو الصغير: 1-2-6."
+    },
+    {
+      "id": "ar-math-02-reviewed-6",
+      "type": "write",
+      "symbol": "close_parenthesis",
+      "solution": [
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-019",
+      "question": "اكتب جميع خلايا الرمز: قفل القوس الهلالي أو الصغير.",
+      "audio_text": "اكتب جميع خلايا الرمز: قفل القوس الهلالي أو الصغير.",
+      "explanation": "قفل القوس الهلالي أو الصغير: 3-4-5."
+    },
+    {
+      "id": "ar-math-02-reviewed-7",
+      "type": "write",
+      "symbol": "open_square_bracket",
+      "solution": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "math-technical-001-020",
+      "question": "اكتب جميع خلايا الرمز: فتح القوس المربع أو المتوسط.",
+      "audio_text": "اكتب جميع خلايا الرمز: فتح القوس المربع أو المتوسط.",
+      "explanation": "فتح القوس المربع أو المتوسط: 1-2-3-5-6."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "=",
+      "<",
+      ">",
+      "(",
+      ")"
+    ]
+  },
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-math-01"
+  ]
+}

@@ -1,0 +1,2471 @@
+{
+  "generated_by": "scripts/reconcile_ueb.py",
+  "source_id": "ueb_rules_2024",
+  "source_file": "braille references/Rules-of-Unified-English-Braille-2024.pdf",
+  "source_document_class": "PRIMARY_STANDARD",
+  "autofix_applied": false,
+  "note": "Report only. Nothing in standards/ is modified. 'project_cells' is derived from dot_numbers, which holds a single cell only, so any two-cell project row appears to differ here; that is a limitation of the comparison and is flagged rather than resolved automatically.",
+  "counts": {
+    "agrees": 34,
+    "differs": 12,
+    "not_in_data": 64
+  },
+  "agrees": [
+    {
+      "table": "letters",
+      "row_id": "letters-000-a",
+      "symbol": "a",
+      "meaning": "letter a",
+      "source_cells": [
+        [
+          1
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter a",
+      "project_cells": [
+        [
+          1
+        ]
+      ],
+      "project_unicode": "⠁"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-001-b",
+      "symbol": "b",
+      "meaning": "letter b",
+      "source_cells": [
+        [
+          1,
+          2
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter b",
+      "project_cells": [
+        [
+          1,
+          2
+        ]
+      ],
+      "project_unicode": "⠃"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-002-c",
+      "symbol": "c",
+      "meaning": "letter c",
+      "source_cells": [
+        [
+          1,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter c",
+      "project_cells": [
+        [
+          1,
+          4
+        ]
+      ],
+      "project_unicode": "⠉"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-003-d",
+      "symbol": "d",
+      "meaning": "letter d",
+      "source_cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter d",
+      "project_cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠙"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-004-e",
+      "symbol": "e",
+      "meaning": "letter e",
+      "source_cells": [
+        [
+          1,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter e",
+      "project_cells": [
+        [
+          1,
+          5
+        ]
+      ],
+      "project_unicode": "⠑"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-005-f",
+      "symbol": "f",
+      "meaning": "letter f",
+      "source_cells": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter f",
+      "project_cells": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "project_unicode": "⠋"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-006-g",
+      "symbol": "g",
+      "meaning": "letter g",
+      "source_cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter g",
+      "project_cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠛"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-007-h",
+      "symbol": "h",
+      "meaning": "letter h",
+      "source_cells": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter h",
+      "project_cells": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "project_unicode": "⠓"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-008-i",
+      "symbol": "i",
+      "meaning": "letter i",
+      "source_cells": [
+        [
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter i",
+      "project_cells": [
+        [
+          2,
+          4
+        ]
+      ],
+      "project_unicode": "⠊"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-009-j",
+      "symbol": "j",
+      "meaning": "letter j",
+      "source_cells": [
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter j",
+      "project_cells": [
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠚"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-010-k",
+      "symbol": "k",
+      "meaning": "letter k",
+      "source_cells": [
+        [
+          1,
+          3
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter k",
+      "project_cells": [
+        [
+          1,
+          3
+        ]
+      ],
+      "project_unicode": "⠅"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-011-l",
+      "symbol": "l",
+      "meaning": "letter l",
+      "source_cells": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter l",
+      "project_cells": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "project_unicode": "⠇"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-012-m",
+      "symbol": "m",
+      "meaning": "letter m",
+      "source_cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter m",
+      "project_cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "project_unicode": "⠍"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-013-n",
+      "symbol": "n",
+      "meaning": "letter n",
+      "source_cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter n",
+      "project_cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠝"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-014-o",
+      "symbol": "o",
+      "meaning": "letter o",
+      "source_cells": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter o",
+      "project_cells": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "project_unicode": "⠕"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-015-p",
+      "symbol": "p",
+      "meaning": "letter p",
+      "source_cells": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter p",
+      "project_cells": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "project_unicode": "⠏"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-016-q",
+      "symbol": "q",
+      "meaning": "letter q",
+      "source_cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter q",
+      "project_cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠟"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-017-r",
+      "symbol": "r",
+      "meaning": "letter r",
+      "source_cells": [
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter r",
+      "project_cells": [
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "project_unicode": "⠗"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-018-s",
+      "symbol": "s",
+      "meaning": "letter s",
+      "source_cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter s",
+      "project_cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "project_unicode": "⠎"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-019-t",
+      "symbol": "t",
+      "meaning": "letter t",
+      "source_cells": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter t",
+      "project_cells": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠞"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-020-u",
+      "symbol": "u",
+      "meaning": "letter u",
+      "source_cells": [
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter u",
+      "project_cells": [
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "project_unicode": "⠥"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-021-v",
+      "symbol": "v",
+      "meaning": "letter v",
+      "source_cells": [
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter v",
+      "project_cells": [
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "project_unicode": "⠧"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-022-w",
+      "symbol": "w",
+      "meaning": "letter w",
+      "source_cells": [
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter w",
+      "project_cells": [
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠺"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-023-x",
+      "symbol": "x",
+      "meaning": "letter x",
+      "source_cells": [
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter x",
+      "project_cells": [
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "project_unicode": "⠭"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-024-y",
+      "symbol": "y",
+      "meaning": "letter y",
+      "source_cells": [
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter y",
+      "project_cells": [
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠽"
+    },
+    {
+      "table": "letters",
+      "row_id": "letters-025-z",
+      "symbol": "z",
+      "meaning": "letter z",
+      "source_cells": [
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet",
+      "row_verification": "provisional",
+      "row_name": "letter z",
+      "project_cells": [
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠵"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-001-,",
+      "symbol": ",",
+      "meaning": "comma",
+      "source_cells": [
+        [
+          2
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "comma",
+      "project_cells": [
+        [
+          2
+        ]
+      ],
+      "project_unicode": "⠂"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-002-;",
+      "symbol": ";",
+      "meaning": "semicolon",
+      "source_cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "semicolon",
+      "project_cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "project_unicode": "⠆"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-003-:",
+      "symbol": ":",
+      "meaning": "colon",
+      "source_cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "colon",
+      "project_cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "project_unicode": "⠒"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-000-.",
+      "symbol": ".",
+      "meaning": "full stop (period, dot, decimal point) ⠲⠲⠲ ... ellipsis",
+      "source_cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "period",
+      "project_cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠲"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-004-!",
+      "symbol": "!",
+      "meaning": "exclamation mark",
+      "source_cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "exclamation mark",
+      "project_cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "project_unicode": "⠖"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-005-?",
+      "symbol": "?",
+      "meaning": "question mark [also]",
+      "source_cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "question mark",
+      "project_cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "project_unicode": "⠦"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-006-'",
+      "symbol": "'",
+      "meaning": "nondirectional single quotation mark",
+      "source_cells": [
+        [
+          3
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "apostrophe",
+      "project_cells": [
+        [
+          3
+        ]
+      ],
+      "project_unicode": "⠄"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-007--",
+      "symbol": "-",
+      "meaning": "hyphen",
+      "source_cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "hyphen",
+      "project_cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "project_unicode": "⠤"
+    }
+  ],
+  "differs": [
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-010-\"",
+      "symbol": "\"",
+      "meaning": "nondirectional double quotation mark",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "conflicting",
+      "row_name": "opening double quotation mark",
+      "project_cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠶"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-008-(",
+      "symbol": "(",
+      "meaning": "opening parenthesis (round bracket)",
+      "source_cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "opening parenthesis",
+      "project_cells": [
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "project_unicode": "⠣"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-009-)",
+      "symbol": ")",
+      "meaning": "closing parenthesis (round bracket)",
+      "source_cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "closing parenthesis",
+      "project_cells": [
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "project_unicode": "⠜"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-027-[",
+      "symbol": "[",
+      "meaning": "opening square bracket",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "opening square bracket",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-028-]",
+      "symbol": "]",
+      "meaning": "closing square bracket",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "closing square bracket",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-021-<",
+      "symbol": "<",
+      "meaning": "opening angle bracket",
+      "source_cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "less-than sign (mathematics notation)",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-022->",
+      "symbol": ">",
+      "meaning": "closing angle bracket",
+      "source_cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "greater-than sign (mathematics notation)",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-029-{",
+      "symbol": "{",
+      "meaning": "opening curly bracket (brace bracket)",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "opening curly bracket",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-030-}",
+      "symbol": "}",
+      "meaning": "closing curly bracket (brace bracket)",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "closing curly bracket",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-017-/",
+      "symbol": "/",
+      "meaning": "solidus (forward slash)",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "provisional",
+      "row_name": "solidus",
+      "project_cells": [
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "project_unicode": "⠸"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-026-\\",
+      "symbol": "\\",
+      "meaning": "reverse solidus (backslash)",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "reverse solidus",
+      "project_cells": null,
+      "project_unicode": ""
+    },
+    {
+      "table": "punctuation",
+      "row_id": "punctuation-023-_",
+      "symbol": "_",
+      "meaning": "low line (underscore)",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 76,
+      "source_pdf_page": 104,
+      "section": "7 Punctuation index",
+      "row_verification": "placeholder",
+      "row_name": "underline",
+      "project_cells": null,
+      "project_unicode": ""
+    }
+  ],
+  "not_in_data": [
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "A",
+      "meaning": "capital letter A",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "B",
+      "meaning": "capital letter B",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "C",
+      "meaning": "capital letter C",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "D",
+      "meaning": "capital letter D",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "E",
+      "meaning": "capital letter E",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "F",
+      "meaning": "capital letter F",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "G",
+      "meaning": "capital letter G",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "H",
+      "meaning": "capital letter H",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "I",
+      "meaning": "capital letter I",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "J",
+      "meaning": "capital letter J",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "K",
+      "meaning": "capital letter K",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "L",
+      "meaning": "capital letter L",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "M",
+      "meaning": "capital letter M",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "N",
+      "meaning": "capital letter N",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "O",
+      "meaning": "capital letter O",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "P",
+      "meaning": "capital letter P",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "Q",
+      "meaning": "capital letter Q",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "R",
+      "meaning": "capital letter R",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "S",
+      "meaning": "capital letter S",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "T",
+      "meaning": "capital letter T",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "U",
+      "meaning": "capital letter U",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "V",
+      "meaning": "capital letter V",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "W",
+      "meaning": "capital letter W",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "X",
+      "meaning": "capital letter X",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "Y",
+      "meaning": "capital letter Y",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "letters",
+      "row_id": "",
+      "symbol": "Z",
+      "meaning": "capital letter Z",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 45,
+      "source_pdf_page": 73,
+      "section": "4.1 English alphabet"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ŋ",
+      "meaning": "eng",
+      "source_cells": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "Ŋ",
+      "meaning": "capital eng",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ə",
+      "meaning": "schwa",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "Ə",
+      "meaning": "capital schwa",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "α",
+      "meaning": "Greek alpha",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "β",
+      "meaning": "Greek beta",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "γ",
+      "meaning": "Greek gamma",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "δ",
+      "meaning": "Greek delta",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ε",
+      "meaning": "Greek epsilon",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ζ",
+      "meaning": "Greek zeta",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "η",
+      "meaning": "Greek eta",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "θ",
+      "meaning": "Greek theta",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ι",
+      "meaning": "Greek iota",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "κ",
+      "meaning": "Greek kappa",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "λ",
+      "meaning": "Greek lambda",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "μ",
+      "meaning": "Greek mu",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ν",
+      "meaning": "Greek nu",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ξ",
+      "meaning": "Greek xi",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ο",
+      "meaning": "Greek omicron",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "π",
+      "meaning": "Greek pi",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ρ",
+      "meaning": "Greek rho",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "source_printed_page": 52,
+      "source_pdf_page": 80,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "τ",
+      "meaning": "Greek tau",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "υ",
+      "meaning": "Greek upsilon",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "φ",
+      "meaning": "Greek phi",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "χ",
+      "meaning": "Greek chi",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ψ",
+      "meaning": "Greek psi",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ω",
+      "meaning": "Greek omega ⠠⠨⠁ Α capital Greek alpha ⠠⠨⠃ Β capital Greek beta ⠠⠨⠛ Γ capital Greek gamma ⠠⠨⠙ Δ capital Greek delta ⠠⠨⠑ Ε capital Greek epsilon ⠠⠨⠵ Ζ capital Greek zeta ⠠⠨⠱ Η capital Greek eta ⠠⠨⠹ Θ capital Greek theta ⠠⠨⠊ Ι capital Greek iota ⠠⠨⠅ Κ capital Greek kappa ⠠⠨⠇ Λ capital Greek lambda ⠠⠨⠍ Μ capital Greek mu ⠠⠨⠝ Ν capital Greek nu ⠠⠨⠭ Ξ capital Greek xi ⠠⠨⠕ Ο capital Greek omicron ⠠⠨⠏ Π capital Greek pi ⠠⠨⠗ Ρ capital Greek rho ⠠⠨⠎ Σ capital Greek sigma ⠠⠨⠞ Τ capital Greek tau ⠠⠨⠥ Υ capital Greek upsilon ⠠⠨⠋ Φ capital Greek phi ⠠⠨⠯ Χ capital Greek chi ⠠⠨⠽ Ψ capital Greek psi ⠠⠨⠺ Ω capital Greek omega",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 53,
+      "source_pdf_page": 81,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "numbers",
+      "row_id": "",
+      "symbol": "ß",
+      "meaning": "German letter sharp s (eszett) ⠠⠨⠮ ẞ capital German letter sharp s (eszett)",
+      "source_cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "source_printed_page": 54,
+      "source_pdf_page": 82,
+      "section": "4.2 English Braille numerals"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "“",
+      "meaning": "opening double quotation mark",
+      "source_cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "”",
+      "meaning": "closing double quotation mark",
+      "source_cells": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "“",
+      "meaning": "two-cell opening double quotation mark",
+      "source_cells": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "”",
+      "meaning": "two-cell closing double quotation mark",
+      "source_cells": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "‘",
+      "meaning": "opening single quotation mark",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "’",
+      "meaning": "closing single quotation mark",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "«",
+      "meaning": "left-pointing double angle quotation mark",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "»",
+      "meaning": "right-pointing double angle quotation mark",
+      "source_cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "’",
+      "meaning": "apostrophe",
+      "source_cells": [
+        [
+          3
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    },
+    {
+      "table": "punctuation",
+      "row_id": "",
+      "symbol": "–",
+      "meaning": "dash (when distinguished from hyphen(s) in print)",
+      "source_cells": [
+        [
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "source_printed_page": 75,
+      "source_pdf_page": 103,
+      "section": "7 Punctuation index"
+    }
+  ]
+}

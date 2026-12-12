@@ -1,0 +1,53 @@
+{
+  "id": "en-g1-09",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 9,
+  "standard": "ueb",
+  "title": "Words and sentences",
+  "objective": "Read and write complete words and short sentences in uncontracted Braille.",
+  "introduction": "Everything so far comes together in this lesson. A space in Braille is a cell with no raised dots, and it is written like a letter of its own.",
+  "difficulty": 3,
+  "estimated_minutes": 15,
+  "symbols": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Spaces",
+      "body": "A space is an empty cell. When you read, an empty cell means the end of a word. Two words in a row are separated by exactly one empty cell."
+    },
+    {
+      "kind": "reading",
+      "title": "Reading a sentence",
+      "body": "Read the cells from left to right. Keep your place with a finger. When you reach an empty cell, move your finger to the left and go down one line."
+    },
+    {
+      "kind": "writing",
+      "title": "Writing a sentence",
+      "body": "Write one word, then press Space to begin the next word, then continue with the same rhythm."
+    },
+    {
+      "kind": "assessment",
+      "title": "Assessment",
+      "body": "The exercises below check that you can move between letters, words and sentences without losing your place."
+    }
+  ],
+  "examples": [
+    { "print": "the cat" },
+    { "print": "a big cake" },
+    { "print": "I like Braille." }
+  ],
+  "exercises": [
+    { "id": "en-g1-09-e1", "type": "learn", "symbol": "the cat" },
+    { "id": "en-g1-09-e2", "type": "learn", "symbol": "I like Braille." },
+    { "id": "en-g1-09-e3", "type": "read", "text": "the cat" },
+    { "id": "en-g1-09-e4", "type": "read", "text": "a big cake" },
+    { "id": "en-g1-09-e5", "type": "read", "text": "I like Braille." },
+    { "id": "en-g1-09-e6", "type": "write", "text": "the cat" },
+    { "id": "en-g1-09-e7", "type": "write", "text": "a big cake" },
+    { "id": "en-g1-09-e8", "type": "dictation", "text": "cat", "audio_text": "cat" },
+    { "id": "en-g1-09-e9", "type": "speed", "symbol": "b", "seconds": 20, "optional": true }
+  ],
+  "review": { "reinforce": ["space", "word", "sentence"] }
+}

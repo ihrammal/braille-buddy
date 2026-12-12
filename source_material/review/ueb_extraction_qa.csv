@@ -1,0 +1,125 @@
+record_id,print_symbol,print_name,section,printed_page,pdf_page,braille,cell_count,dots,classification,issue_codes
+map-000,a,LATIN SMALL LETTER A,4.1 English alphabet,45,73,⠁,1,[1],MATCH,
+map-001,A,LATIN CAPITAL LETTER A,4.1 English alphabet,45,73,⠠⠁,2,"[6, 1]",REVIEW_REQUIRED,contextual_composition
+map-002,b,LATIN SMALL LETTER B,4.1 English alphabet,45,73,⠃,1,"[1, 2]",MATCH,
+map-003,B,LATIN CAPITAL LETTER B,4.1 English alphabet,45,73,⠠⠃,2,"[6, 1, 2]",REVIEW_REQUIRED,contextual_composition
+map-004,c,LATIN SMALL LETTER C,4.1 English alphabet,45,73,⠉,1,"[1, 4]",MATCH,
+map-005,C,LATIN CAPITAL LETTER C,4.1 English alphabet,45,73,⠠⠉,2,"[6, 1, 4]",REVIEW_REQUIRED,contextual_composition
+map-006,d,LATIN SMALL LETTER D,4.1 English alphabet,45,73,⠙,1,"[1, 4, 5]",MATCH,
+map-007,D,LATIN CAPITAL LETTER D,4.1 English alphabet,45,73,⠠⠙,2,"[6, 1, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-008,e,LATIN SMALL LETTER E,4.1 English alphabet,45,73,⠑,1,"[1, 5]",MATCH,
+map-009,E,LATIN CAPITAL LETTER E,4.1 English alphabet,45,73,⠠⠑,2,"[6, 1, 5]",REVIEW_REQUIRED,contextual_composition
+map-010,f,LATIN SMALL LETTER F,4.1 English alphabet,45,73,⠋,1,"[1, 2, 4]",MATCH,
+map-011,F,LATIN CAPITAL LETTER F,4.1 English alphabet,45,73,⠠⠋,2,"[6, 1, 2, 4]",REVIEW_REQUIRED,contextual_composition
+map-012,g,LATIN SMALL LETTER G,4.1 English alphabet,45,73,⠛,1,"[1, 2, 4, 5]",MATCH,
+map-013,G,LATIN CAPITAL LETTER G,4.1 English alphabet,45,73,⠠⠛,2,"[6, 1, 2, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-014,h,LATIN SMALL LETTER H,4.1 English alphabet,45,73,⠓,1,"[1, 2, 5]",MATCH,
+map-015,H,LATIN CAPITAL LETTER H,4.1 English alphabet,45,73,⠠⠓,2,"[6, 1, 2, 5]",REVIEW_REQUIRED,contextual_composition
+map-016,i,LATIN SMALL LETTER I,4.1 English alphabet,45,73,⠊,1,"[2, 4]",MATCH,
+map-017,I,LATIN CAPITAL LETTER I,4.1 English alphabet,45,73,⠠⠊,2,"[6, 2, 4]",REVIEW_REQUIRED,contextual_composition
+map-018,j,LATIN SMALL LETTER J,4.1 English alphabet,45,73,⠚,1,"[2, 4, 5]",MATCH,
+map-019,J,LATIN CAPITAL LETTER J,4.1 English alphabet,45,73,⠠⠚,2,"[6, 2, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-020,k,LATIN SMALL LETTER K,4.1 English alphabet,45,73,⠅,1,"[1, 3]",MATCH,
+map-021,K,LATIN CAPITAL LETTER K,4.1 English alphabet,45,73,⠠⠅,2,"[6, 1, 3]",REVIEW_REQUIRED,contextual_composition
+map-022,l,LATIN SMALL LETTER L,4.1 English alphabet,45,73,⠇,1,"[1, 2, 3]",MATCH,
+map-023,L,LATIN CAPITAL LETTER L,4.1 English alphabet,45,73,⠠⠇,2,"[6, 1, 2, 3]",REVIEW_REQUIRED,contextual_composition
+map-024,m,LATIN SMALL LETTER M,4.1 English alphabet,45,73,⠍,1,"[1, 3, 4]",MATCH,
+map-025,M,LATIN CAPITAL LETTER M,4.1 English alphabet,45,73,⠠⠍,2,"[6, 1, 3, 4]",REVIEW_REQUIRED,contextual_composition
+map-026,n,LATIN SMALL LETTER N,4.1 English alphabet,45,73,⠝,1,"[1, 3, 4, 5]",MATCH,
+map-027,N,LATIN CAPITAL LETTER N,4.1 English alphabet,45,73,⠠⠝,2,"[6, 1, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-028,o,LATIN SMALL LETTER O,4.1 English alphabet,45,73,⠕,1,"[1, 3, 5]",MATCH,
+map-029,O,LATIN CAPITAL LETTER O,4.1 English alphabet,45,73,⠠⠕,2,"[6, 1, 3, 5]",REVIEW_REQUIRED,contextual_composition
+map-030,p,LATIN SMALL LETTER P,4.1 English alphabet,45,73,⠏,1,"[1, 2, 3, 4]",MATCH,
+map-031,P,LATIN CAPITAL LETTER P,4.1 English alphabet,45,73,⠠⠏,2,"[6, 1, 2, 3, 4]",REVIEW_REQUIRED,contextual_composition
+map-032,q,LATIN SMALL LETTER Q,4.1 English alphabet,45,73,⠟,1,"[1, 2, 3, 4, 5]",MATCH,
+map-033,Q,LATIN CAPITAL LETTER Q,4.1 English alphabet,45,73,⠠⠟,2,"[6, 1, 2, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-034,r,LATIN SMALL LETTER R,4.1 English alphabet,45,73,⠗,1,"[1, 2, 3, 5]",MATCH,
+map-035,R,LATIN CAPITAL LETTER R,4.1 English alphabet,45,73,⠠⠗,2,"[6, 1, 2, 3, 5]",REVIEW_REQUIRED,contextual_composition
+map-036,s,LATIN SMALL LETTER S,4.1 English alphabet,45,73,⠎,1,"[2, 3, 4]",MATCH,
+map-037,S,LATIN CAPITAL LETTER S,4.1 English alphabet,45,73,⠠⠎,2,"[6, 2, 3, 4]",REVIEW_REQUIRED,contextual_composition
+map-038,t,LATIN SMALL LETTER T,4.1 English alphabet,45,73,⠞,1,"[2, 3, 4, 5]",MATCH,
+map-039,T,LATIN CAPITAL LETTER T,4.1 English alphabet,45,73,⠠⠞,2,"[6, 2, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-040,u,LATIN SMALL LETTER U,4.1 English alphabet,45,73,⠥,1,"[1, 3, 6]",MATCH,
+map-041,U,LATIN CAPITAL LETTER U,4.1 English alphabet,45,73,⠠⠥,2,"[6, 1, 3, 6]",REVIEW_REQUIRED,contextual_composition
+map-042,v,LATIN SMALL LETTER V,4.1 English alphabet,45,73,⠧,1,"[1, 2, 3, 6]",MATCH,
+map-043,V,LATIN CAPITAL LETTER V,4.1 English alphabet,45,73,⠠⠧,2,"[6, 1, 2, 3, 6]",REVIEW_REQUIRED,contextual_composition
+map-044,w,LATIN SMALL LETTER W,4.1 English alphabet,45,73,⠺,1,"[2, 4, 5, 6]",MATCH,
+map-045,W,LATIN CAPITAL LETTER W,4.1 English alphabet,45,73,⠠⠺,2,"[6, 2, 4, 5, 6]",REVIEW_REQUIRED,contextual_composition
+map-046,x,LATIN SMALL LETTER X,4.1 English alphabet,45,73,⠭,1,"[1, 3, 4, 6]",MATCH,
+map-047,X,LATIN CAPITAL LETTER X,4.1 English alphabet,45,73,⠠⠭,2,"[6, 1, 3, 4, 6]",REVIEW_REQUIRED,contextual_composition
+map-048,y,LATIN SMALL LETTER Y,4.1 English alphabet,45,73,⠽,1,"[1, 3, 4, 5, 6]",MATCH,
+map-049,Y,LATIN CAPITAL LETTER Y,4.1 English alphabet,45,73,⠠⠽,2,"[6, 1, 3, 4, 5, 6]",REVIEW_REQUIRED,contextual_composition
+map-050,z,LATIN SMALL LETTER Z,4.1 English alphabet,45,73,⠵,1,"[1, 3, 5, 6]",MATCH,
+map-051,Z,LATIN CAPITAL LETTER Z,4.1 English alphabet,45,73,⠠⠵,2,"[6, 1, 3, 5, 6]",REVIEW_REQUIRED,contextual_composition
+map-052,ŋ,LATIN SMALL LETTER ENG,4.2 English Braille numerals,52,80,⠘⠝,2,"[4, 5, 1, 3, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-053,Ŋ,LATIN CAPITAL LETTER ENG,4.2 English Braille numerals,52,80,⠠⠘⠝,3,"[6, 4, 5, 1, 3, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-054,ə,LATIN SMALL LETTER SCHWA,4.2 English Braille numerals,52,80,⠸⠢,2,"[4, 5, 6, 2, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-055,Ə,LATIN CAPITAL LETTER SCHWA,4.2 English Braille numerals,52,80,⠠⠸⠢,3,"[6, 4, 5, 6, 2, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-056,α,GREEK SMALL LETTER ALPHA,4.2 English Braille numerals,52,80,⠨⠁,2,"[4, 6, 1]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-057,β,GREEK SMALL LETTER BETA,4.2 English Braille numerals,52,80,⠨⠃,2,"[4, 6, 1, 2]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-058,γ,GREEK SMALL LETTER GAMMA,4.2 English Braille numerals,52,80,⠨⠛,2,"[4, 6, 1, 2, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-059,δ,GREEK SMALL LETTER DELTA,4.2 English Braille numerals,52,80,⠨⠙,2,"[4, 6, 1, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-060,ε,GREEK SMALL LETTER EPSILON,4.2 English Braille numerals,52,80,⠨⠑,2,"[4, 6, 1, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-061,ζ,GREEK SMALL LETTER ZETA,4.2 English Braille numerals,52,80,⠨⠵,2,"[4, 6, 1, 3, 5, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-062,η,GREEK SMALL LETTER ETA,4.2 English Braille numerals,52,80,⠨⠱,2,"[4, 6, 1, 5, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-063,θ,GREEK SMALL LETTER THETA,4.2 English Braille numerals,52,80,⠨⠹,2,"[4, 6, 1, 4, 5, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-064,ι,GREEK SMALL LETTER IOTA,4.2 English Braille numerals,52,80,⠨⠊,2,"[4, 6, 2, 4]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-065,κ,GREEK SMALL LETTER KAPPA,4.2 English Braille numerals,52,80,⠨⠅,2,"[4, 6, 1, 3]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-066,λ,GREEK SMALL LETTER LAMDA,4.2 English Braille numerals,52,80,⠨⠇,2,"[4, 6, 1, 2, 3]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-067,μ,GREEK SMALL LETTER MU,4.2 English Braille numerals,52,80,⠨⠍,2,"[4, 6, 1, 3, 4]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-068,ν,GREEK SMALL LETTER NU,4.2 English Braille numerals,52,80,⠨⠝,2,"[4, 6, 1, 3, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-069,ξ,GREEK SMALL LETTER XI,4.2 English Braille numerals,52,80,⠨⠭,2,"[4, 6, 1, 3, 4, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-070,ο,GREEK SMALL LETTER OMICRON,4.2 English Braille numerals,52,80,⠨⠕,2,"[4, 6, 1, 3, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-071,π,GREEK SMALL LETTER PI,4.2 English Braille numerals,52,80,⠨⠏,2,"[4, 6, 1, 2, 3, 4]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-072,ρ,GREEK SMALL LETTER RHO,4.2 English Braille numerals,52,80,⠨⠗,2,"[4, 6, 1, 2, 3, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-073,τ,GREEK SMALL LETTER TAU,4.2 English Braille numerals,53,81,⠨⠞,2,"[4, 6, 2, 3, 4, 5]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-074,υ,GREEK SMALL LETTER UPSILON,4.2 English Braille numerals,53,81,⠨⠥,2,"[4, 6, 1, 3, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-075,φ,GREEK SMALL LETTER PHI,4.2 English Braille numerals,53,81,⠨⠋,2,"[4, 6, 1, 2, 4]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-076,χ,GREEK SMALL LETTER CHI,4.2 English Braille numerals,53,81,⠨⠯,2,"[4, 6, 1, 2, 3, 4, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-077,ψ,GREEK SMALL LETTER PSI,4.2 English Braille numerals,53,81,⠨⠽,2,"[4, 6, 1, 3, 4, 5, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-078,ω,GREEK SMALL LETTER OMEGA,4.2 English Braille numerals,53,81,⠨⠺,2,"[4, 6, 2, 4, 5, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-079,ß,LATIN SMALL LETTER SHARP S,4.2 English Braille numerals,54,82,⠨⠮,2,"[4, 6, 2, 3, 4, 6]",REVIEW_REQUIRED,section_label_not_in_source;contextual_composition
+map-080,",",COMMA,7 Punctuation index,75,103,⠂,1,[2],MATCH,
+map-081,;,SEMICOLON,7 Punctuation index,75,103,⠆,1,"[2, 3]",MATCH,
+map-082,:,COLON,7 Punctuation index,75,103,⠒,1,"[2, 5]",MATCH,
+map-083,.,FULL STOP,7 Punctuation index,75,103,⠲,1,"[2, 5, 6]",MATCH,
+map-084,!,EXCLAMATION MARK,7 Punctuation index,75,103,⠖,1,"[2, 3, 5]",MATCH,
+map-085,?,QUESTION MARK,7 Punctuation index,75,103,⠦,1,"[2, 3, 6]",MATCH,
+map-086,“,LEFT DOUBLE QUOTATION MARK,7 Punctuation index,75,103,⠦,1,"[2, 3, 6]",REVIEW_REQUIRED,duplicate_symbol_in_section
+map-087,”,RIGHT DOUBLE QUOTATION MARK,7 Punctuation index,75,103,⠴,1,"[3, 5, 6]",REVIEW_REQUIRED,duplicate_symbol_in_section
+map-088,“,LEFT DOUBLE QUOTATION MARK,7 Punctuation index,75,103,⠘⠦,2,"[4, 5, 2, 3, 6]",REVIEW_REQUIRED,duplicate_symbol_in_section;contextual_composition
+map-089,”,RIGHT DOUBLE QUOTATION MARK,7 Punctuation index,75,103,⠘⠴,2,"[4, 5, 3, 5, 6]",REVIEW_REQUIRED,duplicate_symbol_in_section;contextual_composition
+map-090,‘,LEFT SINGLE QUOTATION MARK,7 Punctuation index,75,103,⠠⠦,2,"[6, 2, 3, 6]",REVIEW_REQUIRED,contextual_composition
+map-091,’,RIGHT SINGLE QUOTATION MARK,7 Punctuation index,75,103,⠠⠴,2,"[6, 3, 5, 6]",REVIEW_REQUIRED,duplicate_symbol_in_section;contextual_composition
+map-092,«,LEFT-POINTING DOUBLE ANGLE QUOTATION MARK,7 Punctuation index,75,103,⠸⠦,2,"[4, 5, 6, 2, 3, 6]",REVIEW_REQUIRED,contextual_composition
+map-093,»,RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK,7 Punctuation index,75,103,⠸⠴,2,"[4, 5, 6, 3, 5, 6]",REVIEW_REQUIRED,contextual_composition
+map-094,"""",QUOTATION MARK,7 Punctuation index,75,103,⠠⠶,2,"[6, 2, 3, 5, 6]",REVIEW_REQUIRED,contextual_composition
+map-095,',APOSTROPHE,7 Punctuation index,75,103,⠄,1,[3],MATCH,
+map-096,’,RIGHT SINGLE QUOTATION MARK,7 Punctuation index,75,103,⠄,1,[3],REVIEW_REQUIRED,duplicate_symbol_in_section
+map-097,(,LEFT PARENTHESIS,7 Punctuation index,75,103,⠐⠣,2,"[5, 1, 2, 6]",REVIEW_REQUIRED,contextual_composition
+map-098,),RIGHT PARENTHESIS,7 Punctuation index,75,103,⠐⠜,2,"[5, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-099,[,LEFT SQUARE BRACKET,7 Punctuation index,75,103,⠨⠣,2,"[4, 6, 1, 2, 6]",REVIEW_REQUIRED,contextual_composition
+map-100,],RIGHT SQUARE BRACKET,7 Punctuation index,75,103,⠨⠜,2,"[4, 6, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-101,<,LESS-THAN SIGN,7 Punctuation index,75,103,⠈⠣,2,"[4, 1, 2, 6]",REVIEW_REQUIRED,contextual_composition
+map-102,>,GREATER-THAN SIGN,7 Punctuation index,75,103,⠈⠜,2,"[4, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-103,{,LEFT CURLY BRACKET,7 Punctuation index,75,103,⠸⠣,2,"[4, 5, 6, 1, 2, 6]",REVIEW_REQUIRED,contextual_composition
+map-104,},RIGHT CURLY BRACKET,7 Punctuation index,75,103,⠸⠜,2,"[4, 5, 6, 3, 4, 5]",REVIEW_REQUIRED,contextual_composition
+map-105,/,SOLIDUS,7 Punctuation index,75,103,⠸⠌,2,"[4, 5, 6, 3, 4]",REVIEW_REQUIRED,contextual_composition
+map-106,\,REVERSE SOLIDUS,7 Punctuation index,75,103,⠸⠡,2,"[4, 5, 6, 1, 6]",REVIEW_REQUIRED,contextual_composition
+map-107,-,HYPHEN-MINUS,7 Punctuation index,75,103,⠤,1,"[3, 6]",MATCH,
+map-108,–,EN DASH,7 Punctuation index,75,103,⠠⠤,2,"[6, 3, 6]",REVIEW_REQUIRED,contextual_composition
+map-109,_,LOW LINE,7 Punctuation index,76,104,⠨⠤,2,"[4, 6, 3, 6]",REVIEW_REQUIRED,contextual_composition
+unparsed-000,,,,,74,⠘⠸⠂,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-001,,,,,74,⠘⠸⠆,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-002,,,,,74,⠘⠸⠤,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-003,,,,,76,⠠⠍⠁⠓⠁⠇⠲,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-004,,,,,77,⠁⠒⠢⠞⠎,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-005,,,,,77,⠁⠒⠢⠞⠎,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-006,,,,,78,⠘⠖,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-007,,,,,81,⠨⠎,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-008,,,,,104,⠠⠐⠣,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-009,,,,,104,⠠⠐⠜,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-010,,,,,104,⠠⠨⠣,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-011,,,,,104,⠠⠨⠜,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-012,,,,,104,⠠⠸⠣,,,REVIEW_REQUIRED,source_row_not_extracted
+unparsed-013,,,,,104,⠠⠸⠜,,,REVIEW_REQUIRED,source_row_not_extracted

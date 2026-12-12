@@ -1,0 +1,1737 @@
+{
+  "table": "letters",
+  "language": "ar",
+  "level": "grade1",
+  "category": "letters",
+  "verification": "provisional",
+  "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+  "sources": [],
+  "symbols": [
+    {
+      "symbol": "ا",
+      "dot_numbers": [
+        1
+      ],
+      "braille_unicode": "⠁",
+      "name": "ألف",
+      "pronunciation": "ألف",
+      "description": "ألف: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 1",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-000-ا",
+      "cells": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "symbol": "ب",
+      "dot_numbers": [
+        1,
+        2
+      ],
+      "braille_unicode": "⠃",
+      "name": "باء",
+      "pronunciation": "باء",
+      "description": "باء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 2",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-001-ب",
+      "cells": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "symbol": "ت",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠞",
+      "name": "تاء",
+      "pronunciation": "تاء",
+      "description": "تاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 3",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-002-ت",
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ث",
+      "dot_numbers": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠹",
+      "name": "ثاء",
+      "pronunciation": "ثاء",
+      "description": "ثاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 4",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-003-ث",
+      "cells": [
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ج",
+      "dot_numbers": [
+        2,
+        4,
+        5
+      ],
+      "braille_unicode": "⠚",
+      "name": "جيم",
+      "pronunciation": "جيم",
+      "description": "جيم: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 5",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-004-ج",
+      "cells": [
+        [
+          2,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ح",
+      "dot_numbers": [
+        1,
+        5,
+        6
+      ],
+      "braille_unicode": "⠱",
+      "name": "حاء",
+      "pronunciation": "حاء",
+      "description": "حاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 6",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-005-ح",
+      "cells": [
+        [
+          1,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "خ",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠭",
+      "name": "خاء",
+      "pronunciation": "خاء",
+      "description": "خاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 7",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-006-خ",
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "د",
+      "dot_numbers": [
+        1,
+        4,
+        5
+      ],
+      "braille_unicode": "⠙",
+      "name": "دال",
+      "pronunciation": "دال",
+      "description": "دال: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 8",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-007-د",
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ر",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "braille_unicode": "⠗",
+      "name": "راء",
+      "pronunciation": "راء",
+      "description": "راء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 10",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-008-ر",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ز",
+      "dot_numbers": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠵",
+      "name": "زاي",
+      "pronunciation": "زاي",
+      "description": "زاي: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 11",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-009-ز",
+      "cells": [
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "س",
+      "dot_numbers": [
+        2,
+        3,
+        4
+      ],
+      "braille_unicode": "⠎",
+      "name": "سين",
+      "pronunciation": "سين",
+      "description": "سين: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 12",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-010-س",
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "symbol": "ش",
+      "dot_numbers": [
+        1,
+        4,
+        6
+      ],
+      "braille_unicode": "⠩",
+      "name": "شين",
+      "pronunciation": "شين",
+      "description": "شين: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 13",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-011-ش",
+      "cells": [
+        [
+          1,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ص",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠯",
+      "name": "صاد",
+      "pronunciation": "صاد",
+      "description": "صاد: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 14",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-012-ص",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ض",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "braille_unicode": "⠫",
+      "name": "ضاد",
+      "pronunciation": "ضاد",
+      "description": "ضاد: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 15",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-013-ض",
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ط",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠾",
+      "name": "طاء",
+      "pronunciation": "طاء",
+      "description": "طاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 16",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-014-ط",
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ظ",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠿",
+      "name": "ظاء",
+      "pronunciation": "ظاء",
+      "description": "ظاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 17",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-015-ظ",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ع",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠷",
+      "name": "عين",
+      "pronunciation": "عين",
+      "description": "عين: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 18",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-016-ع",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "غ",
+      "dot_numbers": [
+        1,
+        2,
+        6
+      ],
+      "braille_unicode": "⠣",
+      "name": "غين",
+      "pronunciation": "غين",
+      "description": "غين: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 19",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-017-غ",
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ف",
+      "dot_numbers": [
+        1,
+        2,
+        4
+      ],
+      "braille_unicode": "⠋",
+      "name": "فاء",
+      "pronunciation": "فاء",
+      "description": "فاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 20",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-018-ف",
+      "cells": [
+        [
+          1,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "symbol": "ق",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠟",
+      "name": "قاف",
+      "pronunciation": "قاف",
+      "description": "قاف: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 21",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-019-ق",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ك",
+      "dot_numbers": [
+        1,
+        3
+      ],
+      "braille_unicode": "⠅",
+      "name": "كاف",
+      "pronunciation": "كاف",
+      "description": "كاف: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 22",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-020-ك",
+      "cells": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "symbol": "ل",
+      "dot_numbers": [
+        1,
+        2,
+        3
+      ],
+      "braille_unicode": "⠇",
+      "name": "لام",
+      "pronunciation": "لام",
+      "description": "لام: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 23",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-021-ل",
+      "cells": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "symbol": "م",
+      "dot_numbers": [
+        1,
+        3,
+        4
+      ],
+      "braille_unicode": "⠍",
+      "name": "ميم",
+      "pronunciation": "ميم",
+      "description": "ميم: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 24",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-022-م",
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "symbol": "ن",
+      "dot_numbers": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠝",
+      "name": "نون",
+      "pronunciation": "نون",
+      "description": "نون: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 25",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-023-ن",
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ه",
+      "dot_numbers": [
+        1,
+        2,
+        5
+      ],
+      "braille_unicode": "⠓",
+      "name": "هاء",
+      "pronunciation": "هاء",
+      "description": "هاء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 26",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-024-ه",
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "و",
+      "dot_numbers": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠺",
+      "name": "واو",
+      "pronunciation": "واو",
+      "description": "واو: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 27",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-025-و",
+      "cells": [
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ى",
+      "dot_numbers": [
+        1,
+        3,
+        5
+      ],
+      "braille_unicode": "⠕",
+      "name": "ألف مقصورة",
+      "pronunciation": "ألف مقصورة",
+      "description": "ألف مقصورة: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 30",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-026-ى",
+      "cells": [
+        [
+          1,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ي",
+      "dot_numbers": [
+        2,
+        4
+      ],
+      "braille_unicode": "⠊",
+      "name": "ياء",
+      "pronunciation": "ياء",
+      "description": "ياء: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 28",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-027-ي",
+      "cells": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "symbol": "لا",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "braille_unicode": "⠧",
+      "name": "لام ألف",
+      "pronunciation": "لام ألف",
+      "description": "لام ألف: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 29",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-028-لا",
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ذ",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "braille_unicode": "⠮",
+      "name": "ذال",
+      "pronunciation": "ذال",
+      "description": "ذال: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.14; printed p.1; item 9",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "id": "letters-029-ذ",
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ة",
+      "cells": [
+        [
+          1,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        1,
+        6
+      ],
+      "braille_unicode": "⠡",
+      "name": "تاء مربوطة",
+      "pronunciation": "تاء مربوطة",
+      "description": "تاء مربوطة: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 32",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "category": "letters",
+      "variant": "",
+      "id": "letters-030-ة"
+    },
+    {
+      "symbol": "إ",
+      "cells": [
+        [
+          4,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        4,
+        6
+      ],
+      "braille_unicode": "⠨",
+      "name": "همزة تحت الألف",
+      "pronunciation": "همزة تحت الألف",
+      "description": "همزة تحت الألف: خلية برايل واحدة.",
+      "examples": [],
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 37",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "category": "letters",
+      "variant": "",
+      "id": "letters-031-إ"
+    },
+    {
+      "symbol": "أ",
+      "id": "arabic-2002-review-item-031",
+      "examples": [],
+      "dot_numbers": [
+        3,
+        4
+      ],
+      "braille_unicode": "⠌",
+      "name": "همزة على الألف",
+      "pronunciation": "همزة على الألف",
+      "verification": "provisional",
+      "description": "همزة على الألف: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.15; printed p.2; item 31",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "symbol": "ء",
+      "id": "arabic-2002-review-item-033",
+      "examples": [],
+      "dot_numbers": [
+        3
+      ],
+      "braille_unicode": "⠄",
+      "name": "همزة منفردة أو همزة على السطر",
+      "pronunciation": "همزة منفردة أو همزة على السطر",
+      "verification": "provisional",
+      "description": "همزة منفردة أو همزة على السطر: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 33",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "symbol": "ؤ",
+      "id": "arabic-2002-review-item-034",
+      "examples": [],
+      "dot_numbers": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "braille_unicode": "⠳",
+      "name": "همزة على الواو",
+      "pronunciation": "همزة على الواو",
+      "verification": "provisional",
+      "description": "همزة على الواو: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 34",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ئ",
+      "id": "arabic-2002-review-item-035",
+      "examples": [],
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠿",
+      "name": "همزة على الياء أو همزة على نبرة",
+      "pronunciation": "همزة على الياء أو همزة على نبرة",
+      "verification": "provisional",
+      "description": "همزة على الياء أو همزة على نبرة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 35",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "آ",
+      "id": "arabic-2002-review-item-036",
+      "examples": [],
+      "dot_numbers": [
+        3,
+        4,
+        5
+      ],
+      "braille_unicode": "⠜",
+      "name": "ألف مد أو ألف ممدودة",
+      "pronunciation": "ألف مد أو ألف ممدودة",
+      "verification": "provisional",
+      "description": "ألف مد أو ألف ممدودة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 36",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "َ",
+      "id": "arabic-2002-review-item-038",
+      "examples": [],
+      "dot_numbers": [
+        2
+      ],
+      "braille_unicode": "⠂",
+      "name": "فتحة",
+      "pronunciation": "فتحة",
+      "verification": "provisional",
+      "description": "فتحة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 38",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "symbol": "ِ",
+      "id": "arabic-2002-review-item-039",
+      "examples": [],
+      "dot_numbers": [
+        1,
+        5
+      ],
+      "braille_unicode": "⠑",
+      "name": "كسرة",
+      "pronunciation": "كسرة",
+      "verification": "provisional",
+      "description": "كسرة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 39",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ُ",
+      "id": "arabic-2002-review-item-040",
+      "examples": [],
+      "dot_numbers": [
+        1,
+        3,
+        6
+      ],
+      "braille_unicode": "⠥",
+      "name": "ضمة",
+      "pronunciation": "ضمة",
+      "verification": "provisional",
+      "description": "ضمة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 40",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          1,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ً",
+      "id": "arabic-2002-review-item-041",
+      "examples": [],
+      "dot_numbers": [
+        2,
+        3
+      ],
+      "braille_unicode": "⠆",
+      "name": "تنوين الفتح",
+      "pronunciation": "تنوين الفتح",
+      "verification": "provisional",
+      "description": "تنوين الفتح: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 41",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "symbol": "ٍ",
+      "id": "arabic-2002-review-item-042",
+      "examples": [],
+      "dot_numbers": [
+        3,
+        5
+      ],
+      "braille_unicode": "⠔",
+      "name": "تنوين الكسر",
+      "pronunciation": "تنوين الكسر",
+      "verification": "provisional",
+      "description": "تنوين الكسر: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 42",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "ٌ",
+      "id": "arabic-2002-review-item-043",
+      "examples": [],
+      "dot_numbers": [
+        2,
+        6
+      ],
+      "braille_unicode": "⠢",
+      "name": "تنوين الضم",
+      "pronunciation": "تنوين الضم",
+      "verification": "provisional",
+      "description": "تنوين الضم: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 43",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ّ",
+      "id": "arabic-2002-review-item-044",
+      "examples": [],
+      "dot_numbers": [
+        6
+      ],
+      "braille_unicode": "⠠",
+      "name": "شدة",
+      "pronunciation": "شدة",
+      "verification": "provisional",
+      "description": "شدة: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 44",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "ْ",
+      "id": "arabic-2002-review-item-045",
+      "examples": [],
+      "dot_numbers": [
+        2,
+        5
+      ],
+      "braille_unicode": "⠒",
+      "name": "سكون",
+      "pronunciation": "سكون",
+      "verification": "provisional",
+      "description": "سكون: خلية برايل واحدة.",
+      "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في 7–10 أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "braille references/arabic-brail.pdf",
+          "page_or_section": "PDF p.16; printed p.3; item 45",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-13",
+          "notes": "Human-reviewed transcription approved and corrected by iman on confirmation date 2026-10-13. Available in development lessons. Publication metadata remains incomplete; this is not an official verification claim."
+        }
+      ],
+      "cells": [
+        [
+          2,
+          5
+        ]
+      ]
+    }
+  ]
+}

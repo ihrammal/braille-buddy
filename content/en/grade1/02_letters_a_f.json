@@ -1,0 +1,224 @@
+{
+  "id": "en-g1-02",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 2,
+  "standard": "ueb",
+  "title": "Letters a to f",
+  "objective": "Learn the first six letters and practise reading and writing them.",
+  "introduction": "The letters a, b, c, d, e and f each use one cell. Their patterns use dots 1, 2, 4 and 5.",
+  "difficulty": 1,
+  "estimated_minutes": 12,
+  "symbols": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "How to read them",
+      "body": "Each letter is one cell. Say the dot numbers, then say the letter aloud. The letter a is dot 1. The letter b is dots 1 and 2. The letter c is dots 1 and 4. The letter d is dots 1, 4 and 5. The letter e is dots 1 and 5. The letter f is dots 1, 2 and 4."
+    },
+    {
+      "kind": "demonstration",
+      "title": "Notice the pattern",
+      "body": "All six letters include dot 1. Letters a and b use only the left column. Letters c, d, e and f also use the right column."
+    },
+    {
+      "kind": "reading",
+      "title": "Read the words",
+      "body": "Read each word one cell at a time. Touch the first cell, say the letter, then move to the next cell."
+    },
+    {
+      "kind": "writing",
+      "title": "Write the letters",
+      "body": "Use the six-key input, or type the dot numbers, then press Space to move to the next cell."
+    },
+    {
+      "kind": "note",
+      "title": "Reviewed mappings",
+      "body": "These lowercase letter mappings were approved by Iman against UEB Rules 2024, section 4.1, printed page 45. This lesson uses the verified mappings it declares."
+    }
+  ],
+  "examples": [
+    {
+      "print": "abc"
+    },
+    {
+      "print": "def"
+    },
+    {
+      "print": "cab"
+    },
+    {
+      "print": "face"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-02-e1",
+      "type": "learn",
+      "symbol": "a"
+    },
+    {
+      "id": "en-g1-02-e2",
+      "type": "learn",
+      "symbol": "b"
+    },
+    {
+      "id": "en-g1-02-e3",
+      "type": "learn",
+      "symbol": "c"
+    },
+    {
+      "id": "en-g1-02-e4",
+      "type": "learn",
+      "symbol": "d"
+    },
+    {
+      "id": "en-g1-02-e5",
+      "type": "learn",
+      "symbol": "e"
+    },
+    {
+      "id": "en-g1-02-e6",
+      "type": "learn",
+      "symbol": "f"
+    },
+    {
+      "id": "en-g1-02-e7",
+      "type": "identify",
+      "symbol": "c",
+      "choices": [
+        "a",
+        "c",
+        "d",
+        "f"
+      ],
+      "explanation": "Dots 1 and 4."
+    },
+    {
+      "id": "en-g1-02-e8",
+      "type": "identify",
+      "symbol": "d",
+      "choices": [
+        "a",
+        "c",
+        "d",
+        "f"
+      ],
+      "explanation": "Dots 1, 4 and 5."
+    },
+    {
+      "id": "en-g1-02-e9",
+      "type": "identify",
+      "symbol": "e",
+      "choices": [
+        "b",
+        "e",
+        "f",
+        "k"
+      ],
+      "explanation": "Dots 1 and 5."
+    },
+    {
+      "id": "en-g1-02-e10",
+      "type": "read",
+      "text": "cab",
+      "explanation": "c, a, b."
+    },
+    {
+      "id": "en-g1-02-e11",
+      "type": "read",
+      "text": "face",
+      "explanation": "f, a, c, e."
+    },
+    {
+      "id": "en-g1-02-e12",
+      "type": "write",
+      "text": "b",
+      "hints": [
+        "Start with dot 1.",
+        "Add dot 2."
+      ]
+    },
+    {
+      "id": "en-g1-02-e13",
+      "type": "write",
+      "text": "f",
+      "hints": [
+        "Start with dot 1.",
+        "Add dot 2, then dot 4."
+      ]
+    },
+    {
+      "id": "en-g1-02-e14",
+      "type": "error_correction",
+      "symbol": "d",
+      "explanation": "The letter d needs dots 1, 4 and 5."
+    },
+    {
+      "id": "en-g1-02-e15",
+      "type": "listening",
+      "symbol": "a",
+      "audio_text": "apple",
+      "explanation": "A word that begins with the sound of a."
+    },
+    {
+      "id": "en-g1-02-e16",
+      "type": "listening",
+      "symbol": "e",
+      "audio_text": "elephant",
+      "explanation": "A word that begins with the sound of e."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  "curriculum_class": "official",
+  "release_class": "official",
+  "required_mappings": [
+    {
+      "standard": "ueb",
+      "entry_id": "letters-000-a",
+      "symbol": "a"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-001-b",
+      "symbol": "b"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-002-c",
+      "symbol": "c"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-003-d",
+      "symbol": "d"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-004-e",
+      "symbol": "e"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-005-f",
+      "symbol": "f"
+    }
+  ]
+}

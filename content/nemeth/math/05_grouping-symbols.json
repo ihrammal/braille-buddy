@@ -1,0 +1,517 @@
+{
+  "id": "nm-math-05",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 5,
+  "standard": "nemeth",
+  "title": "Grouping symbols",
+  "objective": "Write parentheses, brackets, braces and vertical bars.",
+  "introduction": "Parentheses are single cells. Brackets and braces add a cell in front of the parenthesis.",
+  "difficulty": 3,
+  "estimated_minutes": 15,
+  "symbols": [
+    "(",
+    ")",
+    "[",
+    "]",
+    "{",
+    "}",
+    "|",
+    "(x = 0)",
+    "[0, 1]",
+    "|x|",
+    "4 − 3[4 − 2(6 − 3)] ÷ 3"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Parentheses, brackets, braces",
+      "body": "The left parenthesis is dots 1-2-3-5-6 and the right one is dots 2-3-4-5-6. Brackets put dot 4 in front; braces put dots 4-6 in front. (Rule 19, PDF page 253.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "No numeric indicator after a left grouping sign",
+      "body": "A number that follows a left grouping sign directly does not take the numeric indicator. (Examples 3-65 and 19-10, PDF pages 43 and 255.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-05-w1",
+      "type": "write",
+      "symbol": "(",
+      "solution": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-051-left-parenthesis",
+      "question": "Write the ( (left parenthesis).",
+      "audio_text": "left parenthesis",
+      "explanation": "The left parenthesis is written 1-2-3-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w2",
+      "type": "write",
+      "symbol": ")",
+      "solution": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-052-right-parenthesis",
+      "question": "Write the ) (right parenthesis).",
+      "audio_text": "right parenthesis",
+      "explanation": "The right parenthesis is written 2-3-4-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w3",
+      "type": "write",
+      "symbol": "[",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-053-left-bracket",
+      "question": "Write the [ (left bracket).",
+      "audio_text": "left bracket",
+      "explanation": "The left bracket is written 4, 1-2-3-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w4",
+      "type": "write",
+      "symbol": "]",
+      "solution": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-054-right-bracket",
+      "question": "Write the ] (right bracket).",
+      "audio_text": "right bracket",
+      "explanation": "The right bracket is written 4, 2-3-4-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w5",
+      "type": "write",
+      "symbol": "{",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-055-left-brace",
+      "question": "Write the { (left brace).",
+      "audio_text": "left brace",
+      "explanation": "The left brace is written 4-6, 1-2-3-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w6",
+      "type": "write",
+      "symbol": "}",
+      "solution": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-056-right-brace",
+      "question": "Write the } (right brace).",
+      "audio_text": "right brace",
+      "explanation": "The right brace is written 4-6, 2-3-4-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-w7",
+      "type": "write",
+      "symbol": "|",
+      "solution": [
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-057-vertical-bar-single",
+      "question": "Write the | (vertical bar (single)).",
+      "audio_text": "vertical bar (single)",
+      "explanation": "The vertical bar (single) is written 1-2-5-6. Source: PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping."
+    },
+    {
+      "id": "nm-math-05-i8",
+      "type": "identify",
+      "symbol": "(",
+      "choices": [
+        "(",
+        ")",
+        "[",
+        "]"
+      ],
+      "question": "Which sign is written 1-2-3-5-6?"
+    },
+    {
+      "id": "nm-math-05-i9",
+      "type": "identify",
+      "symbol": "[",
+      "choices": [
+        "[",
+        "(",
+        ")",
+        "]"
+      ],
+      "question": "Which sign is written 4, 1-2-3-5-6?"
+    },
+    {
+      "id": "nm-math-05-x10",
+      "type": "write",
+      "symbol": "(x = 0)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-24",
+      "question": "Write in Nemeth Code, with the switch indicators: (x = 0)",
+      "audio_text": "(x = 0)",
+      "explanation": "Rulebook Example 3-24, PDF page 32: 4-5-6, 1-4-6, space, 1-2-3-5-6, 1-3-4-6, space, 4-6, 1-3, space, 3-4-5-6, 3-5-6, 2-3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-05-x11",
+      "type": "write",
+      "symbol": "[0, 1]",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          6
+        ],
+        [],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-65",
+      "question": "Write in Nemeth Code, with the switch indicators: [0, 1]",
+      "audio_text": "[0, 1]",
+      "explanation": "Rulebook Example 3-65, PDF page 43: 4-5-6, 1-4-6, space, 4, 1-2-3-5-6, 3-5-6, 6, space, 2, 4, 2-3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-05-x12",
+      "type": "write",
+      "symbol": "|x|",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-19-26",
+      "question": "Write in Nemeth Code, with the switch indicators: |x|",
+      "audio_text": "|x|",
+      "explanation": "Rulebook Example 19-26, PDF page 259: 4-5-6, 1-4-6, space, 1-2-5-6, 1-3-4-6, 1-2-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-05-x13",
+      "type": "write",
+      "symbol": "4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-19-10",
+      "question": "Write in Nemeth Code, with the switch indicators: 4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "audio_text": "4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "explanation": "Rulebook Example 19-10, PDF page 255: 4-5-6, 1-4-6, space, 3-4-5-6, 2-5-6, 3-6, 2-5, 4, 1-2-3-5-6, 2-5-6, 3-6, 2-3, 1-2-3-5-6, 2-3-5, 3-6, 2-5, 2-3-4-5-6, 4, 2-3-4-5-6, 4-6, 3-4, 2-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

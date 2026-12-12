@@ -1,0 +1,226 @@
+{
+  "id": "en-g1-05",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 5,
+  "standard": "ueb",
+  "title": "Letters s to z",
+  "objective": "Complete the alphabet of single cells.",
+  "introduction": "Complete the alphabet with eight letters, s to z. The letters u to z include dot 6.",
+  "difficulty": 2,
+  "estimated_minutes": 12,
+  "symbols": [
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "x",
+    "y",
+    "z"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The patterns",
+      "body": "s uses dots 2, 3 and 4. t uses dots 2, 3, 4 and 5. u uses dots 1, 3 and 6. v uses dots 1, 2, 3 and 6. w uses dots 2, 4, 5 and 6. x uses dots 1, 3, 4 and 6. y uses dots 1, 3, 4, 5 and 6. z uses dots 1, 3 and 5 and 6."
+    },
+    {
+      "kind": "explanation",
+      "title": "Dot 6",
+      "body": "Dot 6 is the bottom dot of the right column. The letters u, v, w, x, y and z all use it."
+    },
+    {
+      "kind": "review",
+      "title": "Review the whole alphabet",
+      "body": "You now know all twenty-six single-cell letters. Read the alphabet from a to z and listen to yourself."
+    },
+    {
+      "kind": "note",
+      "title": "Reviewed mappings",
+      "body": "These lowercase letter mappings were approved by Iman against UEB Rules 2024, section 4.1, printed page 45. This lesson uses the verified mappings it declares."
+    }
+  ],
+  "examples": [
+    {
+      "print": "stuv"
+    },
+    {
+      "print": "wxyz"
+    },
+    {
+      "print": "sun"
+    },
+    {
+      "print": "zip"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-05-e1",
+      "type": "learn",
+      "symbol": "s"
+    },
+    {
+      "id": "en-g1-05-e2",
+      "type": "learn",
+      "symbol": "t"
+    },
+    {
+      "id": "en-g1-05-e3",
+      "type": "learn",
+      "symbol": "u"
+    },
+    {
+      "id": "en-g1-05-e4",
+      "type": "learn",
+      "symbol": "v"
+    },
+    {
+      "id": "en-g1-05-e5",
+      "type": "learn",
+      "symbol": "w"
+    },
+    {
+      "id": "en-g1-05-e6",
+      "type": "learn",
+      "symbol": "x"
+    },
+    {
+      "id": "en-g1-05-e7",
+      "type": "learn",
+      "symbol": "y"
+    },
+    {
+      "id": "en-g1-05-e8",
+      "type": "learn",
+      "symbol": "z"
+    },
+    {
+      "id": "en-g1-05-e9",
+      "type": "identify",
+      "symbol": "w",
+      "choices": [
+        "w",
+        "u",
+        "z",
+        "v"
+      ]
+    },
+    {
+      "id": "en-g1-05-e10",
+      "type": "identify",
+      "symbol": "z",
+      "choices": [
+        "x",
+        "y",
+        "z",
+        "w"
+      ]
+    },
+    {
+      "id": "en-g1-05-e11",
+      "type": "read",
+      "text": "sun"
+    },
+    {
+      "id": "en-g1-05-e12",
+      "type": "read",
+      "text": "zip"
+    },
+    {
+      "id": "en-g1-05-e13",
+      "type": "write",
+      "text": "w"
+    },
+    {
+      "id": "en-g1-05-e14",
+      "type": "write",
+      "text": "y"
+    },
+    {
+      "id": "en-g1-05-e15",
+      "type": "multiple_choice",
+      "prompt": "Which letter uses dots 1, 3 and 6?",
+      "symbol": "u",
+      "choices": [
+        "u",
+        "v",
+        "w",
+        "x"
+      ]
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "x",
+      "y",
+      "z"
+    ]
+  },
+  "curriculum_class": "official",
+  "release_class": "official",
+  "required_mappings": [
+    {
+      "standard": "ueb",
+      "entry_id": "letters-008-i",
+      "symbol": "i"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-013-n",
+      "symbol": "n"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-015-p",
+      "symbol": "p"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-018-s",
+      "symbol": "s"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-019-t",
+      "symbol": "t"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-020-u",
+      "symbol": "u"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-021-v",
+      "symbol": "v"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-022-w",
+      "symbol": "w"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-023-x",
+      "symbol": "x"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-024-y",
+      "symbol": "y"
+    },
+    {
+      "standard": "ueb",
+      "entry_id": "letters-025-z",
+      "symbol": "z"
+    }
+  ]
+}

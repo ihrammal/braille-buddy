@@ -1,0 +1,172 @@
+{
+  "id": "ar-g2-02",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 2,
+  "standard": "arabic_2002",
+  "title": "اختصارات في جمل معتمدة",
+  "objective": "كتابة الإجابات المعتمدة كاملة.",
+  "introduction": "أمثلة محددة راجعتها إيمان؛ لا تعمم هذه الإجابات على جمل جديدة.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "القواعد المعتمدة",
+      "body": "يدل اختصار الكلمة على كلمة كاملة. راجع درس قواعد استعمال الاختصارات المعتمدة. يمكن كتابة قليل كاملة أو بالاختصار 5 ثم 12345، ويمكن اختصار ال بالنقاط 12. في التمارين التالية اكتب الكلمات كما يحدد السؤال: ثم وفي وبعد وكل مختصرة، وبقية حروف الجملة كاملة."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "reviewed-context-release-grade2-20261022-001-write",
+      "type": "write",
+      "symbol": "ثم ذهب",
+      "solution": [
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          2,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-grade2-20261022-001",
+      "question": "اكتب التسلسل الكامل: ثم ذهب",
+      "audio_text": "ثم ذهب",
+      "explanation": "إجابة معتمدة؛ احتفظ بجميع المؤشرات والخلايا الفارغة."
+    },
+    {
+      "id": "reviewed-context-release-grade2-20261022-002-write",
+      "type": "write",
+      "symbol": "كل يوم",
+      "solution": [
+        [
+          3,
+          4,
+          5
+        ],
+        [],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-grade2-20261022-002",
+      "question": "اكتب التسلسل الكامل: كل يوم",
+      "audio_text": "كل يوم",
+      "explanation": "إجابة معتمدة؛ احتفظ بجميع المؤشرات والخلايا الفارغة."
+    },
+    {
+      "id": "reviewed-context-release-grade2-20261022-003-write",
+      "type": "write",
+      "symbol": "بعد قليل",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-grade2-20261022-003",
+      "question": "اكتب التسلسل الكامل: بعد قليل",
+      "audio_text": "بعد قليل",
+      "explanation": "إجابة معتمدة؛ احتفظ بجميع المؤشرات والخلايا الفارغة."
+    },
+    {
+      "id": "reviewed-context-release-grade2-20261022-004-write",
+      "type": "write",
+      "symbol": "في البيت",
+      "solution": [
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-grade2-20261022-004",
+      "question": "اكتب التسلسل الكامل: في البيت",
+      "audio_text": "في البيت",
+      "explanation": "إجابة معتمدة؛ احتفظ بجميع المؤشرات والخلايا الفارغة."
+    }
+  ],
+  "review": {},
+  "required_mappings": [],
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development"
+}

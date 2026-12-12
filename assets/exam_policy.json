@@ -1,0 +1,43 @@
+{
+  "course_version": "2026.10",
+  "pass_percent": 80,
+  "require_all_lessons": true,
+  "issuer_name": "Iman Rammal | إيمان رمال",
+  "issuer_title": "Braille Specialist",
+  "excellent_percent": 90,
+  "signature_type": "image",
+  "signature_file": "signature-iman.png",
+  "signature_review_approved": true,
+  "approved_courses": {
+    "ar/foundational": "e614ab86611696e4ff85857abdc227f9589dd98f0e2f555da5073a0456b0a290",
+    "ar/grade1": "454411d5d39180578da6e6288646348ab4986f7ececc7346d7b96ad89e68eb88",
+    "ar/math": "0c69a9cc60da0e467502cd06336a2b2618b3fc9160bc43c1afabb2caef05a3c1",
+    "ar/science": "1cce5a23f39d4a13342793da26b6d0ee4229d6d255abee92969c0d6c7cfe7af4",
+    "en/foundational": "7b18c9b222439d56438f8ca218f1106f685805dc1d8a7237b2011441356b9b89",
+    "en/grade1": "2eb050489f9aed11ea69b6f5a9a79e865d9470a1c7d4d426de2d9fcdaf3204fe",
+    "en/grade2": "ebbea3833e9e8228c67340f9facc9aecba78667aafda3463e7e9b853c0abcf2a",
+    "en/math": "db5224538e3bdade4381926f6e53bee10da0c4a19ba7024888f4bf7986440ec0",
+    "en/science": "cdd044f4466bba0897447b24fed4bd51df47a621affe3c84bc9d64c00b58d85f",
+    "ar/grade2": "417c622c021025ed112f1af93da0f641cf99d65cc07371384d007055f9f74084"
+  },
+  "signature_review_sha256": "13eae0ae191176c295d10aa733b5e0f8ffcde30579a7038ff9069bd2afb935ce",
+  "reviewer": "إيمان رمال",
+  "review_date": "2026-10-29",
+  "review_evidence": [
+    {
+      "sheet": "08-نطاق-الاختبارات-بعد-التصحيح.txt",
+      "sha256": "95e8788da0997eff303a8c7a76f122ccab749bfc053971115abe2ef4d51447c3",
+      "reviewer": "إيمان رمال",
+      "date": "2026-10-29",
+      "date_basis": "Chat confirmation date; sheet date left blank",
+      "method": "REVIEW_SHEET_PLUS_CHAT_CONFIRMATION",
+      "approved_items": [
+        "exam-course-ar-grade2",
+        "exam-course-ar-math",
+        "exam-course-ar-science",
+        "exam-course-en-math"
+      ],
+      "note": "Iman confirmed in chat on 2026-10-29: \"ok sheet 8 is done, you can proceed\". The original sheet has four individual موافق decisions; reviewer/date fields are blank and remain unchanged."
+    }
+  ]
+}

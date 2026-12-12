@@ -1,0 +1,290 @@
+{
+  "id": "nm-math-07",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 7,
+  "standard": "nemeth",
+  "title": "Mixed numbers and complex fractions",
+  "objective": "Write mixed numbers and complex fractions.",
+  "introduction": "A mixed number and a fraction made of fractions each have their own indicators.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "mixed number fraction opening indicator",
+    "mixed number fraction closing indicator",
+    "complex fraction opening indicator",
+    "complex fraction closing indicator",
+    "4 and 3 over 8 (mixed number)",
+    "2/3 over 3/2 (complex fraction)"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Mixed numbers",
+      "body": "The fractional part of a mixed number opens with dots 4-5-6 then 1-4-5-6 and closes with dots 4-5-6 then 3-4-5-6. (Rule 13, PDF pages 155 and 158.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Complex fractions",
+      "body": "A complex fraction, whose numerator or denominator is itself a fraction, opens with dot 6 then 1-4-5-6 and closes with dot 6 then 3-4-5-6. Its main fraction line is dot 6 then 3-4. (Rule 13.5, PDF pages 155 and 161.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-07-w1",
+      "type": "write",
+      "symbol": "mixed number fraction opening indicator",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-011-fractional-part-of-a-mixed-number-opening-indicator",
+      "question": "Write the fractional part of a mixed number, opening indicator.",
+      "audio_text": "fractional part of a mixed number, opening indicator",
+      "explanation": "The fractional part of a mixed number, opening indicator is written 4-5-6, 1-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-07-w2",
+      "type": "write",
+      "symbol": "mixed number fraction closing indicator",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-012-fractional-part-of-a-mixed-number-closing-indicator",
+      "question": "Write the fractional part of a mixed number, closing indicator.",
+      "audio_text": "fractional part of a mixed number, closing indicator",
+      "explanation": "The fractional part of a mixed number, closing indicator is written 4-5-6, 3-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-07-w3",
+      "type": "write",
+      "symbol": "complex fraction opening indicator",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-013-complex-fraction-opening-indicator",
+      "question": "Write the complex fraction, opening indicator.",
+      "audio_text": "complex fraction, opening indicator",
+      "explanation": "The complex fraction, opening indicator is written 6, 1-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-07-w4",
+      "type": "write",
+      "symbol": "complex fraction closing indicator",
+      "solution": [
+        [
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-014-complex-fraction-closing-indicator",
+      "question": "Write the complex fraction, closing indicator.",
+      "audio_text": "complex fraction, closing indicator",
+      "explanation": "The complex fraction, closing indicator is written 6, 3-4-5-6. Source: PDF p.155; printed p.13-1; Rule 13, Fraction Indicators."
+    },
+    {
+      "id": "nm-math-07-x5",
+      "type": "write",
+      "symbol": "4 and 3 over 8 (mixed number)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-8",
+      "question": "Write in Nemeth Code, with the switch indicators: 4 and 3 over 8 (mixed number)",
+      "audio_text": "4 and 3 over 8 (mixed number)",
+      "explanation": "Rulebook Example 13-8, PDF page 158: 4-5-6, 1-4-6, space, 3-4-5-6, 2-5-6, 4-5-6, 1-4-5-6, 2-5, 3-4, 2-3-6, 4-5-6, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-07-x6",
+      "type": "write",
+      "symbol": "2/3 over 3/2 (complex fraction)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-13-25",
+      "question": "Write in Nemeth Code, with the switch indicators: 2/3 over 3/2 (complex fraction)",
+      "audio_text": "2/3 over 3/2 (complex fraction)",
+      "explanation": "Rulebook Example 13-25, PDF page 161: 4-5-6, 1-4-6, space, 6, 1-4-5-6, 2-3, 4-5-6, 3-4, 2-5, 6, 3-4, 2-5, 4-5-6, 3-4, 2-3, 6, 3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

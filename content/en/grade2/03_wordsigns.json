@@ -1,0 +1,49 @@
+{
+  "id": "en-g2-03",
+  "language": "en",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 3,
+  "standard": "ueb",
+  "title": "Wordsigns",
+  "objective": "Read and write whole-word contractions and recognise when they may not be used.",
+  "introduction": "A wordsign represents an entire word. It may only be used when that word appears on its own, not inside a longer word.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": ["the", "and", "for", "of", "with"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The most frequent words",
+      "body": "The wordsign for the is dots 2, 3, 4 and 6. The wordsign for and is dots 1, 2, 3, 4 and 6. The wordsign for of is dots 1, 2, 3, 5 and 6. The wordsign for with is dots 2, 3, 4, 5 and 6. The wordsign for is dots 1, 2, 3, 4, 5 and 6."
+    },
+    {
+      "kind": "explanation",
+      "title": "When not to contract",
+      "body": "If a word merely contains the letters of a wordsign, the letters must be written out. For example, the word other must not use the wordsign for the. The application never applies a wordsign inside a word, and the reference shows the condition for each one."
+    },
+    {
+      "kind": "assessment",
+      "title": "Assessment",
+      "body": "Read the sentences and decide which words may be contracted."
+    }
+  ],
+  "examples": [
+    { "print": "the" },
+    { "print": "of the" },
+    { "print": "and" },
+    { "print": "with the" }
+  ],
+  "exercises": [
+    { "id": "en-g2-03-e1", "type": "learn", "symbol": "the" },
+    { "id": "en-g2-03-e2", "type": "learn", "symbol": "and" },
+    { "id": "en-g2-03-e3", "type": "learn", "symbol": "of" },
+    { "id": "en-g2-03-e4", "type": "identify", "symbol": "the", "choices": ["the", "and", "of", "with"] },
+    { "id": "en-g2-03-e5", "type": "identify", "symbol": "of", "choices": ["the", "and", "of", "with"] },
+    { "id": "en-g2-03-e6", "type": "read", "text": "the end of the day" },
+    { "id": "en-g2-03-e7", "type": "read", "text": "and then" },
+    { "id": "en-g2-03-e8", "type": "write", "text": "the" },
+    { "id": "en-g2-03-e9", "type": "write", "text": "of" }
+  ],
+  "review": { "reinforce": ["the", "and", "for", "of", "with"] }
+}

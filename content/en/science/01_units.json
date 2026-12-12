@@ -1,0 +1,311 @@
+{
+  "id": "en-sci-01",
+  "language": "en",
+  "category": "science",
+  "level": "science",
+  "order": 1,
+  "standard": "ueb",
+  "title": "Units and symbols",
+  "objective": "Recognise the Braille forms of common units of measurement.",
+  "introduction": "Unit abbreviations use ordinary letters with the case and spacing shown in print. This lesson practises common abbreviations and the indicators needed in complete examples.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "symbols": [
+    "m",
+    "km",
+    "cm",
+    "mm",
+    "kg",
+    "g",
+    "s",
+    "A",
+    "V",
+    "W",
+    "J",
+    "N",
+    "K"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Units use ordinary letters",
+      "body": "Write ordinary unit abbreviations with their printed letters. Metre is m, kilometre is km, centimetre is cm, and kilogram is kg. There is no universal two-cell contraction or special unit prefix. A single-letter abbreviation can occupy one letter cell; a two-letter abbreviation occupies two letter cells."
+    },
+    {
+      "kind": "explanation",
+      "title": "Capital letters and numbers",
+      "body": "Case matters: m and M are different, as are s and S. Include a capital indicator for A, V, W, J, N and K. Keep the printed space between a number and its unit, as in 5 m. Writing exercises in this lesson require the complete transcription, including numeric and capital indicators. Source: UEB 2024 section 4.1, PDF page 73; section 8 for capitalisation."
+    }
+  ],
+  "examples": [
+    {
+      "print": "5 m"
+    },
+    {
+      "print": "12 km"
+    },
+    {
+      "print": "3 kg"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-sci-01-e1",
+      "type": "learn",
+      "symbol": "m"
+    },
+    {
+      "id": "en-sci-01-e2",
+      "type": "learn",
+      "symbol": "kg"
+    },
+    {
+      "id": "en-sci-01-e3",
+      "type": "identify",
+      "symbol": "s",
+      "choices": [
+        "s",
+        "m",
+        "g",
+        "V"
+      ]
+    },
+    {
+      "id": "en-sci-01-e4",
+      "type": "read",
+      "text": "5 m"
+    },
+    {
+      "id": "en-sci-01-e5",
+      "type": "write",
+      "text": "7 cm",
+      "include_indicators": true
+    },
+    {
+      "id": "en-sci-01-reference-1",
+      "type": "write",
+      "symbol": "m",
+      "question": "Write the complete Braille transcription of m.",
+      "solution": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-000-m"
+    },
+    {
+      "id": "en-sci-01-reference-2",
+      "type": "write",
+      "symbol": "km",
+      "question": "Write the complete Braille transcription of km.",
+      "solution": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-001-km"
+    },
+    {
+      "id": "en-sci-01-reference-3",
+      "type": "write",
+      "symbol": "cm",
+      "question": "Write the complete Braille transcription of cm.",
+      "solution": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-002-cm"
+    },
+    {
+      "id": "en-sci-01-reference-4",
+      "type": "write",
+      "symbol": "mm",
+      "question": "Write the complete Braille transcription of mm.",
+      "solution": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-003-mm"
+    },
+    {
+      "id": "en-sci-01-reference-5",
+      "type": "write",
+      "symbol": "kg",
+      "question": "Write the complete Braille transcription of kg.",
+      "solution": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-004-kg"
+    },
+    {
+      "id": "en-sci-01-reference-6",
+      "type": "write",
+      "symbol": "g",
+      "question": "Write the complete Braille transcription of g.",
+      "solution": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-005-g"
+    },
+    {
+      "id": "en-sci-01-reference-7",
+      "type": "write",
+      "symbol": "s",
+      "question": "Write the complete Braille transcription of s.",
+      "solution": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "science-006-s"
+    },
+    {
+      "id": "en-sci-01-reference-8",
+      "type": "write",
+      "symbol": "A",
+      "question": "Write the complete Braille transcription of A.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "reference_entry_id": "science-007-A"
+    },
+    {
+      "id": "en-sci-01-reference-9",
+      "type": "write",
+      "symbol": "V",
+      "question": "Write the complete Braille transcription of V.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "reference_entry_id": "science-008-V"
+    },
+    {
+      "id": "en-sci-01-reference-10",
+      "type": "write",
+      "symbol": "W",
+      "question": "Write the complete Braille transcription of W.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "science-009-W"
+    },
+    {
+      "id": "en-sci-01-reference-11",
+      "type": "write",
+      "symbol": "J",
+      "question": "Write the complete Braille transcription of J.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-010-J"
+    },
+    {
+      "id": "en-sci-01-reference-12",
+      "type": "write",
+      "symbol": "N",
+      "question": "Write the complete Braille transcription of N.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "science-011-N"
+    },
+    {
+      "id": "en-sci-01-reference-13",
+      "type": "write",
+      "symbol": "K",
+      "question": "Write the complete Braille transcription of K.",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "reference_entry_id": "science-012-K"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "m",
+      "kg",
+      "s"
+    ]
+  }
+}

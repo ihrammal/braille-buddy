@@ -1,0 +1,88 @@
+{
+  "id": "en-fnd-09",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 9,
+  "standard": "ueb",
+  "title": "Ready for letters",
+  "objective": "Consolidate what the cell, its dots, and its reading and writing techniques have in common, and know where verified letters come from.",
+  "introduction": "This last foundational lesson checks the cell, the six dots, the directions, and the reading and writing habits before any letters are taught.",
+  "difficulty": 2,
+  "estimated_minutes": 8,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "Summarise what every language's Braille shares",
+    "Explain where a language's letters come from"
+  ],
+  "prerequisites": ["en-fnd-01", "en-fnd-02", "en-fnd-03"],
+  "paired_lesson_id": "ar-fnd-09",
+  "assessment_criteria": [
+    "Names the six-dot cell as common to every language",
+    "States that a language's letters come only from its verified table"
+  ],
+  "teacher_guidance": "Use this as the readiness gate between the cell and the alphabet. A learner who passes it has the whole cell vocabulary and is ready for the verified letter tables of their language, which the project will release as its data is verified.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "What stays the same",
+      "body": "The six-dot cell, its numbering, and the reading and writing techniques are the same in every language. Only the meanings of the cells differ from one language to the next."
+    },
+    {
+      "kind": "explanation",
+      "title": "What comes next",
+      "body": "Letters for a language come from that language's verified Braille table. The project will release letter lessons only when its data is verified against the published standard."
+    },
+    {
+      "kind": "note",
+      "title": "No pretend letters",
+      "body": "None of the draft lessons claim letters. A table that has not been verified is never presented as an official fact to a learner."
+    }
+  ],
+  "examples": [
+    { "note": "The six-dot cell is common to every language" },
+    { "note": "Letters come from verified tables" },
+    { "note": "Draft lessons never pretend letters are official" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-09-e1",
+      "type": "multiple_choice",
+      "question": "Which of these stays the same in every language?",
+      "choices": ["The six-dot cell", "Each letter's dots", "Every word", "All punctuation"],
+      "answer": "The six-dot cell",
+      "explanation": "The cell and its numbering are shared; letter meanings are not."
+    },
+    {
+      "id": "en-fnd-09-e2",
+      "type": "multiple_choice",
+      "question": "Where do a language's letters come from?",
+      "choices": ["Its verified Braille table", "This course alone", "A teacher's guess", "Any workbook"],
+      "answer": "Its verified Braille table",
+      "explanation": "Verified tables are the only source of a language's letters."
+    },
+    {
+      "id": "en-fnd-09-e3",
+      "type": "multiple_choice",
+      "question": "A draft lesson that teaches no letters can be studied how?",
+      "choices": ["Safely, claiming nothing about tables", "Only as a guess", "Only with sight", "Not at all"],
+      "answer": "Safely, claiming nothing about tables",
+      "explanation": "With no letters involved, no unverified table is being taught."
+    },
+    {
+      "id": "en-fnd-09-e4",
+      "type": "write",
+      "question": "Make the cell with all six dots raised.",
+      "solution": ["1-2-3-4-5-6"],
+      "explanation": "All six positions together fill the whole cell."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

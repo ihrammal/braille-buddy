@@ -1,0 +1,208 @@
+{
+  "id": "ar-g1-06",
+  "language": "ar",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 6,
+  "standard": "arabic_2002",
+  "title": "الأرقام",
+  "objective": "قراءة وكتابة الأرقام العشرية في وضع الأرقام.",
+  "introduction": "نتعلم الأرقام من جدول المرجع الذي راجعه إيمان. يسبق العدد مؤشر الأرقام بنقاط 3 و4 و5 و6.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "symbols": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "إشارة الأرقام",
+      "body": "تسبق إشارة الأرقام العدد كاملًا؛ مثل 42: إشارة الأرقام ثم خلية 4 ثم خلية 2. خلية الرقم وحدها تختلف عن كتابة العدد الكامل."
+    },
+    {
+      "kind": "explanation",
+      "title": "الرموز ونقاطها",
+      "body": "الرقم 1: 1. الرقم 2: 1، 2. الرقم 3: 1، 4. الرقم 4: 1، 4، 5. الرقم 5: 1، 5. الرقم 6: 1، 2، 4. الرقم 7: 1، 2، 4، 5. الرقم 8: 1، 2، 5. الرقم 9: 2، 4. الرقم 0: 2، 4، 5."
+    }
+  ],
+  "examples": [
+    {
+      "print": "1"
+    },
+    {
+      "print": "42"
+    },
+    {
+      "print": "2026"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ar-g1-06-e4",
+      "type": "identify",
+      "symbol": "3",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "ar-g1-06-e5",
+      "type": "write",
+      "text": "1"
+    },
+    {
+      "id": "ar-g1-06-e6",
+      "type": "write",
+      "text": "42"
+    },
+    {
+      "id": "ar-g1-06-e7",
+      "type": "read",
+      "text": "2026"
+    },
+    {
+      "id": "ar-g1-06-e8",
+      "type": "dictation",
+      "text": "123",
+      "audio_text": "١٢٣"
+    },
+    {
+      "id": "ar-g1-06-approved-learn-0",
+      "type": "learn",
+      "symbol": "1"
+    },
+    {
+      "id": "ar-g1-06-approved-write-0",
+      "type": "write",
+      "text": "1",
+      "explanation": "اكتب الرقم 1."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-1",
+      "type": "learn",
+      "symbol": "2"
+    },
+    {
+      "id": "ar-g1-06-approved-write-1",
+      "type": "write",
+      "text": "2",
+      "explanation": "اكتب الرقم 2."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-2",
+      "type": "learn",
+      "symbol": "3"
+    },
+    {
+      "id": "ar-g1-06-approved-write-2",
+      "type": "write",
+      "text": "3",
+      "explanation": "اكتب الرقم 3."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-3",
+      "type": "learn",
+      "symbol": "4"
+    },
+    {
+      "id": "ar-g1-06-approved-write-3",
+      "type": "write",
+      "text": "4",
+      "explanation": "اكتب الرقم 4."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-4",
+      "type": "learn",
+      "symbol": "5"
+    },
+    {
+      "id": "ar-g1-06-approved-write-4",
+      "type": "write",
+      "text": "5",
+      "explanation": "اكتب الرقم 5."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-5",
+      "type": "learn",
+      "symbol": "6"
+    },
+    {
+      "id": "ar-g1-06-approved-write-5",
+      "type": "write",
+      "text": "6",
+      "explanation": "اكتب الرقم 6."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-6",
+      "type": "learn",
+      "symbol": "7"
+    },
+    {
+      "id": "ar-g1-06-approved-write-6",
+      "type": "write",
+      "text": "7",
+      "explanation": "اكتب الرقم 7."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-7",
+      "type": "learn",
+      "symbol": "8"
+    },
+    {
+      "id": "ar-g1-06-approved-write-7",
+      "type": "write",
+      "text": "8",
+      "explanation": "اكتب الرقم 8."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-8",
+      "type": "learn",
+      "symbol": "9"
+    },
+    {
+      "id": "ar-g1-06-approved-write-8",
+      "type": "write",
+      "text": "9",
+      "explanation": "اكتب الرقم 9."
+    },
+    {
+      "id": "ar-g1-06-approved-learn-9",
+      "type": "learn",
+      "symbol": "0"
+    },
+    {
+      "id": "ar-g1-06-approved-write-9",
+      "type": "write",
+      "text": "0",
+      "explanation": "اكتب الرقم 0."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "0"
+    ]
+  },
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development"
+}

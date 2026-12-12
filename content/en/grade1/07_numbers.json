@@ -1,0 +1,138 @@
+{
+  "id": "en-g1-07",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 7,
+  "standard": "ueb",
+  "title": "Numbers",
+  "objective": "Enter numeric mode with the numeric indicator and read digits 1 to 0.",
+  "introduction": "Braille has no separate digit cells. The letters a to j stand for the digits 1 to 0 once the numeric indicator has been written.",
+  "difficulty": 2,
+  "estimated_minutes": 12,
+  "symbols": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "0"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The numeric indicator",
+      "body": "The numeric indicator uses dots 3, 4, 5 and 6. It tells the reader that the next cells are numbers, not letters. A numeric indicator at the start of a number means the number starts a new term, which is why it is written even when the number follows a space."
+    },
+    {
+      "kind": "explanation",
+      "title": "Digits 1 to 0",
+      "body": "1 is written with the cell for a. 2 with b. 3 with c. 4 with d. 5 with e. 6 with f. 7 with g. 8 with h. 9 with i. 0 with j."
+    },
+    {
+      "kind": "note",
+      "title": "A letter after a number",
+      "body": "When a letter follows a number inside the same term, a numeric item indicator is used so the reader knows the letters begin again. This is covered in the reference section."
+    },
+    {
+      "kind": "note",
+      "title": "Complete writing answers",
+      "body": "Writing exercises in this lesson include the numeric or capital indicator. Enter the whole transcription, not just the letter-shaped digit or the lowercase letter cell."
+    }
+  ],
+  "examples": [
+    {
+      "print": "1"
+    },
+    {
+      "print": "12"
+    },
+    {
+      "print": "2024"
+    },
+    {
+      "print": "0"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-07-e1",
+      "type": "learn",
+      "symbol": "1"
+    },
+    {
+      "id": "en-g1-07-e2",
+      "type": "learn",
+      "symbol": "5"
+    },
+    {
+      "id": "en-g1-07-e3",
+      "type": "learn",
+      "symbol": "0",
+      "explanation": "The digit 0 uses the cell for j."
+    },
+    {
+      "id": "en-g1-07-e4",
+      "type": "write",
+      "text": "1",
+      "include_indicators": true
+    },
+    {
+      "id": "en-g1-07-e5",
+      "type": "write",
+      "text": "0",
+      "include_indicators": true
+    },
+    {
+      "id": "en-g1-07-e6",
+      "type": "write",
+      "text": "25",
+      "include_indicators": true
+    },
+    {
+      "id": "en-g1-07-e7",
+      "type": "identify",
+      "symbol": "9",
+      "choices": [
+        "8",
+        "9",
+        "0",
+        "5"
+      ]
+    },
+    {
+      "id": "en-g1-07-e8",
+      "type": "read",
+      "text": "123"
+    },
+    {
+      "id": "en-g1-07-e9",
+      "type": "read",
+      "text": "2024"
+    },
+    {
+      "id": "en-g1-07-e10",
+      "type": "error_correction",
+      "symbol": "0",
+      "explanation": "0 is the cell for j, dots 2-4-5."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "0"
+    ]
+  }
+}

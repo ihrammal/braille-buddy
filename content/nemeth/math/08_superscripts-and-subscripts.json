@@ -1,0 +1,391 @@
+{
+  "id": "nm-math-08",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 8,
+  "standard": "nemeth",
+  "title": "Superscripts and subscripts",
+  "objective": "Write powers and subscripts using level indicators.",
+  "introduction": "Raised and lowered signs are shown with level indicators that move the reading level up or down.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "superscript indicator",
+    "subscript indicator",
+    "baseline indicator",
+    "x²",
+    "y³",
+    "x with subscript a",
+    "x to the power −2",
+    "(x² + y²)(x − y)"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Level indicators",
+      "body": "The superscript indicator is dots 4-5, the subscript indicator is dots 5-6, and the baseline indicator, which returns to the main line, is dot 5. (Rule 14, PDF page 170.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Returning to the baseline",
+      "body": "After a superscript, the baseline indicator is needed before a sign that continues on the main line, as in (x² + y²). A space also returns to the baseline. (Example 19-9, PDF page 255.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-08-w1",
+      "type": "write",
+      "symbol": "superscript indicator",
+      "solution": [
+        [
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-015-superscript-indicator",
+      "question": "Write the superscript indicator.",
+      "audio_text": "superscript indicator",
+      "explanation": "The superscript indicator is written 4-5. Source: PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts."
+    },
+    {
+      "id": "nm-math-08-w2",
+      "type": "write",
+      "symbol": "subscript indicator",
+      "solution": [
+        [
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-016-subscript-indicator",
+      "question": "Write the subscript indicator.",
+      "audio_text": "subscript indicator",
+      "explanation": "The subscript indicator is written 5-6. Source: PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts."
+    },
+    {
+      "id": "nm-math-08-w3",
+      "type": "write",
+      "symbol": "baseline indicator",
+      "solution": [
+        [
+          5
+        ]
+      ],
+      "reference_entry_id": "nemeth-indicators-017-baseline-indicator",
+      "question": "Write the baseline indicator.",
+      "audio_text": "baseline indicator",
+      "explanation": "The baseline indicator is written 5. Source: PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts."
+    },
+    {
+      "id": "nm-math-08-x4",
+      "type": "write",
+      "symbol": "x²",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-50",
+      "question": "Write in Nemeth Code, with the switch indicators: x²",
+      "audio_text": "x²",
+      "explanation": "Rulebook Example 3-50, PDF page 38: 4-5-6, 1-4-6, space, 1-3-4-6, 4-5, 2-3, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-08-x5",
+      "type": "write",
+      "symbol": "y³",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-14-4",
+      "question": "Write in Nemeth Code, with the switch indicators: y³",
+      "audio_text": "y³",
+      "explanation": "Rulebook Example 14-4, PDF page 172: 4-5-6, 1-4-6, space, 1-3-4-5-6, 4-5, 2-5, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-08-x6",
+      "type": "write",
+      "symbol": "x with subscript a",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-14-7",
+      "question": "Write in Nemeth Code, with the switch indicators: x with subscript a",
+      "audio_text": "x with subscript a",
+      "explanation": "Rulebook Example 14-7, PDF page 172: 4-5-6, 1-4-6, space, 1-3-4-6, 5-6, 1, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-08-x7",
+      "type": "write",
+      "symbol": "x to the power −2",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-14-6",
+      "question": "Write in Nemeth Code, with the switch indicators: x to the power −2",
+      "audio_text": "x to the power −2",
+      "explanation": "Rulebook Example 14-6, PDF page 172: 4-5-6, 1-4-6, space, 1-3-4-6, 4-5, 3-6, 2-3, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-08-x8",
+      "type": "write",
+      "symbol": "(x² + y²)(x − y)",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-19-9",
+      "question": "Write in Nemeth Code, with the switch indicators: (x² + y²)(x − y)",
+      "audio_text": "(x² + y²)(x − y)",
+      "explanation": "Rulebook Example 19-9, PDF page 255: 4-5-6, 1-4-6, space, 1-2-3-5-6, 1-3-4-6, 4-5, 2-3, 5, 3-4-6, 1-3-4-5-6, 4-5, 2-3, 5, 2-3-4-5-6, 1-2-3-5-6, 1-3-4-6, 3-6, 1-3-4-5-6, 2-3-4-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

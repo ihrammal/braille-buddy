@@ -1,0 +1,117 @@
+{
+  "id": "en-g1-06",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 6,
+  "standard": "ueb",
+  "title": "Capital letters",
+  "objective": "Mark a capital letter with the capitalization indicator.",
+  "introduction": "Grade 1 Braille has no separate capital cells. A capital letter is shown by putting the capitalization indicator in front of the letter.",
+  "difficulty": 2,
+  "estimated_minutes": 10,
+  "symbols": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "One capital letter",
+      "body": "The capitalization indicator has only dot 6 raised. It goes directly before a single capital letter. The letter A is the capitalization indicator followed by the cell for a."
+    },
+    {
+      "kind": "explanation",
+      "title": "A whole word in capitals",
+      "body": "When every letter of a word is capital, the capital word indicator is used. It is two cells of dot 6. The word THE begins with two dot-6 cells, then the cells for t, h and e."
+    },
+    {
+      "kind": "writing",
+      "title": "Writing capitals",
+      "body": "Remember to place the indicator first, then the letter cell."
+    },
+    {
+      "kind": "note",
+      "title": "Complete writing answers",
+      "body": "Writing exercises in this lesson include the numeric or capital indicator. Enter the whole transcription, not just the letter-shaped digit or the lowercase letter cell."
+    }
+  ],
+  "examples": [
+    {
+      "print": "A"
+    },
+    {
+      "print": "Cat"
+    },
+    {
+      "print": "THE"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-06-e1",
+      "type": "learn",
+      "symbol": "A",
+      "explanation": "Capitalization indicator, then the cell for a."
+    },
+    {
+      "id": "en-g1-06-e2",
+      "type": "learn",
+      "symbol": "Cat"
+    },
+    {
+      "id": "en-g1-06-e3",
+      "type": "learn",
+      "symbol": "THE"
+    },
+    {
+      "id": "en-g1-06-e4",
+      "type": "write",
+      "text": "A",
+      "include_indicators": true
+    },
+    {
+      "id": "en-g1-06-e5",
+      "type": "write",
+      "text": "Dog",
+      "include_indicators": true
+    },
+    {
+      "id": "en-g1-06-e6",
+      "type": "identify",
+      "symbol": "B",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "id": "en-g1-06-e7",
+      "type": "read",
+      "text": "Cat"
+    },
+    {
+      "id": "en-g1-06-e8",
+      "type": "read",
+      "text": "THE"
+    }
+  ],
+  "review": {
+    "reinforce": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ]
+  }
+}

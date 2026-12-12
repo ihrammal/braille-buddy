@@ -1,0 +1,999 @@
+{
+  "table": "indicators",
+  "language": "nemeth",
+  "level": "math",
+  "category": "indicators",
+  "verification": "provisional",
+  "notes": "Nemeth Code 2022; see each row's source.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "nemeth-indicators-000-opening-nemeth-code-indicator",
+      "symbol": "opening Nemeth Code indicator",
+      "braille_unicode": "⠸⠩",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "name": "opening Nemeth Code indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _%",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-001-nemeth-code-terminator",
+      "symbol": "Nemeth Code terminator",
+      "braille_unicode": "⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Nemeth Code terminator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-002-single-word-switch-indicator",
+      "symbol": "single-word switch indicator",
+      "braille_unicode": "⠠⠄",
+      "dot_numbers": [
+        6,
+        3
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          3
+        ]
+      ],
+      "name": "single-word switch indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,'",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.54; printed p.4-1; Rule 4, Nemeth Code Switch Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-003-numeric-indicator",
+      "symbol": "number",
+      "braille_unicode": "⠼",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "numeric indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "numbers",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: #",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.28; printed p.3-1; Rule 3, Numeric Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-004-punctuation-indicator",
+      "symbol": "punctuation indicator",
+      "braille_unicode": "⠸",
+      "dot_numbers": [
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "punctuation indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.112; printed p.8-1; Rule 8, Punctuation Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.112; printed p.8-1; Rule 8, Punctuation Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-005-capitalization-indicator-single",
+      "symbol": "capital",
+      "braille_unicode": "⠠",
+      "dot_numbers": [
+        6
+      ],
+      "cells": [
+        [
+          6
+        ]
+      ],
+      "name": "capitalization indicator (single)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.23; printed p.2-1; Rule 2, Capitalization Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.23; printed p.2-1; Rule 2, Capitalization Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-006-greek-standard-letter-indicator",
+      "symbol": "Greek letter indicator",
+      "braille_unicode": "⠨",
+      "dot_numbers": [
+        4,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ]
+      ],
+      "name": "Greek standard letter indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.86; printed p.6-1; Rule 6, Alphabetic Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.86; printed p.6-1; Rule 6, Alphabetic Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-007-simple-fraction-opening-indicator",
+      "symbol": "simple fraction opening indicator",
+      "braille_unicode": "⠹",
+      "dot_numbers": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "simple fraction, opening indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ?",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-008-simple-fraction-closing-indicator",
+      "symbol": "simple fraction closing indicator",
+      "braille_unicode": "⠼",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "simple fraction, closing indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: #",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-009-horizontal-fraction-line",
+      "symbol": "horizontal fraction line",
+      "braille_unicode": "⠌",
+      "dot_numbers": [
+        3,
+        4
+      ],
+      "cells": [
+        [
+          3,
+          4
+        ]
+      ],
+      "name": "horizontal fraction line",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: /",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-010-diagonal-fraction-line-slash",
+      "symbol": "diagonal fraction line",
+      "braille_unicode": "⠸⠌",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "name": "diagonal fraction line (slash)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _/",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-011-fractional-part-of-a-mixed-number-opening-indicator",
+      "symbol": "mixed number fraction opening indicator",
+      "braille_unicode": "⠸⠹",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "fractional part of a mixed number, opening indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _?",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-012-fractional-part-of-a-mixed-number-closing-indicator",
+      "symbol": "mixed number fraction closing indicator",
+      "braille_unicode": "⠸⠼",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "fractional part of a mixed number, closing indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _#",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-013-complex-fraction-opening-indicator",
+      "symbol": "complex fraction opening indicator",
+      "braille_unicode": "⠠⠹",
+      "dot_numbers": [
+        6,
+        1,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "complex fraction, opening indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,?",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-014-complex-fraction-closing-indicator",
+      "symbol": "complex fraction closing indicator",
+      "braille_unicode": "⠠⠼",
+      "dot_numbers": [
+        6,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "complex fraction, closing indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "indicators",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,#",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.155; printed p.13-1; Rule 13, Fraction Indicators",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-015-superscript-indicator",
+      "symbol": "superscript indicator",
+      "braille_unicode": "⠘",
+      "dot_numbers": [
+        4,
+        5
+      ],
+      "cells": [
+        [
+          4,
+          5
+        ]
+      ],
+      "name": "superscript indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "exponents",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ^",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-016-subscript-indicator",
+      "symbol": "subscript indicator",
+      "braille_unicode": "⠰",
+      "dot_numbers": [
+        5,
+        6
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ]
+      ],
+      "name": "subscript indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "exponents",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ;",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-017-baseline-indicator",
+      "symbol": "baseline indicator",
+      "braille_unicode": "⠐",
+      "dot_numbers": [
+        5
+      ],
+      "cells": [
+        [
+          5
+        ]
+      ],
+      "name": "baseline indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "exponents",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: \"",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.170; printed p.14-1; Rule 14, Superscripts and Subscripts",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-018-index-of-radical-indicator",
+      "symbol": "index-of-radical indicator",
+      "braille_unicode": "⠣",
+      "dot_numbers": [
+        1,
+        2,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "name": "index-of-radical indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "roots",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: <",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.222; printed p.16-1; Rule 16, Radicals",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.16-1; Rule 16, Radicals",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-indicators-019-radical-termination-indicator",
+      "symbol": "radical termination indicator",
+      "braille_unicode": "⠻",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "radical termination indicator",
+      "language": "nemeth",
+      "level": "math",
+      "category": "roots",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ]",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.222; printed p.16-1; Rule 16, Radicals",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.16-1; Rule 16, Radicals",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    }
+  ]
+}

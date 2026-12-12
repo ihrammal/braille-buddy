@@ -1,0 +1,6432 @@
+{
+  "table": "math",
+  "language": "nemeth",
+  "level": "math",
+  "category": "math",
+  "verification": "provisional",
+  "notes": "Nemeth Code 2022; see each row's source.",
+  "sources": [],
+  "symbols": [
+    {
+      "id": "nemeth-math-032-plus-or-positive-sign",
+      "symbol": "+",
+      "braille_unicode": "⠬",
+      "dot_numbers": [
+        3,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "name": "plus (or positive sign)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: +",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-033-minus-or-negative-sign",
+      "symbol": "−",
+      "braille_unicode": "⠤",
+      "dot_numbers": [
+        3,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "minus (or negative sign)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: -",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-034-multiplication-cross-times",
+      "symbol": "×",
+      "braille_unicode": "⠈⠡",
+      "dot_numbers": [
+        4,
+        1,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "name": "multiplication cross (times)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @*",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-035-multiplication-dot",
+      "symbol": "·",
+      "braille_unicode": "⠡",
+      "dot_numbers": [
+        1,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          6
+        ]
+      ],
+      "name": "multiplication dot",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: *",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-036-divided-by",
+      "symbol": "÷",
+      "braille_unicode": "⠨⠌",
+      "dot_numbers": [
+        4,
+        6,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "name": "divided by",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ./",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-037-plus-or-minus",
+      "symbol": "±",
+      "braille_unicode": "⠬⠤",
+      "dot_numbers": [
+        3,
+        4,
+        6,
+        3,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "name": "plus or minus",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: +-",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-038-minus-or-plus",
+      "symbol": "∓",
+      "braille_unicode": "⠤⠬",
+      "dot_numbers": [
+        3,
+        6,
+        3,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "name": "minus or plus",
+      "language": "nemeth",
+      "level": "math",
+      "category": "arithmetic",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: -+",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-039-equals-is-equal-to",
+      "symbol": "=",
+      "braille_unicode": "⠨⠅",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        3
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "name": "equals (is equal to)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .k",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-040-is-not-equal-to",
+      "symbol": "≠",
+      "braille_unicode": "⠌⠨⠅",
+      "dot_numbers": [
+        3,
+        4,
+        4,
+        6,
+        1,
+        3
+      ],
+      "cells": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "name": "is not equal to",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: /.k",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-041-greater-than",
+      "symbol": ">",
+      "braille_unicode": "⠨⠂",
+      "dot_numbers": [
+        4,
+        6,
+        2
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ]
+      ],
+      "name": "greater than",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .1",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-042-less-than",
+      "symbol": "<",
+      "braille_unicode": "⠐⠅",
+      "dot_numbers": [
+        5,
+        1,
+        3
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "name": "less than",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: \"k",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-043-identity-is-congruent-to",
+      "symbol": "≡",
+      "braille_unicode": "⠸⠇",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "name": "identity (is congruent to)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _l",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-044-membership-is-an-element-of",
+      "symbol": "∈",
+      "braille_unicode": "⠈⠑",
+      "dot_numbers": [
+        4,
+        1,
+        5
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "name": "membership (is an element of)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @e",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-045-inclusion-is-a-subset-of",
+      "symbol": "⊂",
+      "braille_unicode": "⠸⠐⠅",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        5,
+        1,
+        3
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "name": "inclusion (is a subset of)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _\"k",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-046-ratio-is-to",
+      "symbol": "∶",
+      "braille_unicode": "⠐⠂",
+      "dot_numbers": [
+        5,
+        2
+      ],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2
+        ]
+      ],
+      "name": "ratio (is to)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: \"1",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-047-proportion-as",
+      "symbol": "∷",
+      "braille_unicode": "⠰⠆",
+      "dot_numbers": [
+        5,
+        6,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "name": "proportion (as)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ;2",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-048-tilde-is-similar-to",
+      "symbol": "∼",
+      "braille_unicode": "⠈⠱",
+      "dot_numbers": [
+        4,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "tilde (is similar to)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-049-parallel-to",
+      "symbol": "∥",
+      "braille_unicode": "⠫⠇",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6,
+        1,
+        2,
+        3
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "name": "parallel to",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: $l",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-050-perpendicular-to",
+      "symbol": "⊥",
+      "braille_unicode": "⠫⠏",
+      "dot_numbers": [
+        1,
+        2,
+        4,
+        6,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "perpendicular to",
+      "language": "nemeth",
+      "level": "math",
+      "category": "relations",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: $p",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-051-left-parenthesis",
+      "symbol": "(",
+      "braille_unicode": "⠷",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "left parenthesis",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: (",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-052-right-parenthesis",
+      "symbol": ")",
+      "braille_unicode": "⠾",
+      "dot_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "right parenthesis",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: )",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-053-left-bracket",
+      "symbol": "[",
+      "braille_unicode": "⠈⠷",
+      "dot_numbers": [
+        4,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "left bracket",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @(",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-054-right-bracket",
+      "symbol": "]",
+      "braille_unicode": "⠈⠾",
+      "dot_numbers": [
+        4,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "right bracket",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @)",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-055-left-brace",
+      "symbol": "{",
+      "braille_unicode": "⠨⠷",
+      "dot_numbers": [
+        4,
+        6,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "left brace",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .(",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-056-right-brace",
+      "symbol": "}",
+      "braille_unicode": "⠨⠾",
+      "dot_numbers": [
+        4,
+        6,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "right brace",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: .)",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-057-vertical-bar-single",
+      "symbol": "|",
+      "braille_unicode": "⠳",
+      "dot_numbers": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          5,
+          6
+        ]
+      ],
+      "name": "vertical bar (single)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "grouping",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: \\",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-058-radical-square-root",
+      "symbol": "√",
+      "braille_unicode": "⠜",
+      "dot_numbers": [
+        3,
+        4,
+        5
+      ],
+      "cells": [
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "name": "radical (square root)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "roots",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: >",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.222; printed p.16-1; Rule 16, Radicals",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.16-1; Rule 16, Radicals",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-059-percent",
+      "symbol": "%",
+      "braille_unicode": "⠈⠴",
+      "dot_numbers": [
+        4,
+        3,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "name": "percent",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @0",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-060-dollar",
+      "symbol": "$",
+      "braille_unicode": "⠈⠎",
+      "dot_numbers": [
+        4,
+        2,
+        3,
+        4
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "name": "dollar",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @s",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-061-cent",
+      "symbol": "¢",
+      "braille_unicode": "⠈⠉",
+      "dot_numbers": [
+        4,
+        1,
+        4
+      ],
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "name": "cent",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: @c",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-062-infinity",
+      "symbol": "∞",
+      "braille_unicode": "⠠⠿",
+      "dot_numbers": [
+        6,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "name": "infinity",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,=",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-063-factorial",
+      "symbol": "!",
+      "braille_unicode": "⠯",
+      "dot_numbers": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "name": "factorial",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: &",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-064-prime",
+      "symbol": "′",
+      "braille_unicode": "⠄",
+      "dot_numbers": [
+        3
+      ],
+      "cells": [
+        [
+          3
+        ]
+      ],
+      "name": "prime",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: '",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-math-065-therefore",
+      "symbol": "∴",
+      "braille_unicode": "⠠⠡",
+      "dot_numbers": [
+        6,
+        1,
+        6
+      ],
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "name": "therefore",
+      "language": "nemeth",
+      "level": "math",
+      "category": "general",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: ,*",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-13",
+      "symbol": "+3",
+      "braille_unicode": "⠸⠩⠀⠬⠒⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        6,
+        2,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-13: +3",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% +3 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.31; printed p.; Rule 3; Example 3-13",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.31; printed p.; Rule 3; Example 3-13",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-21-26",
+      "symbol": "x = y",
+      "braille_unicode": "⠸⠩⠀⠭⠀⠨⠅⠀⠽⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        6,
+        1,
+        3,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 21-26: x = y",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x .k y _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.291; printed p.; Rule 21; Example 21-26",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.291; printed p.; Rule 21; Example 21-26",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-6",
+      "symbol": "3.14",
+      "braille_unicode": "⠸⠩⠀⠼⠒⠨⠂⠲⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        4,
+        6,
+        2,
+        2,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-6: 3.14",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #3.14 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.30; printed p.; Rule 3; Example 3-6",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.30; printed p.; Rule 3; Example 3-6",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-11",
+      "symbol": "−1",
+      "braille_unicode": "⠸⠩⠀⠤⠼⠂⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-11: −1",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% -#1 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.30; printed p.; Rule 3; Example 3-11",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.30; printed p.; Rule 3; Example 3-11",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-4",
+      "symbol": "1,478.00",
+      "braille_unicode": "⠸⠩⠀⠼⠂⠠⠲⠶⠦⠨⠴⠴⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        6,
+        2,
+        5,
+        6,
+        2,
+        3,
+        5,
+        6,
+        2,
+        3,
+        6,
+        4,
+        6,
+        3,
+        5,
+        6,
+        3,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-4: 1,478.00",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #1,478.00 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.29; printed p.; Rule 3; Example 3-4",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.29; printed p.; Rule 3; Example 3-4",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-20-10",
+      "symbol": "12 ÷ 3",
+      "braille_unicode": "⠸⠩⠀⠼⠂⠆⠨⠌⠒⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        2,
+        3,
+        4,
+        6,
+        3,
+        4,
+        2,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 20-10: 12 ÷ 3",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #12./3 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.269; printed p.; Rule 20; Example 20-10",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.269; printed p.; Rule 20; Example 20-10",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-54",
+      "symbol": "2 × 4",
+      "braille_unicode": "⠸⠩⠀⠼⠆⠈⠡⠲⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        4,
+        1,
+        6,
+        2,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-54: 2 × 4",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #2@*4 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.38; printed p.; Rule 3; Example 3-54",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.38; printed p.; Rule 3; Example 3-54",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-14",
+      "symbol": "1 + x + y = 0",
+      "braille_unicode": "⠸⠩⠀⠼⠂⠬⠭⠬⠽⠀⠨⠅⠀⠼⠴⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        3,
+        4,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        1,
+        3,
+        3,
+        4,
+        5,
+        6,
+        3,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-14: 1 + x + y = 0",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #1+x+y .k #0 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.31; printed p.; Rule 3; Example 3-14",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.31; printed p.; Rule 3; Example 3-14",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-20-40",
+      "symbol": "x ± y",
+      "braille_unicode": "⠸⠩⠀⠭⠬⠤⠽⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        3,
+        4,
+        6,
+        3,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 20-40: x ± y",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x+-y _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.274; printed p.; Rule 20; Example 20-40",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.274; printed p.; Rule 20; Example 20-40",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-25",
+      "symbol": "0 = x",
+      "braille_unicode": "⠸⠩⠀⠼⠴⠀⠨⠅⠀⠭⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        3,
+        5,
+        6,
+        4,
+        6,
+        1,
+        3,
+        1,
+        3,
+        4,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-25: 0 = x",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #0 .k x _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.32; printed p.; Rule 3; Example 3-25",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.32; printed p.; Rule 3; Example 3-25",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-21-29",
+      "symbol": "x > y",
+      "braille_unicode": "⠸⠩⠀⠭⠀⠨⠂⠀⠽⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        6,
+        2,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 21-29: x > y",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x .1 y _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.292; printed p.; Rule 21; Example 21-29",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.292; printed p.; Rule 21; Example 21-29",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-21-34",
+      "symbol": "1 : 2 :: 3 : 6",
+      "braille_unicode": "⠸⠩⠀⠼⠂⠀⠐⠂⠀⠼⠆⠀⠰⠆⠀⠼⠒⠀⠐⠂⠀⠼⠖⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        5,
+        6,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 21-34: 1 : 2 :: 3 : 6",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #1 \"1 #2 ;2 #3 \"1 #6 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.292; printed p.; Rule 21; Example 21-34",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.292; printed p.; Rule 21; Example 21-34",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-24",
+      "symbol": "(x = 0)",
+      "braille_unicode": "⠸⠩⠀⠷⠭⠀⠨⠅⠀⠼⠴⠾⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        2,
+        3,
+        5,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        6,
+        1,
+        3,
+        3,
+        4,
+        5,
+        6,
+        3,
+        5,
+        6,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-24: (x = 0)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% (x .k #0) _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.32; printed p.; Rule 3; Example 3-24",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.32; printed p.; Rule 3; Example 3-24",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-65",
+      "symbol": "[0, 1]",
+      "braille_unicode": "⠸⠩⠀⠈⠷⠴⠠⠀⠂⠈⠾⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        1,
+        2,
+        3,
+        5,
+        6,
+        3,
+        5,
+        6,
+        6,
+        2,
+        4,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          6
+        ],
+        [],
+        [
+          2
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-65: [0, 1]",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% @(0, 1@) _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.43; printed p.; Rule 3; Example 3-65",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.43; printed p.; Rule 3; Example 3-65",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-19-26",
+      "symbol": "|x|",
+      "braille_unicode": "⠸⠩⠀⠳⠭⠳⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        2,
+        5,
+        6,
+        1,
+        3,
+        4,
+        6,
+        1,
+        2,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 19-26: |x|",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% \\x\\ _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.259; printed p.; Rule 19; Example 19-26",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.259; printed p.; Rule 19; Example 19-26",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-19-10",
+      "symbol": "4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "braille_unicode": "⠸⠩⠀⠼⠲⠤⠒⠈⠷⠲⠤⠆⠷⠖⠤⠒⠾⠈⠾⠨⠌⠒⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        6,
+        3,
+        6,
+        2,
+        5,
+        4,
+        1,
+        2,
+        3,
+        5,
+        6,
+        2,
+        5,
+        6,
+        3,
+        6,
+        2,
+        3,
+        1,
+        2,
+        3,
+        5,
+        6,
+        2,
+        3,
+        5,
+        3,
+        6,
+        2,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        6,
+        3,
+        4,
+        2,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 19-10: 4 − 3[4 − 2(6 − 3)] ÷ 3",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #4-3`(4-2(6-3)`)./3 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.255; printed p.; Rule 19; Example 19-10",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.255; printed p.; Rule 19; Example 19-10",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-1",
+      "symbol": "1 over 3 (horizontal fraction line)",
+      "braille_unicode": "⠸⠩⠀⠹⠂⠌⠒⠼⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        4,
+        5,
+        6,
+        2,
+        3,
+        4,
+        2,
+        5,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-1: 1 over 3 (horizontal fraction line)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% ?1/3# _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.156; printed p.; Rule 13; Example 13-1",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.156; printed p.; Rule 13; Example 13-1",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-3",
+      "symbol": "a + b over c (horizontal fraction line)",
+      "braille_unicode": "⠸⠩⠀⠹⠁⠬⠃⠌⠉⠼⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        4,
+        5,
+        6,
+        1,
+        3,
+        4,
+        6,
+        1,
+        2,
+        3,
+        4,
+        1,
+        4,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          1
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-3: a + b over c (horizontal fraction line)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% ?a+b/c# _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.156; printed p.; Rule 13; Example 13-3",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.156; printed p.; Rule 13; Example 13-3",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-10",
+      "symbol": "1/3 (slash, numerator and denominator on the same level)",
+      "braille_unicode": "⠸⠩⠀⠼⠂⠸⠌⠒⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        4,
+        5,
+        6,
+        3,
+        4,
+        2,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-10: 1/3 (slash, numerator and denominator on the same level)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #1_/3 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.158; printed p.; Rule 13; Example 13-10",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.158; printed p.; Rule 13; Example 13-10",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-20",
+      "symbol": "x times 3 over 8",
+      "braille_unicode": "⠸⠩⠀⠭⠹⠒⠌⠦⠼⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        1,
+        4,
+        5,
+        6,
+        2,
+        5,
+        3,
+        4,
+        2,
+        3,
+        6,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-20: x times 3 over 8",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x?3/8# _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.160; printed p.; Rule 13; Example 13-20",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.160; printed p.; Rule 13; Example 13-20",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-8",
+      "symbol": "4 and 3 over 8 (mixed number)",
+      "braille_unicode": "⠸⠩⠀⠼⠲⠸⠹⠒⠌⠦⠸⠼⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        4,
+        5,
+        6,
+        2,
+        5,
+        3,
+        4,
+        2,
+        3,
+        6,
+        4,
+        5,
+        6,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-8: 4 and 3 over 8 (mixed number)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #4_?3/8_# _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.158; printed p.; Rule 13; Example 13-8",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.158; printed p.; Rule 13; Example 13-8",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-13-25",
+      "symbol": "2/3 over 3/2 (complex fraction)",
+      "braille_unicode": "⠸⠩⠀⠠⠹⠆⠸⠌⠒⠠⠌⠒⠸⠌⠆⠠⠼⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        6,
+        1,
+        4,
+        5,
+        6,
+        2,
+        3,
+        4,
+        5,
+        6,
+        3,
+        4,
+        2,
+        5,
+        6,
+        3,
+        4,
+        2,
+        5,
+        4,
+        5,
+        6,
+        3,
+        4,
+        2,
+        3,
+        6,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 13-25: 2/3 over 3/2 (complex fraction)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% ,?2_/3,/3_/2,# _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.161; printed p.; Rule 13; Example 13-25",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.161; printed p.; Rule 13; Example 13-25",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-50",
+      "symbol": "x²",
+      "braille_unicode": "⠸⠩⠀⠭⠘⠆⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-50: x²",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x^2 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.38; printed p.; Rule 3; Example 3-50",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.38; printed p.; Rule 3; Example 3-50",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-14-4",
+      "symbol": "y³",
+      "braille_unicode": "⠸⠩⠀⠽⠘⠒⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        2,
+        5,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          5
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 14-4: y³",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% y~3 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-4",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-4",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-14-7",
+      "symbol": "x with subscript a",
+      "braille_unicode": "⠸⠩⠀⠭⠰⠁⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        5,
+        6,
+        1,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 14-7: x with subscript a",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x;a _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-7",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-7",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-14-6",
+      "symbol": "x to the power −2",
+      "braille_unicode": "⠸⠩⠀⠭⠘⠤⠆⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        5,
+        3,
+        6,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 14-6: x to the power −2",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% x~-2 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-6",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-6",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-19-9",
+      "symbol": "(x² + y²)(x − y)",
+      "braille_unicode": "⠸⠩⠀⠷⠭⠘⠆⠐⠬⠽⠘⠆⠐⠾⠷⠭⠤⠽⠾⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        2,
+        3,
+        5,
+        6,
+        1,
+        3,
+        4,
+        6,
+        4,
+        5,
+        2,
+        3,
+        5,
+        3,
+        4,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        2,
+        3,
+        5,
+        2,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        3,
+        5,
+        6,
+        1,
+        3,
+        4,
+        6,
+        3,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 19-9: (x² + y²)(x − y)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% (x~2\"+y~2\")(x-y) _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.255; printed p.; Rule 19; Example 19-9",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.255; printed p.; Rule 19; Example 19-9",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-16-1",
+      "symbol": "√2",
+      "braille_unicode": "⠸⠩⠀⠜⠆⠻⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        2,
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 16-1: √2",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% >2] _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.222; printed p.; Rule 16; Example 16-1",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.; Rule 16; Example 16-1",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-16-2",
+      "symbol": "√(x + y)",
+      "braille_unicode": "⠸⠩⠀⠜⠭⠬⠽⠻⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        1,
+        3,
+        4,
+        6,
+        3,
+        4,
+        6,
+        1,
+        3,
+        4,
+        5,
+        6,
+        1,
+        2,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 16-2: √(x + y)",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% >x+y] _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.222; printed p.; Rule 16; Example 16-2",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.; Rule 16; Example 16-2",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-16-6",
+      "symbol": "3√a",
+      "braille_unicode": "⠸⠩⠀⠼⠒⠜⠁⠻⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        5,
+        3,
+        4,
+        5,
+        1,
+        1,
+        2,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 16-6: 3√a",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #3>a] _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.223; printed p.; Rule 16; Example 16-6",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.223; printed p.; Rule 16; Example 16-6",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-16-10",
+      "symbol": "cube root of 2",
+      "braille_unicode": "⠸⠩⠀⠣⠒⠜⠆⠻⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        1,
+        2,
+        6,
+        2,
+        5,
+        3,
+        4,
+        5,
+        2,
+        3,
+        1,
+        2,
+        4,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          1,
+          2,
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 16-10: cube root of 2",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% <3>2] _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.224; printed p.; Rule 16; Example 16-10",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.224; printed p.; Rule 16; Example 16-10",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-23-13",
+      "symbol": "90° + 90° = 180°",
+      "braille_unicode": "⠸⠩⠀⠼⠔⠴⠘⠨⠡⠐⠬⠔⠴⠘⠨⠡⠀⠨⠅⠀⠼⠂⠦⠴⠘⠨⠡⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        3,
+        5,
+        3,
+        5,
+        6,
+        4,
+        5,
+        4,
+        6,
+        1,
+        6,
+        5,
+        3,
+        4,
+        6,
+        3,
+        5,
+        3,
+        5,
+        6,
+        4,
+        5,
+        4,
+        6,
+        1,
+        6,
+        4,
+        6,
+        1,
+        3,
+        3,
+        4,
+        5,
+        6,
+        2,
+        2,
+        3,
+        6,
+        3,
+        5,
+        6,
+        4,
+        5,
+        4,
+        6,
+        1,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 23-13: 90° + 90° = 180°",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #90~.*\"+90~.* .k #180~.* _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.312; printed p.; Rule 23; Example 23-13",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.312; printed p.; Rule 23; Example 23-13",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-64",
+      "symbol": "80%–90%",
+      "braille_unicode": "⠸⠩⠀⠼⠦⠴⠈⠴⠤⠔⠴⠈⠴⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        3,
+        4,
+        5,
+        6,
+        2,
+        3,
+        6,
+        3,
+        5,
+        6,
+        4,
+        3,
+        5,
+        6,
+        3,
+        6,
+        3,
+        5,
+        3,
+        5,
+        6,
+        4,
+        3,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-64: 80%–90%",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% #80`0-90`0 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.42; printed p.; Rule 3; Example 3-64",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.42; printed p.; Rule 3; Example 3-64",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-3-2",
+      "symbol": "$1,378.07",
+      "braille_unicode": "⠸⠩⠀⠈⠎⠂⠠⠒⠶⠦⠨⠴⠶⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        2,
+        3,
+        4,
+        2,
+        6,
+        2,
+        5,
+        2,
+        3,
+        5,
+        6,
+        2,
+        3,
+        6,
+        4,
+        6,
+        3,
+        5,
+        6,
+        2,
+        3,
+        5,
+        6,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 3-2: $1,378.07",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% `s1,378.07 _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.29; printed p.; Rule 3; Example 3-2",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.29; printed p.; Rule 3; Example 3-2",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-6-1a",
+      "symbol": "α",
+      "braille_unicode": "⠸⠩⠀⠨⠁⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        6,
+        1,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 6-1a: α",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% .a _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-6-1b",
+      "symbol": "Σ",
+      "braille_unicode": "⠸⠩⠀⠨⠠⠎⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        6,
+        6,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 6-1b: Σ",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% .,s _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-6-1c",
+      "symbol": "π",
+      "braille_unicode": "⠸⠩⠀⠨⠏⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        6,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 6-1c: π",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% .p _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    },
+    {
+      "id": "nemeth-example-6-6",
+      "symbol": "αβ",
+      "braille_unicode": "⠸⠩⠀⠨⠁⠨⠃⠀⠸⠱",
+      "dot_numbers": [
+        4,
+        5,
+        6,
+        1,
+        4,
+        6,
+        4,
+        6,
+        1,
+        4,
+        6,
+        1,
+        2,
+        4,
+        5,
+        6,
+        1,
+        5,
+        6
+      ],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "name": "Example 6-6: αβ",
+      "language": "nemeth",
+      "level": "math",
+      "category": "math",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "ASCII braille in the rulebook: _% .a.b _:",
+      "verification": "provisional",
+      "sources": [],
+      "source": [
+        {
+          "source_id": "nemeth_code_2022",
+          "source_title": "The Nemeth Braille Code for Mathematics and Science Notation",
+          "source_authority": "Braille Authority of North America (BANA)",
+          "source_version": "2022",
+          "source_year": "2022",
+          "source_location": "braille references/Nemeth_2022_3.pdf",
+          "page_or_section": "PDF p.90; printed p.; Rule 6; Example 6-6",
+          "verification_status": "provisional",
+          "verified_by": "",
+          "verification_date": "",
+          "notes": "Copied from the rulebook; awaiting Iman's review."
+        }
+      ],
+      "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.90; printed p.; Rule 6; Example 6-6",
+      "variant": "",
+      "contraction_type": null,
+      "condition": "any",
+      "group_indicator": false
+    }
+  ]
+}

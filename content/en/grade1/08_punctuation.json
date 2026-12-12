@@ -1,0 +1,118 @@
+{
+  "id": "en-g1-08",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 8,
+  "standard": "ueb",
+  "title": "Punctuation and common signs",
+  "objective": "Recognise and write the punctuation used most often in reading.",
+  "introduction": "Common punctuation includes both one-cell and multi-cell signs. Every cell belongs to the sign. This lesson begins with six common one-cell marks.",
+  "difficulty": 3,
+  "estimated_minutes": 15,
+  "symbols": [
+    ".",
+    ",",
+    "?",
+    "!",
+    "'",
+    "-"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The most common signs",
+      "body": "The full stop is dots 2, 5 and 6. The comma is dot 2. The question mark is dots 2, 3 and 6. The exclamation mark is dots 2, 3 and 5. The apostrophe is dot 3. The hyphen is dots 3 and 6."
+    },
+    {
+      "kind": "explanation",
+      "title": "Commas and stops",
+      "body": "The comma is just dot 2. The full stop adds dots 5 and 6. Feel the right column carefully to distinguish them. Source: UEB 2024 section 7, PDF page 103."
+    },
+    {
+      "kind": "review",
+      "title": "Review",
+      "body": "Punctuation is easiest to learn in real sentences. Read the example sentences and listen for the pauses."
+    }
+  ],
+  "examples": [
+    {
+      "print": "Hello, world."
+    },
+    {
+      "print": "What is it?"
+    },
+    {
+      "print": "well-known"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-08-e1",
+      "type": "learn",
+      "symbol": "."
+    },
+    {
+      "id": "en-g1-08-e2",
+      "type": "learn",
+      "symbol": ","
+    },
+    {
+      "id": "en-g1-08-e3",
+      "type": "learn",
+      "symbol": "?"
+    },
+    {
+      "id": "en-g1-08-e4",
+      "type": "learn",
+      "symbol": "!"
+    },
+    {
+      "id": "en-g1-08-e5",
+      "type": "identify",
+      "symbol": ",",
+      "choices": [
+        ".",
+        ",",
+        "?",
+        "!"
+      ]
+    },
+    {
+      "id": "en-g1-08-e6",
+      "type": "identify",
+      "symbol": "?",
+      "choices": [
+        ".",
+        ",",
+        "?",
+        "!"
+      ]
+    },
+    {
+      "id": "en-g1-08-e7",
+      "type": "write",
+      "text": ","
+    },
+    {
+      "id": "en-g1-08-e8",
+      "type": "read",
+      "text": "Hello, world."
+    },
+    {
+      "id": "en-g1-08-e9",
+      "type": "match",
+      "symbol": "."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      ".",
+      ",",
+      "?",
+      "!",
+      "'",
+      "-"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "en-g1-01",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 1,
+  "standard": "ueb",
+  "title": "The Braille cell and its six dots",
+  "objective": "Understand how a Braille cell is built and how its six dots are numbered.",
+  "introduction": "Every Braille character is built inside one cell. The cell has six numbered dots arranged in two columns of three.",
+  "difficulty": 1,
+  "estimated_minutes": 8,
+  "symbols": [],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The six dots",
+      "body": "Dots 1, 2 and 3 form the left column, from top to bottom. Dots 4, 5 and 6 form the right column, from top to bottom. A raised dot is a dot you can feel. An unraised dot is empty."
+    },
+    {
+      "kind": "explanation",
+      "title": "Reading a cell",
+      "body": "A cell is described by the numbers of the dots that are raised. The letter a has only dot 1 raised, so it is written 1. The letter b has dots 1 and 2 raised, so it is written 1-2."
+    },
+    {
+      "kind": "demonstration",
+      "title": "Try it",
+      "body": "Read the cells one at a time. Say the dot numbers out loud, then say the letter."
+    },
+    {
+      "kind": "note",
+      "title": "Listening and seeing",
+      "body": "This lesson never depends on seeing the dots. Every cell is also given as dot numbers, and a screen reader reads the number pattern aloud."
+    }
+  ],
+  "examples": [
+    { "print": "a", "note": "dot 1" },
+    { "print": "b", "note": "dots 1-2" },
+    { "print": "k", "note": "dots 1-3" },
+    { "print": "f", "note": "dots 1-2-4" }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-01-e1",
+      "type": "learn",
+      "symbol": "a",
+      "explanation": "The letter a is the first letter of the alphabet and uses only dot 1."
+    },
+    {
+      "id": "en-g1-01-e2",
+      "type": "learn",
+      "symbol": "b",
+      "explanation": "The letter b adds dot 2 to dot 1."
+    },
+    {
+      "id": "en-g1-01-e3",
+      "type": "learn",
+      "symbol": "k",
+      "explanation": "The letter k uses dot 1 and dot 3, skipping dot 2."
+    },
+    {
+      "id": "en-g1-01-e4",
+      "type": "learn",
+      "symbol": "f",
+      "explanation": "The letter f uses dots 1, 2 and 4, so it is the first letter that needs a dot from the right column."
+    },
+    {
+      "id": "en-g1-01-e5",
+      "type": "identify",
+      "symbol": "a",
+      "choices": ["a", "b", "k", "f"],
+      "explanation": "Only dot 1 is raised."
+    },
+    {
+      "id": "en-g1-01-e6",
+      "type": "identify",
+      "symbol": "f",
+      "choices": ["a", "b", "k", "f"],
+      "explanation": "Dots 1, 2 and 4 are raised."
+    }
+  ],
+  "review": { "reinforce": ["a", "b", "k", "f"] }
+}

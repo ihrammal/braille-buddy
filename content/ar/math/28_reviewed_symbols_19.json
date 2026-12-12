@@ -1,0 +1,58 @@
+{
+  "id": "ar-math-28",
+  "language": "ar",
+  "category": "math",
+  "level": "math",
+  "order": 28,
+  "standard": "arabic_2002",
+  "title": "رموز الرياضيات وأمثلتها من المرجع المعتمد — 19",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتدرب على تسلسلات الخلايا كما وردت في نسخة المرجع المعتمدة. أمثلة الصيغ هنا منقولة كاملة من المصدر؛ لا نولد صيغًا جديدة.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-math-27"
+  ],
+  "symbols": [
+    "متوازي المستطيلات (مرجع Word)"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "متوازي المستطيلات",
+      "body": "متوازي المستطيلات: 1-2-4-5-6 ثم 2-5-6 ثم 1-2. اقرأ الخلايا من اليسار إلى اليمين. المصدر: نسخة Word المعتمدة؛ فقرة 841"
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-math-28-write-1",
+      "type": "write",
+      "symbol": "متوازي المستطيلات (مرجع Word)",
+      "solution": [
+        [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "arabic-word-reference-math-841",
+      "question": "اكتب خلايا الرمز المنفرد: متوازي المستطيلات.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: متوازي المستطيلات.",
+      "explanation": "متوازي المستطيلات: 1-2-4-5-6 ثم 2-5-6 ثم 1-2."
+    }
+  ]
+}

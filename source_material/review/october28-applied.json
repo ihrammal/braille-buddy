@@ -1,0 +1,61 @@
+{
+  "applied": [
+    "release-context-20261022-001",
+    "release-context-20261022-002",
+    "release-context-20261022-003",
+    "release-context-20261022-004",
+    "release-context-20261022-005",
+    "release-context-20261022-006",
+    "release-context-20261022-007",
+    "release-context-20261022-008",
+    "release-context-20261022-009",
+    "release-context-20261022-010",
+    "release-grade2-20261022-001",
+    "release-grade2-20261022-002",
+    "release-grade2-20261022-003",
+    "release-grade2-20261022-004",
+    "release-greek-20261022-001",
+    "release-greek-20261022-002",
+    "release-review-20261022-quotation",
+    "release-review-20261022-word-1255",
+    "release-review-20261022-word-1270",
+    "release-review-20261022-word-1288",
+    "release-review-20261022-word-1289",
+    "release-review-20261022-word-1323",
+    "release-review-20261022-غير"
+  ],
+  "evidence": [
+    {
+      "file": "01-قراءات-تحتاج-توضيح.txt",
+      "sha256": "dc27c73b5421ea531455ea69e5abf2363104e439ac150133994d80593d4c49ce"
+    },
+    {
+      "file": "02-تمارين-سياقية-جديدة.txt",
+      "sha256": "a7a3cdf7f714fd8601b23a77205a4a241d5cd7a2852c600c1e5bd3ed46e5190e"
+    },
+    {
+      "file": "03-اختصارات-في-جمل-جديدة.txt",
+      "sha256": "5ca1fdc19b0f59807f01ee0c4c8fab98d9d4ff6aaad4f70a21aa56f2124eecfb"
+    },
+    {
+      "file": "04-رموز-يونانية-غير-موثقة.txt",
+      "sha256": "49b3bb445dfde14690a874892d010c115a69d5b66e900f9627dcc2b9acdb2f20"
+    },
+    {
+      "file": "05-الشهادة-والاختبارات.txt",
+      "sha256": "829176f4bbf8476f08856050d7dc43428f0fa2ea8fd0b4c092ad302a45735816"
+    },
+    {
+      "file": "06-نطاق-الإصدار-والنشر.txt",
+      "sha256": "b4dc151f1d51d1b2ab0f399a9b617edbb3ba06d8ff68b8bed1bef5620433e7d2"
+    }
+  ],
+  "reviewer": "إيمان رمال",
+  "review_date": "2026-10-28",
+  "chat_clarifications": [
+    "3563456 means 356 then 3456",
+    "l,htr means موافق",
+    "Keep 1.0.1 and BrailleBuddy publisher; disable updates; omit support contact"
+  ],
+  "notes": "Sentence alternatives remain explanatory; exact original candidate answers retained."
+}

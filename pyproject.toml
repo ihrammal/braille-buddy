@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braillebuddy"
+version = "1.0.1"
+description = "Accessible desktop application for learning, practising and teaching Arabic and English Braille."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Proprietary - see LICENSE" }
+authors = [{ name = "BrailleBuddy contributors" }]
+keywords = ["braille", "accessibility", "education", "arabic", "ueb", "pyside6"]
+
+dependencies = [
+    "PySide6>=6.8",
+]
+
+[project.optional-dependencies]
+speech = ["pyttsx3>=2.90"]
+dev = [
+    "pytest>=8.0",
+    "pytest-qt>=4.4",
+    "PyMuPDF>=1.24",
+    "pyinstaller>=6.6",
+]
+build = ["pyinstaller>=6.6"]
+
+[project.scripts]
+braillebuddy = "app.main:main"
+
+[tool.setuptools]
+packages = [
+    "app",
+    "app.accessibility",
+    "app.braille",
+    "app.config",
+    "app.database",
+    "app.exercises",
+    "app.io_portability",
+    "app.lessons",
+    "app.progress",
+    "app.settings",
+    "app.speech",
+    "app.standards",
+    "app.ui",
+    "app.ui.screens",
+    "app.ui.widgets",
+    "app.utils",
+]
+
+[tool.setuptools.package-data]
+# The database schema and the typing marker live inside the package.
+"app" = ["py.typed"]
+"app.database" = ["*.sql"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "ui: tests that construct real Qt widgets (need a QApplication)",
+    "a11y: accessibility specific tests",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]

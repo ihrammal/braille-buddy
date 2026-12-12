@@ -1,0 +1,4861 @@
+{
+  "generated_by": "scripts/import_iman_remaining_review.py",
+  "generated_at": "2026-10-18",
+  "note": "Status record only. It reflects decisions Iman wrote in the review sheets; it changes no teaching data. Promotion remains a separate act through scripts/promote_verified.py.",
+  "newly_recorded": [
+    {
+      "file": "arabic-contraction-rules-review-001.txt",
+      "reviewer_line": "إيمان رمال، 18/10،2026 (تمت تصحيح بعض الأشياء البسيطة في أماكنها).",
+      "file_approval": "موافق",
+      "items": 9,
+      "approve": 9,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [
+        {
+          "id": "arabic-contraction-rules-review-001-008",
+          "title": "لاحقات بعد بعض الخلايا",
+          "comment": "المقصود الحروف ا - ب - ك - ل."
+        }
+      ],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-002.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026 (تم تصحيح بعض الكلمات في الملف).",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 22,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [
+        {
+          "id": "arabic-contractions-review-002-002",
+          "title": "ثقاف",
+          "comment": "الكلمة \"ثقاف\" ليست \"ثالث\""
+        },
+        {
+          "id": "arabic-contractions-review-002-003",
+          "title": "أثناء",
+          "comment": "أثناء"
+        },
+        {
+          "id": "arabic-contractions-review-002-012",
+          "title": "أحيان",
+          "comment": "أحيان"
+        }
+      ],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-003.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 22,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-004.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 22,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-005.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 21,
+      "needs_review": 0,
+      "ambiguous": 1,
+      "undecided": 0,
+      "corrections": [
+        {
+          "id": "arabic-contractions-review-005-021",
+          "title": "قطع",
+          "comment": "قطع"
+        }
+      ],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-006.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026 (تم تصحيح كلمة \"قطع\").",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 22,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-contractions-review-007.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026",
+      "file_approval": "موافق",
+      "items": 22,
+      "approve": 22,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [],
+      "recorded_in_log": true
+    },
+    {
+      "file": "arabic-chemical-elements-review-001.txt",
+      "reviewer_line": "إيمان رمال، 18/10/2026 (يعتبر مرجع نظام برايل العربي المطور المرجع الوحيد لرموز برايل ولا يوجد مرجع حديث).",
+      "file_approval": "موافق",
+      "items": 103,
+      "approve": 103,
+      "needs_review": 0,
+      "ambiguous": 0,
+      "undecided": 0,
+      "corrections": [
+        {
+          "id": "arabic-chemical-elements-review-001-083",
+          "title": "سيلينيوم — Se",
+          "comment": "موافق"
+        }
+      ],
+      "recorded_in_log": true
+    }
+  ],
+  "previously_approved": [
+    {
+      "file": "ueb-alphabet-review.txt",
+      "items": "26",
+      "status": "معتمد بالكامل، سُجّل في 13/10/2026 (letters-*)."
+    },
+    {
+      "file": "arabic-2002-alphabet-review.txt",
+      "items": "45",
+      "status": "معتمد بالكامل، سُجّل في 13/10/2026 عبر scripts/import_iman_arabic_review.py."
+    },
+    {
+      "file": "arabic-numbers-punctuation-review.txt",
+      "items": "30",
+      "status": "معتمد بالكامل («تمت الموافقة على جميع البنود من 1 إلى 30»)، سُجّل في 14/10/2026."
+    },
+    {
+      "file": "ueb-core-notation-review.txt",
+      "items": "128",
+      "status": "معتمد على مستوى الملف («Approved» بتاريخ 15/10/2026). كل المعرّفات الـ128 موجودة في سجل القرارات من دفعات المراجعة السابقة؛ المتبقّي تحديث سجل المرشحات الآلي."
+    },
+    {
+      "file": "arabic-contractions-review-001.txt",
+      "items": "11",
+      "status": "معتمد في 15/10/2026 (grade2-technical-001)، بما فيه تصحيح «برمج»."
+    },
+    {
+      "file": "arabic-math-review-001.txt",
+      "items": "20",
+      "status": "معتمد في 15/10/2026؛ البند 1 والبنود 7–20 مسجّلة (indicators-001-number، math-technical-001)؛ بنود 2–6 غير مسجّلة — انظر الملاحظات."
+    },
+    {
+      "file": "arabic-science-review-001.txt",
+      "items": "8",
+      "status": "معتمد في 15/10/2026 (science-technical-001)، بما فيه تصحيح المليمتر المكعب."
+    },
+    {
+      "file": "arabic-word-approved-science-reference-2026-10-16.txt",
+      "items": "91 + 103 + 18",
+      "status": "مرجع Word المعتمد صراحة؛ استخراج موثّق مع بصمة الملف. القيم منه معتمدة لا حاجة لإعادة اعتمادها؛ المطابقة مع مسح الرياضيات والاختصارات عمل مستقل."
+    }
+  ],
+  "remaining": [
+    {
+      "file": "arabic-foundation-context-review-001.txt",
+      "items": 13,
+      "undecided": 13,
+      "description": "قواعد التشكيل والترقيم وسياقات المؤشرات"
+    },
+    {
+      "file": "arabic-contractions-review-008.txt",
+      "items": 22,
+      "undecided": 22,
+      "description": "صفوف الاختصارات 144–165"
+    },
+    {
+      "file": "arabic-contractions-review-009.txt",
+      "items": 22,
+      "undecided": 22,
+      "description": "صفوف الاختصارات 166–187"
+    },
+    {
+      "file": "arabic-contractions-review-010.txt",
+      "items": 22,
+      "undecided": 22,
+      "description": "صفوف الاختصارات 188–209"
+    },
+    {
+      "file": "arabic-contractions-review-011.txt",
+      "items": 22,
+      "undecided": 22,
+      "description": "صفوف الاختصارات 210–231"
+    },
+    {
+      "file": "arabic-contractions-review-012.txt",
+      "items": 21,
+      "undecided": 21,
+      "description": "صفوف الاختصارات 232–252"
+    },
+    {
+      "file": "arabic-math-review-002.txt",
+      "items": 114,
+      "undecided": 114,
+      "description": "بقية رموز الرياضيات والوحدات، صفحات 39–59"
+    },
+    {
+      "file": "arabic-math-rules-review-001.txt",
+      "items": 35,
+      "undecided": 35,
+      "description": "ضوابط الرياضيات وسياقات استعمالها"
+    },
+    {
+      "file": "arabic-science-review-002.txt",
+      "items": 83,
+      "undecided": 83,
+      "description": "صفوف العلوم 9–91، صفحات 62–66"
+    },
+    {
+      "file": "arabic-science-rules-review-001.txt",
+      "items": 54,
+      "undecided": 54,
+      "description": "ضوابط العلوم والصيغ والأيونات"
+    }
+  ],
+  "flags": [
+    "arabic-contractions-review-005.txt بند 12 «غير»: نص القرار حرفة واحدة «ر»؛ سُجّل NEEDS_REVIEW لا موافقة؛ يلزم تأكيد صريح.",
+    "arabic-math-review-001.txt بند 8 «يساوي تقريبًا»: نص القرار «v» في الملف، لكنه سُجّل APPROVE بخلايا صحيحة في 15/10؛ يلزم تأكيد عند مراجعة الملف كاملًا.",
+    "arabic-math-review-001.txt بند 20: قراره فارغ في الملف لكنه مسجّل APPROVE في 15/10.",
+    "arabic-math-review-001.txt البنود 2–6 (الجمع، الطرح، الضرب، القسمة، يساوي) معتمدة في الملف لكنها غير موجودة في سجل القرارات؛ يلزم تسجيلها عند الترقية.",
+    "تأكيدات إملائية داخل الاختصارات: 002-002 «ثقاف» ليست «ثالث»، 002-003 «أثناء»، 002-012 «أحيان»، 005-021 «قطع» (واسم المراجع في 006 يشير تصحيح «قطع»).",
+    "01-source-and-mapping-decisions.txt: المفاتيح اللاتينية للوحدات وα وβ وأحرف c/g/k/v مقبولة كما هي مكتوبة؛ سنة النشر مؤقتة 2002؛ الماء والأمثلة الطويلة تُعتمد من نص Word (انظر 02-approved-word-reference-status.txt).",
+    "ueb-core-notation-review.txt معتمد على مستوى الملف؛ تحديث سجل المرشحات الآلي عمل متابعة منفصل لم يُنفَّذ بعد.",
+    "صفوف grade1 القديمة المكررة للمحروف المعتمدة تحتاج مصالحة برمجية مع سجل الحروف؛ لا تحتاج موافقة جديدة.",
+    "الترقية إلى بيانات التدريس لم تتم: لا يزال كل ما سبق قرارات فقط في review_records.json."
+  ],
+  "approved_symbols": {
+    "arabic-contraction-rules-review-001.txt": [
+      {
+        "id": "arabic-contraction-rules-review-001-001",
+        "title": "الحروف والتشكيل",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 1.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-002",
+        "title": "الكلمات ذات الحرفين",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 2.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-003",
+        "title": "اختصارات تشبه التشكيل",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 3.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-004",
+        "title": "هو ومن",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 4.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-005",
+        "title": "اختصارات تشبه الترقيم",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 5.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-006",
+        "title": "مميز الاختصار داخل كلمة",
+        "cells": [
+          [
+            3,
+            6
+          ]
+        ],
+        "braille": "⠤",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 6.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-007",
+        "title": "الألف المقصورة والضمائر",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 7.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-008",
+        "title": "لاحقات بعد بعض الخلايا",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 8.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contraction-rules-review-001-009",
+        "title": "موضع اللاحقات",
+        "cells": null,
+        "braille": "",
+        "source": "PDF صفحة 32؛ المطبوعة 19؛ قاعدة 9.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-002.txt": [
+      {
+        "id": "arabic-contractions-review-002-001",
+        "title": "ثم",
+        "cells": [
+          [
+            1,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠹",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 12.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-002",
+        "title": "ثقاف",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠹",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 13.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-003",
+        "title": "أثناء",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠹",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 14.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-004",
+        "title": "ثاني",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠹",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 15.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-005",
+        "title": "ثالث",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠹",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 16.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-006",
+        "title": "جدا",
+        "cells": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠚",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 17.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-007",
+        "title": "جديد",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠈⠚",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 18.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-008",
+        "title": "جميع",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠚",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 19.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-009",
+        "title": "جانب",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠘⠚",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 20.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-010",
+        "title": "جعل",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠸⠚",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 21.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-011",
+        "title": "حتى",
+        "cells": [
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠱",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 22.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-012",
+        "title": "أحيان",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠱",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 23.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-013",
+        "title": "حياة",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠱",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 24.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-014",
+        "title": "حقيق",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠱",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 25.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-015",
+        "title": "حول",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠱",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 26.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-016",
+        "title": "خير",
+        "cells": [
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠭",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 27.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-017",
+        "title": "خروج",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠈⠭",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 28.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-018",
+        "title": "خصوص",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠐⠭",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 29.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-019",
+        "title": "خارج",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠘⠭",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 30.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-020",
+        "title": "خاصة",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠸⠭",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 31.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-021",
+        "title": "دخول",
+        "cells": [
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠙",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 32.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-002-022",
+        "title": "دقيق",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠈⠙",
+        "source": "PDF صفحة 21؛ المطبوعة 8؛ جدول الاختصارات، الصف الأصلي 33.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-003.txt": [
+      {
+        "id": "arabic-contractions-review-003-001",
+        "title": "دائم",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠙",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 34.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-002",
+        "title": "داخل",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠘⠙",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 35.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-003",
+        "title": "دليل",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠸⠙",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 36.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-004",
+        "title": "ذاكر",
+        "cells": [
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠮",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 37.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-005",
+        "title": "ذاهب",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠈⠮",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 38.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-006",
+        "title": "ذلك",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠐⠮",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 39.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-007",
+        "title": "حينئذ",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠘⠮",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 40.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-008",
+        "title": "عندئذ",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠸⠮",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 41.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-009",
+        "title": "ربما",
+        "cells": [
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠗",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 42.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-010",
+        "title": "رياض",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠈⠗",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 43.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-011",
+        "title": "روح",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠗",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 44.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-012",
+        "title": "رئيس",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠘⠗",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 45.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-013",
+        "title": "رسول",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠸⠗",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 46.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-014",
+        "title": "زاول",
+        "cells": [
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠵",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 47.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-015",
+        "title": "زواج",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠵",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 48.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-016",
+        "title": "زمان",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠵",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 49.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-017",
+        "title": "زمن",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠵",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 50.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-018",
+        "title": "زوج",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠵",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 51.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-019",
+        "title": "سوف",
+        "cells": [
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠎",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 52.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-020",
+        "title": "سياس",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠈⠎",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 53.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-021",
+        "title": "سريع",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠎",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 54.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-003-022",
+        "title": "سائر",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠘⠎",
+        "source": "PDF صفحة 22؛ المطبوعة 9؛ جدول الاختصارات، الصف الأصلي 55.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-004.txt": [
+      {
+        "id": "arabic-contractions-review-004-001",
+        "title": "سبيل",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠸⠎",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 56.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-002",
+        "title": "شيء",
+        "cells": [
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠩",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 57.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-003",
+        "title": "شيئا",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠈⠩",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 58.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-004",
+        "title": "شديد",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠐⠩",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 59.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-005",
+        "title": "شاهد",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠘⠩",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 60.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-006",
+        "title": "شؤون",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠸⠩",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 61.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-007",
+        "title": "صار",
+        "cells": [
+          [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠯",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 62.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-008",
+        "title": "صديق",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠈⠯",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 63.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-009",
+        "title": "صاحب",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠐⠯",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 64.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-010",
+        "title": "صغير",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠘⠯",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 65.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-011",
+        "title": "صور",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠸⠯",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 66.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-012",
+        "title": "أيضا",
+        "cells": [
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠫",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 67.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-013",
+        "title": "ضعيف",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠈⠫",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 68.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-014",
+        "title": "ضمير",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠐⠫",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 69.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-015",
+        "title": "بعض",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠘⠫",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 70.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-016",
+        "title": "ضرور",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            4,
+            6
+          ]
+        ],
+        "braille": "⠸⠫",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 71.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-017",
+        "title": "فقط",
+        "cells": [
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠾",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 72.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-018",
+        "title": "طبيع",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠾",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 73.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-019",
+        "title": "طريق",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠾",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 74.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-020",
+        "title": "طبع",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠾",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 75.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-021",
+        "title": "طويل",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠾",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 76.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-004-022",
+        "title": "ظهر",
+        "cells": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠿",
+        "source": "PDF صفحة 23؛ المطبوعة 10؛ جدول الاختصارات، الصف الأصلي 77.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-005.txt": [
+      {
+        "id": "arabic-contractions-review-005-001",
+        "title": "حافظ",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠿",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 78.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-002",
+        "title": "ظاهر",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠿",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 79.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-003",
+        "title": "ظروف",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠿",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 80.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-004",
+        "title": "ظهور",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠿",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 81.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-005",
+        "title": "عسى",
+        "cells": [
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠷",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 82.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-006",
+        "title": "عادة",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠷",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 83.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-007",
+        "title": "عزيز",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠷",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 84.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-008",
+        "title": "عبارة",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠷",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 85.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-009",
+        "title": "عظيم",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠷",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 86.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-010",
+        "title": "غاية",
+        "cells": [
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "braille": "⠣",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 87.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-011",
+        "title": "غادر",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "braille": "⠈⠣",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 88.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-012",
+        "title": "غير",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "braille": "⠐⠣",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 89.",
+        "decision": "ambiguous"
+      },
+      {
+        "id": "arabic-contractions-review-005-013",
+        "title": "غالب",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "braille": "⠘⠣",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 90.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-014",
+        "title": "غريب",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "braille": "⠸⠣",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 91.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-015",
+        "title": "فلما",
+        "cells": [
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠋",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 92.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-016",
+        "title": "فراغ",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠈⠋",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 93.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-017",
+        "title": "فوق",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠋",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 94.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-018",
+        "title": "فائدة",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠘⠋",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 95.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-019",
+        "title": "فعل",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠸⠋",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 96.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-020",
+        "title": "قرب",
+        "cells": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠟",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 97.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-021",
+        "title": "قطع",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠈⠟",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 98.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-005-022",
+        "title": "قليل",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠟",
+        "source": "PDF صفحة 24؛ المطبوعة 11؛ جدول الاختصارات، الصف الأصلي 99.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-006.txt": [
+      {
+        "id": "arabic-contractions-review-006-001",
+        "title": "قريب",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠘⠟",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 100.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-002",
+        "title": "قديم",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠸⠟",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 101.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-003",
+        "title": "كيف",
+        "cells": [
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠅",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 102.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-004",
+        "title": "كتاب",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠈⠅",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 103.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-005",
+        "title": "كثير",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠐⠅",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 104.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-006",
+        "title": "كبير",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠘⠅",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 105.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-007",
+        "title": "كاتب",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠸⠅",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 106.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-008",
+        "title": "ليس",
+        "cells": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠇",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 107.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-009",
+        "title": "لطيف",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠈⠇",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 108.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-010",
+        "title": "لكن",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠐⠇",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 109.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-011",
+        "title": "لعل",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠘⠇",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 110.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-012",
+        "title": "لسان",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠸⠇",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 111.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-013",
+        "title": "مثل",
+        "cells": [
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠍",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 112.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-014",
+        "title": "مكفوف",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠈⠍",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 113.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-015",
+        "title": "مرة",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠍",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 114.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-016",
+        "title": "معنى",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠘⠍",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 115.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-017",
+        "title": "معظم",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠸⠍",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 116.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-018",
+        "title": "نحو",
+        "cells": [
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠝",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 117.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-019",
+        "title": "ناسب",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠈⠝",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 118.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-020",
+        "title": "نفس",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠝",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 119.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-021",
+        "title": "ناحية",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠘⠝",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 120.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-006-022",
+        "title": "نعم",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠸⠝",
+        "source": "PDF صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 121.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-contractions-review-007.txt": [
+      {
+        "id": "arabic-contractions-review-007-001",
+        "title": "هناك",
+        "cells": [
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠓",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 122.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-002",
+        "title": "هكذا",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠈⠓",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 123.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-003",
+        "title": "هذا",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠐⠓",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 124.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-004",
+        "title": "هذه",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠘⠓",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 125.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-005",
+        "title": "هؤلاء",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠸⠓",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 126.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-006",
+        "title": "ولما",
+        "cells": [
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠺",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 127.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-007",
+        "title": "وارد",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠈⠺",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 128.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-008",
+        "title": "واحد",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠺",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 129.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-009",
+        "title": "واجب",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠘⠺",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 130.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-010",
+        "title": "وجود",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠸⠺",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 131.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-011",
+        "title": "لا سيما",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠈⠧",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 132.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-012",
+        "title": "لا شك",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠧",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 133.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-013",
+        "title": "لا بد",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠘⠧",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 134.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-014",
+        "title": "لا يزال",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠸⠧",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 135.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-015",
+        "title": "يوم",
+        "cells": [
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠊",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 136.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-016",
+        "title": "يسير",
+        "cells": [
+          [
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠈⠊",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 137.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-017",
+        "title": "أيام",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠊",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 138.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-018",
+        "title": "يمكن",
+        "cells": [
+          [
+            4,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠘⠊",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 139.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-019",
+        "title": "يقول",
+        "cells": [
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠸⠊",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 140.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-020",
+        "title": "على",
+        "cells": [
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠕",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 141.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-021",
+        "title": "أعلى",
+        "cells": [
+          [
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠈⠕",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 142.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-contractions-review-007-022",
+        "title": "أولى",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠕",
+        "source": "PDF صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 143.",
+        "decision": "approve"
+      }
+    ],
+    "arabic-chemical-elements-review-001.txt": [
+      {
+        "id": "arabic-chemical-elements-review-001-001",
+        "title": "أكتينيوم — Ac",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "braille": "⠐⠁⠉",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 1.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-002",
+        "title": "فضة — Ag",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠁⠛",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 2.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-003",
+        "title": "ألمنيوم — Al",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠐⠁⠇",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 3.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-004",
+        "title": "أمريكيوم — Am",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠁⠍",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 4.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-005",
+        "title": "أرجون — Ar",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠁⠗",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 5.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-006",
+        "title": "زرنيخ — As",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠁⠎",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 6.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-007",
+        "title": "أستاتين — At",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠁⠞",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 7.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-008",
+        "title": "ذهب — Au",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠁⠥",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 8.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-009",
+        "title": "بورون — B",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠠⠃",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 9.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-010",
+        "title": "باريوم — Ba",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠃⠁",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 10.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-011",
+        "title": "بريليوم — Be",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠃⠑",
+        "source": "PDF صفحة 66؛ المطبوعة 53؛ جدول العناصر، الصف الأصلي 11.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-012",
+        "title": "بزموت — Bi",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠃⠊",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 12.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-013",
+        "title": "بركليوم — Bk",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠐⠃⠅",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 13.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-014",
+        "title": "بروم — Br",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠃⠗",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 14.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-015",
+        "title": "كربون — C",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "braille": "⠠⠉",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 15.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-016",
+        "title": "كالسيوم — Ca",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠉⠁",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 16.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-017",
+        "title": "كادميوم — Cd",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠉⠙",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 17.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-018",
+        "title": "سيريوم — Ce",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠉⠑",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 18.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-019",
+        "title": "كاليفورنيوم — Cf",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠉⠋",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 19.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-020",
+        "title": "كلور — Cl",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠐⠉⠇",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 20.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-021",
+        "title": "كوريوم — Cm",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠉⠍",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 21.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-022",
+        "title": "كوبلت — Co",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠉⠕",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 22.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-023",
+        "title": "كروم — Cr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠉⠗",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 23.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-024",
+        "title": "سيزيوم — Cs",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠉⠎",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 24.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-025",
+        "title": "نحاس — Cu",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠉⠥",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 25.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-026",
+        "title": "ديسبروزيوم — Dy",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠐⠙⠽",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 26.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-027",
+        "title": "إربيوم — Er",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠑⠗",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 27.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-028",
+        "title": "أينشتاينيوم — Es",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠑⠎",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 28.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-029",
+        "title": "يوروبيوم — Eu",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠑⠥",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 29.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-030",
+        "title": "فلور — F",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠠⠋",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 30.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-031",
+        "title": "حديد — Fe",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠋⠑",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 31.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-032",
+        "title": "فرميوم — Fm",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠋⠍",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 32.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-033",
+        "title": "فرانسيوم — Fr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠋⠗",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 33.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-034",
+        "title": "جاليوم — Ga",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠛⠁",
+        "source": "PDF صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 34.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-035",
+        "title": "جادولينيوم — Gd",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠛⠙",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 35.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-036",
+        "title": "جرمانيوم — Ge",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠛⠑",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 36.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-037",
+        "title": "هيدروجين — H",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠠⠓",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 37.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-038",
+        "title": "هيليوم — He",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠓⠑",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 38.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-039",
+        "title": "هفنيوم — Hf",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠓⠋",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 39.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-040",
+        "title": "زئبق — Hg",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠓⠛",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 40.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-041",
+        "title": "هولميوم — Ho",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠓⠕",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 41.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-042",
+        "title": "يود — I",
+        "cells": [
+          [
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠠⠊",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 42.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-043",
+        "title": "إنديوم — In",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠊⠝",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 43.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-044",
+        "title": "إريديوم — Ir",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠊⠗",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 44.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-045",
+        "title": "بوتاسيوم — K",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "braille": "⠠⠅",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 45.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-046",
+        "title": "كريبتون — Kr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠅⠗",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 46.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-047",
+        "title": "لانثانوم — La",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠇⠁",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 47.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-048",
+        "title": "ليثيوم — Li",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠇⠊",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 48.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-049",
+        "title": "لورانسيوم — Lr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠇⠗",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 49.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-050",
+        "title": "لوتيتيوم — Lu",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠇⠥",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 50.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-051",
+        "title": "مندليفيوم — Md",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠍⠙",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 51.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-052",
+        "title": "مغنيسيوم — Mg",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠍⠛",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 52.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-053",
+        "title": "منجنيز — Mn",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠍⠝",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 53.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-054",
+        "title": "موليبدن — Mo",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠍⠕",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 54.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-055",
+        "title": "نيتروجين — N",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠠⠝",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 55.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-056",
+        "title": "صوديوم — Na",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠝⠁",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 56.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-057",
+        "title": "نيوبيوم — Nb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠝⠃",
+        "source": "PDF صفحة 68؛ المطبوعة 55؛ جدول العناصر، الصف الأصلي 57.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-058",
+        "title": "نيوديميوم — Nd",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠝⠙",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 58.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-059",
+        "title": "نيون — Ne",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠝⠑",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 59.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-060",
+        "title": "نيكل — Ni",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠝⠊",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 60.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-061",
+        "title": "نوبليوم — No",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠝⠕",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 61.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-062",
+        "title": "نبتونيوم — Np",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠝⠏",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 62.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-063",
+        "title": "أكسجين — O",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠠⠕",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 63.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-064",
+        "title": "أوزميوم — Os",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠕⠎",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 64.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-065",
+        "title": "فوسفور — P",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠠⠏",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 65.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-066",
+        "title": "بروتكتينيوم — Pa",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠏⠁",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 66.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-067",
+        "title": "رصاص — Pb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠏⠃",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 67.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-068",
+        "title": "بلاديوم — Pd",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠏⠙",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 68.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-069",
+        "title": "بروميثيوم — Pm",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠏⠍",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 69.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-070",
+        "title": "بولونيوم — Po",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠏⠕",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 70.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-071",
+        "title": "براسيوديميوم — Pr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠏⠗",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 71.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-072",
+        "title": "بلاتين — Pt",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠏⠞",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 72.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-073",
+        "title": "بلوتونيوم — Pu",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠏⠥",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 73.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-074",
+        "title": "راديوم — Ra",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠗⠁",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 74.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-075",
+        "title": "روبيديوم — Rb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠗⠃",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 75.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-076",
+        "title": "رينيوم — Re",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠗⠑",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 76.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-077",
+        "title": "روديوم — Rh",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠐⠗⠓",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 77.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-078",
+        "title": "رادون — Rn",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠗⠝",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 78.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-079",
+        "title": "روثينيوم — Ru",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠐⠗⠥",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 79.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-080",
+        "title": "كبريت — S",
+        "cells": [
+          [
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠠⠎",
+        "source": "PDF صفحة 69؛ المطبوعة 56؛ جدول العناصر، الصف الأصلي 80.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-081",
+        "title": "أنتيمون — Sb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠎⠃",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 81.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-082",
+        "title": "سكانديوم — Sc",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "braille": "⠐⠎⠉",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 82.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-083",
+        "title": "سيلينيوم — Se",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠎⠑",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 83.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-084",
+        "title": "سيليكون — Si",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠎⠊",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 84.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-085",
+        "title": "ساماريوم — Sm",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠎⠍",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 85.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-086",
+        "title": "قصدير — Sn",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠎⠝",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 86.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-087",
+        "title": "سترونشيوم — Sr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠎⠗",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 87.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-088",
+        "title": "تانتالم — Ta",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1
+          ]
+        ],
+        "braille": "⠐⠞⠁",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 88.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-089",
+        "title": "تربيوم — Tb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠞⠃",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 89.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-090",
+        "title": "تكنيتيوم — Tc",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "braille": "⠐⠞⠉",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 90.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-091",
+        "title": "تيلوريوم — Te",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠞⠑",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 91.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-092",
+        "title": "ثوريوم — Th",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "braille": "⠐⠞⠓",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 92.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-093",
+        "title": "تيتانيوم — Ti",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "braille": "⠐⠞⠊",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 93.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-094",
+        "title": "ثاليوم — Tl",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "braille": "⠐⠞⠇",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 94.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-095",
+        "title": "ثوليوم — Tm",
+        "cells": [
+          [
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4
+          ]
+        ],
+        "braille": "⠐⠞⠍",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 95.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-096",
+        "title": "يورانيوم — U",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠠⠥",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 96.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-097",
+        "title": "فانديوم — V",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ]
+        ],
+        "braille": "⠠⠧",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 97.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-098",
+        "title": "تنجستن — W",
+        "cells": [
+          [
+            6
+          ],
+          [
+            2,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠠⠺",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 98.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-099",
+        "title": "زينون — Xe",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "braille": "⠐⠭⠑",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 99.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-100",
+        "title": "يتريوم — Y",
+        "cells": [
+          [
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        ],
+        "braille": "⠠⠽",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 100.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-101",
+        "title": "يتربيوم — Yb",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "braille": "⠐⠽⠃",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 101.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-102",
+        "title": "زنك — Zn",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          [
+            1,
+            3,
+            4,
+            5
+          ]
+        ],
+        "braille": "⠐⠵⠝",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 102.",
+        "decision": "approve"
+      },
+      {
+        "id": "arabic-chemical-elements-review-001-103",
+        "title": "زركونيوم — Zr",
+        "cells": [
+          [
+            5
+          ],
+          [
+            1,
+            3,
+            5,
+            6
+          ],
+          [
+            1,
+            2,
+            3,
+            5
+          ]
+        ],
+        "braille": "⠐⠵⠗",
+        "source": "PDF صفحة 70؛ المطبوعة 57؛ جدول العناصر، الصف الأصلي 103.",
+        "decision": "approve"
+      }
+    ]
+  }
+}

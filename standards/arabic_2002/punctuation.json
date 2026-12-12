@@ -1,0 +1,792 @@
+{
+  "table": "punctuation",
+  "language": "ar",
+  "level": "grade1",
+  "category": "punctuation",
+  "verification": "provisional",
+  "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+  "sources": [],
+  "symbols": [
+    {
+      "symbol": "،",
+      "dot_numbers": [
+        5
+      ],
+      "braille_unicode": "⠐",
+      "name": "الفاصلة",
+      "pronunciation": "الفاصلة",
+      "description": "الفاصلة",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 2; review item 12",
+          "page_or_section": "PDF p.17; printed p.4; table row 2; review item 12",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-000-،",
+      "cells": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "symbol": "؛",
+      "dot_numbers": [
+        5,
+        6
+      ],
+      "braille_unicode": "⠰",
+      "name": "الفاصلة المنقوطة",
+      "pronunciation": "الفاصلة المنقوطة",
+      "description": "الفاصلة المنقوطة",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 3; review item 13",
+          "page_or_section": "PDF p.17; printed p.4; table row 3; review item 13",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-001-؛",
+      "cells": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "؟",
+      "dot_numbers": [
+        2,
+        3,
+        6
+      ],
+      "braille_unicode": "⠦",
+      "name": "علامة الاستفهام",
+      "pronunciation": "علامة الاستفهام",
+      "description": "علامة الاستفهام",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 4; review item 14",
+          "page_or_section": "PDF p.17; printed p.4; table row 4; review item 14",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-002-؟",
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": ":",
+      "dot_numbers": [],
+      "braille_unicode": "⠐⠂",
+      "name": "النقطتان الرأسيتان",
+      "pronunciation": "النقطتان الرأسيتان",
+      "description": "النقطتان الرأسيتان",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 6; review item 16",
+          "page_or_section": "PDF p.17; printed p.4; table row 6; review item 16",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "2",
+      "id": "punctuation-003-؛",
+      "cells": [
+        [
+          5
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "symbol": ".",
+      "dot_numbers": [
+        2,
+        5,
+        6
+      ],
+      "braille_unicode": "⠲",
+      "name": "النقطة",
+      "pronunciation": "النقطة",
+      "description": "النقطة",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 1; review item 11",
+          "page_or_section": "PDF p.17; printed p.4; table row 1; review item 11",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-004-.",
+      "cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "-",
+      "dot_numbers": [
+        3,
+        6
+      ],
+      "braille_unicode": "⠤",
+      "name": "التجزئة",
+      "pronunciation": "التجزئة",
+      "description": "التجزئة",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 7; review item 17",
+          "page_or_section": "PDF p.17; printed p.4; table row 7; review item 17",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-005--",
+      "cells": [
+        [
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "(",
+      "dot_numbers": [
+        2,
+        3,
+        6
+      ],
+      "braille_unicode": "⠦",
+      "name": "فتح القوس الهلالي",
+      "pronunciation": "فتح القوس الهلالي",
+      "description": "فتح القوس الهلالي",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 11; review item 21",
+          "page_or_section": "PDF p.17; printed p.4; table row 11; review item 21",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-006-(",
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": ")",
+      "dot_numbers": [
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠴",
+      "name": "إغلاق القوس الهلالي",
+      "pronunciation": "إغلاق القوس الهلالي",
+      "description": "إغلاق القوس الهلالي",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 12; review item 22",
+          "page_or_section": "PDF p.17; printed p.4; table row 12; review item 22",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-007-)",
+      "cells": [
+        [
+          3,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "‘",
+      "dot_numbers": [
+        3
+      ],
+      "braille_unicode": "⠄",
+      "name": "apostrophe",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "PROVISIONAL PLACEHOLDER. The 2002 Arab League Arabic Braille table has not been supplied to this project. The cells below are a deterministic placeholder (Arabic alphabet in order mapped onto the alphabetic cell inventory a-z, then 16, 126) that exists only so the application is demonstrable. Replace this file with the official table before teaching Arabic Braille.",
+      "verification": "placeholder",
+      "sources": [],
+      "variant": "",
+      "id": "punctuation-012-‘"
+    },
+    {
+      "symbol": "…",
+      "dot_numbers": [],
+      "braille_unicode": "⠄⠄⠄",
+      "name": "الحذف",
+      "pronunciation": "الحذف",
+      "description": "الحذف",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 20; review item 30",
+          "page_or_section": "PDF p.17; printed p.4; table row 20; review item 30",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "variant": "",
+      "id": "punctuation-013-…",
+      "cells": [
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "symbol": "!",
+      "cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5
+      ],
+      "braille_unicode": "⠖",
+      "name": "علامة التعجب",
+      "pronunciation": "علامة التعجب",
+      "description": "علامة التعجب",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 5; review item 15",
+          "page_or_section": "PDF p.17; printed p.4; table row 5; review item 15",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "category": "punctuation",
+      "variant": "",
+      "id": "punctuation-014-!"
+    },
+    {
+      "id": "punctuation-reviewed-018",
+      "symbol": "—",
+      "examples": [],
+      "cells": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠤⠤",
+      "name": "الشريطة",
+      "pronunciation": "الشريطة",
+      "description": "الشريطة",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 8; review item 18",
+          "page_or_section": "PDF p.17; printed p.4; table row 8; review item 18",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-reviewed-023",
+      "symbol": "[",
+      "examples": [],
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠠⠦",
+      "name": "فتح القوس المربع",
+      "pronunciation": "فتح القوس المربع",
+      "description": "فتح القوس المربع",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 13; review item 23",
+          "page_or_section": "PDF p.17; printed p.4; table row 13; review item 23",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-reviewed-024",
+      "symbol": "]",
+      "examples": [],
+      "cells": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠴⠄",
+      "name": "إغلاق القوس المربع",
+      "pronunciation": "إغلاق القوس المربع",
+      "description": "إغلاق القوس المربع",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 14; review item 24",
+          "page_or_section": "PDF p.17; printed p.4; table row 14; review item 24",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-reviewed-025",
+      "symbol": "{",
+      "examples": [],
+      "cells": [
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠐⠦",
+      "name": "فتح القوس المزخرف",
+      "pronunciation": "فتح القوس المزخرف",
+      "description": "فتح القوس المزخرف",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 15; review item 25",
+          "page_or_section": "PDF p.17; printed p.4; table row 15; review item 25",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-reviewed-026",
+      "symbol": "}",
+      "examples": [],
+      "cells": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠴⠂",
+      "name": "إغلاق القوس المزخرف",
+      "pronunciation": "إغلاق القوس المزخرف",
+      "description": "إغلاق القوس المزخرف",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 16; review item 26",
+          "page_or_section": "PDF p.17; printed p.4; table row 16; review item 26",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "punctuation-008-«",
+      "symbol": "«",
+      "name": "«",
+      "pronunciation": "«",
+      "description": "«",
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-review-20261022-quotation",
+          "page_or_section": "release-review-20261022-quotation",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+    },
+    {
+      "id": "punctuation-009-»",
+      "symbol": "»",
+      "name": "»",
+      "pronunciation": "»",
+      "description": "»",
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-review-20261022-quotation",
+          "page_or_section": "release-review-20261022-quotation",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+    },
+    {
+      "id": "punctuation-010-“",
+      "symbol": "“",
+      "name": "“",
+      "pronunciation": "“",
+      "description": "“",
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-review-20261022-quotation",
+          "page_or_section": "release-review-20261022-quotation",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+    },
+    {
+      "id": "punctuation-011-”",
+      "symbol": "”",
+      "name": "”",
+      "pronunciation": "”",
+      "description": "”",
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-review-20261022-quotation",
+          "page_or_section": "release-review-20261022-quotation",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+    },
+    {
+      "id": "punctuation-reviewed-027",
+      "symbol": "\"",
+      "name": "\"",
+      "pronunciation": "\"",
+      "description": "\"",
+      "cells": [
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "braille_unicode": "⠶",
+      "verification": "provisional",
+      "examples": [],
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "Instructor-reviewed course example",
+          "source_authority": "Iman Rammal",
+          "source_version": "2026-10-28 review",
+          "source_year": "",
+          "source_location": "release-review-20261022-quotation",
+          "page_or_section": "release-review-20261022-quotation",
+          "verification_status": "provisional",
+          "verified_by": "إيمان رمال",
+          "verification_date": "2026-10-28",
+          "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+        }
+      ],
+      "notes": "Signed October 28 review; exact sequence only, no generated translation rule. البند 2: علامة التنصيص وكتابة 2245\r\nمعرّف المراجعة: release-review-20261022-quotation\r\nالمصدر: تعليقك في arabic-foundation-context-review-001.txt، البند 2 والبند 12.\r\nالنص أو ملاحظة المراجعة: كتبت للمزدوجين النقاط 2245؛ تكرار النقطة 2 لا يحدد خلية مختلفة. ما النقاط المقصودة؟ يرجى تحديد خلية الفتح والإغلاق، وهل تنطبق على \" و« » و“ ” و‘ ’ جميعًا أم على أشكال محددة فقط. لن نغيّر الخلايا من التخمين.\r\nالخلايا: لا يوجد تسلسل كامل محسوم؛ يرجى كتابته عند التصحيح.\r\nالقرار: تصحيح\r\nالتصحيح أو التعليق: لفتح وإغلاق المزدوجين تكتب النقاط 2-3-5-6\r\n\r\n"
+    }
+  ]
+}

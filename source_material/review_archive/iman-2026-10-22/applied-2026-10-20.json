@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-20",
+  "new_decisions": 0,
+  "applied": {
+    "grade2": 87,
+    "science": 0,
+    "math": 110
+  },
+  "reviewed_lessons": 60,
+  "files": [
+    "arabic-contractions-review-009.txt",
+    "arabic-contractions-review-010.txt",
+    "arabic-contractions-review-011.txt",
+    "arabic-contractions-review-012.txt",
+    "arabic-foundation-context-review-001.txt",
+    "arabic-math-review-002.txt",
+    "arabic-math-rules-review-001.txt"
+  ],
+  "pending": [
+    "arabic-math-review-002-063",
+    "quote comment 2245 needs clarification before mapping"
+  ],
+  "supplement": "Mada parallelogram ⠻⠛ explicitly authorized in chat; separate source from 2002.",
+  "date_note": "Foundation sheet signed 20/9/2026; preserved as written."
+}

@@ -1,0 +1,230 @@
+{
+  "table": "indicators",
+  "language": "ar",
+  "level": "grade1",
+  "category": "indicators",
+  "verification": "provisional",
+  "notes": "Contains human-reviewed development mappings and unreviewed rows. Check each entry; the complete table is not approved.",
+  "sources": [],
+  "symbols": [
+    {
+      "symbol": "capital",
+      "dot_numbers": [],
+      "braille_unicode": "",
+      "name": "does the Arabic Braille 2002 standard define a capital indicator?",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Confirm against the official Arabic Braille 2002 indicator list.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "indicators-000-capital"
+    },
+    {
+      "symbol": "number",
+      "dot_numbers": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠼",
+      "name": "إشارة العدد",
+      "pronunciation": "إشارة العدد",
+      "description": "إشارة العدد",
+      "examples": [],
+      "notes": "Signed review sheet dated 2026-10-15; application confirmed in chat on 2026-10-16. Cell approval only; context rules are not approved. Publication metadata remains incomplete. Sheet decision: موافق. Comment: ",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.34; printed p.21; table row 1; ar-technical-001-math-001",
+          "page_or_section": "PDF p.34; printed p.21; table row 1; ar-technical-001-math-001",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-15",
+          "notes": "Signed review sheet dated 2026-10-15; application confirmed in chat on 2026-10-16. Cell approval only; context rules are not approved. Publication metadata remains incomplete. Sheet decision: موافق. Comment: "
+        }
+      ],
+      "id": "indicators-001-number",
+      "cells": [
+        [
+          3,
+          4,
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "letter",
+      "dot_numbers": [
+        5,
+        6
+      ],
+      "braille_unicode": "⠰",
+      "name": "إشارة حرف",
+      "pronunciation": "إشارة حرف",
+      "description": "إشارة حرف",
+      "examples": [],
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "verification": "provisional",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 19; review item 29",
+          "page_or_section": "PDF p.17; printed p.4; table row 19; review item 29",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ],
+      "id": "indicators-002-letter",
+      "cells": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    {
+      "symbol": "group",
+      "dot_numbers": [
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠸",
+      "name": "Braille group indicator",
+      "pronunciation": "",
+      "description": "",
+      "examples": [],
+      "notes": "Confirm against the official Arabic Braille 2002 indicator list.",
+      "verification": "placeholder",
+      "sources": [],
+      "id": "indicators-003-group"
+    },
+    {
+      "id": "indicators-reviewed-019",
+      "symbol": "underline",
+      "examples": [],
+      "cells": [
+        [
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠠⠤",
+      "name": "الخط تحت الكلمة",
+      "pronunciation": "الخط تحت الكلمة",
+      "description": "الخط تحت الكلمة",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 9; review item 19",
+          "page_or_section": "PDF p.17; printed p.4; table row 9; review item 19",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "indicators-reviewed-020",
+      "symbol": "poetry",
+      "examples": [],
+      "cells": [
+        [
+          3,
+          4,
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "dot_numbers": [],
+      "braille_unicode": "⠜⠜",
+      "name": "علامة الشعر",
+      "pronunciation": "علامة الشعر",
+      "description": "علامة الشعر",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 10; review item 20",
+          "page_or_section": "PDF p.17; printed p.4; table row 10; review item 20",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    },
+    {
+      "id": "indicators-reviewed-028",
+      "symbol": "language_change",
+      "examples": [],
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "dot_numbers": [
+        4,
+        5,
+        6
+      ],
+      "braille_unicode": "⠸",
+      "name": "إشارة الانتقال من لغة إلى لغة",
+      "pronunciation": "إشارة الانتقال من لغة إلى لغة",
+      "description": "إشارة الانتقال من لغة إلى لغة",
+      "verification": "provisional",
+      "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only.",
+      "sources": [
+        {
+          "source_id": "arabic_braille_2002_reference",
+          "source_title": "نظام برايل العربي المطور",
+          "source_authority": "مؤتمر تطوير وتوحيد خط برايل العربي، الرياض",
+          "source_version": "نظام أقر في أكتوبر 2002؛ تاريخ طباعة النسخة غير مثبت",
+          "source_year": "",
+          "source_location": "PDF p.17; printed p.4; table row 18; review item 28",
+          "page_or_section": "PDF p.17; printed p.4; table row 18; review item 28",
+          "verification_status": "provisional",
+          "verified_by": "iman",
+          "verification_date": "2026-10-14",
+          "notes": "All 30 items individually reviewed and approved unchanged by iman in the review sheet and chat on 2026-10-14. Publication metadata remains incomplete; development use only."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3313 @@
+{
+  "generated_by": "app.standards.review.build_extraction_qa",
+  "source_id": "ueb_rules_2024",
+  "source_file": "braille references/Rules-of-Unified-English-Braille-2024.pdf",
+  "source_sha256": "bf742499ee2eb3cbdf4914d97bbf0b2857bd3e91621f04a4990091b64e5a105e",
+  "reextraction_check": "passed",
+  "note": "Audit only. Nothing is repaired here and nothing is verified: MATCH means the record survived every structural check and is ready for a human to compare against the cited page, not that anyone has compared it yet. Multi-cell records carry an empty top-level dots list by design (dots describes one cell); they are flagged REVIEW_REQUIRED for their indicator composition, not for the empty field.",
+  "counts": {
+    "CRITICAL": 0,
+    "WARNING": 0,
+    "REVIEW_REQUIRED": 90,
+    "MATCH": 34
+  },
+  "record_count": 110,
+  "unparsed_count": 14,
+  "section_labels": {
+    "4.1 English alphabet": {
+      "label": "4.1 English alphabet",
+      "checked": true,
+      "document_heading": "English alphabet",
+      "corroborated": true
+    },
+    "4.2 English Braille numerals": {
+      "label": "4.2 English Braille numerals",
+      "checked": true,
+      "document_heading": "Modifiers",
+      "corroborated": false
+    },
+    "7 Punctuation index": {
+      "label": "7 Punctuation index",
+      "checked": true,
+      "document_heading": "Punctuation",
+      "corroborated": true
+    }
+  },
+  "records": [
+    {
+      "index": 0,
+      "print_symbol": "a",
+      "print_name": "LATIN SMALL LETTER A",
+      "meaning": "letter a",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠁",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 1,
+      "print_symbol": "A",
+      "print_name": "LATIN CAPITAL LETTER A",
+      "meaning": "capital letter A",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠁",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "print_symbol": "b",
+      "print_name": "LATIN SMALL LETTER B",
+      "meaning": "letter b",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠃",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 3,
+      "print_symbol": "B",
+      "print_name": "LATIN CAPITAL LETTER B",
+      "meaning": "capital letter B",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠃",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "print_symbol": "c",
+      "print_name": "LATIN SMALL LETTER C",
+      "meaning": "letter c",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠉",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 5,
+      "print_symbol": "C",
+      "print_name": "LATIN CAPITAL LETTER C",
+      "meaning": "capital letter C",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠉",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "print_symbol": "d",
+      "print_name": "LATIN SMALL LETTER D",
+      "meaning": "letter d",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠙",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 7,
+      "print_symbol": "D",
+      "print_name": "LATIN CAPITAL LETTER D",
+      "meaning": "capital letter D",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠙",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "print_symbol": "e",
+      "print_name": "LATIN SMALL LETTER E",
+      "meaning": "letter e",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠑",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 9,
+      "print_symbol": "E",
+      "print_name": "LATIN CAPITAL LETTER E",
+      "meaning": "capital letter E",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠑",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "print_symbol": "f",
+      "print_name": "LATIN SMALL LETTER F",
+      "meaning": "letter f",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠋",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 11,
+      "print_symbol": "F",
+      "print_name": "LATIN CAPITAL LETTER F",
+      "meaning": "capital letter F",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠋",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "print_symbol": "g",
+      "print_name": "LATIN SMALL LETTER G",
+      "meaning": "letter g",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠛",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 13,
+      "print_symbol": "G",
+      "print_name": "LATIN CAPITAL LETTER G",
+      "meaning": "capital letter G",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠛",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "print_symbol": "h",
+      "print_name": "LATIN SMALL LETTER H",
+      "meaning": "letter h",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠓",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 15,
+      "print_symbol": "H",
+      "print_name": "LATIN CAPITAL LETTER H",
+      "meaning": "capital letter H",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠓",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "print_symbol": "i",
+      "print_name": "LATIN SMALL LETTER I",
+      "meaning": "letter i",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          2,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠊",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 17,
+      "print_symbol": "I",
+      "print_name": "LATIN CAPITAL LETTER I",
+      "meaning": "capital letter I",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠊",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "print_symbol": "j",
+      "print_name": "LATIN SMALL LETTER J",
+      "meaning": "letter j",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠚",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 19,
+      "print_symbol": "J",
+      "print_name": "LATIN CAPITAL LETTER J",
+      "meaning": "capital letter J",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠚",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "print_symbol": "k",
+      "print_name": "LATIN SMALL LETTER K",
+      "meaning": "letter k",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠅",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 21,
+      "print_symbol": "K",
+      "print_name": "LATIN CAPITAL LETTER K",
+      "meaning": "capital letter K",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠅",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "print_symbol": "l",
+      "print_name": "LATIN SMALL LETTER L",
+      "meaning": "letter l",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠇",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 23,
+      "print_symbol": "L",
+      "print_name": "LATIN CAPITAL LETTER L",
+      "meaning": "capital letter L",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠇",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "print_symbol": "m",
+      "print_name": "LATIN SMALL LETTER M",
+      "meaning": "letter m",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠍",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 25,
+      "print_symbol": "M",
+      "print_name": "LATIN CAPITAL LETTER M",
+      "meaning": "capital letter M",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠍",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "print_symbol": "n",
+      "print_name": "LATIN SMALL LETTER N",
+      "meaning": "letter n",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠝",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 27,
+      "print_symbol": "N",
+      "print_name": "LATIN CAPITAL LETTER N",
+      "meaning": "capital letter N",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠝",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "print_symbol": "o",
+      "print_name": "LATIN SMALL LETTER O",
+      "meaning": "letter o",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠕",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 29,
+      "print_symbol": "O",
+      "print_name": "LATIN CAPITAL LETTER O",
+      "meaning": "capital letter O",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠕",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "print_symbol": "p",
+      "print_name": "LATIN SMALL LETTER P",
+      "meaning": "letter p",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠏",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 31,
+      "print_symbol": "P",
+      "print_name": "LATIN CAPITAL LETTER P",
+      "meaning": "capital letter P",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠏",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "print_symbol": "q",
+      "print_name": "LATIN SMALL LETTER Q",
+      "meaning": "letter q",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠟",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 33,
+      "print_symbol": "Q",
+      "print_name": "LATIN CAPITAL LETTER Q",
+      "meaning": "capital letter Q",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠟",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "print_symbol": "r",
+      "print_name": "LATIN SMALL LETTER R",
+      "meaning": "letter r",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠗",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 35,
+      "print_symbol": "R",
+      "print_name": "LATIN CAPITAL LETTER R",
+      "meaning": "capital letter R",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠗",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "print_symbol": "s",
+      "print_name": "LATIN SMALL LETTER S",
+      "meaning": "letter s",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠎",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 37,
+      "print_symbol": "S",
+      "print_name": "LATIN CAPITAL LETTER S",
+      "meaning": "capital letter S",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠎",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "print_symbol": "t",
+      "print_name": "LATIN SMALL LETTER T",
+      "meaning": "letter t",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠞",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 39,
+      "print_symbol": "T",
+      "print_name": "LATIN CAPITAL LETTER T",
+      "meaning": "capital letter T",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠞",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "print_symbol": "u",
+      "print_name": "LATIN SMALL LETTER U",
+      "meaning": "letter u",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠥",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 41,
+      "print_symbol": "U",
+      "print_name": "LATIN CAPITAL LETTER U",
+      "meaning": "capital letter U",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠥",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "print_symbol": "v",
+      "print_name": "LATIN SMALL LETTER V",
+      "meaning": "letter v",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠧",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 43,
+      "print_symbol": "V",
+      "print_name": "LATIN CAPITAL LETTER V",
+      "meaning": "capital letter V",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠧",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "print_symbol": "w",
+      "print_name": "LATIN SMALL LETTER W",
+      "meaning": "letter w",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠺",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 45,
+      "print_symbol": "W",
+      "print_name": "LATIN CAPITAL LETTER W",
+      "meaning": "capital letter W",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠺",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "print_symbol": "x",
+      "print_name": "LATIN SMALL LETTER X",
+      "meaning": "letter x",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠭",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 47,
+      "print_symbol": "X",
+      "print_name": "LATIN CAPITAL LETTER X",
+      "meaning": "capital letter X",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠭",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "print_symbol": "y",
+      "print_name": "LATIN SMALL LETTER Y",
+      "meaning": "letter y",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠽",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 49,
+      "print_symbol": "Y",
+      "print_name": "LATIN CAPITAL LETTER Y",
+      "meaning": "capital letter Y",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠽",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "print_symbol": "z",
+      "print_name": "LATIN SMALL LETTER Z",
+      "meaning": "letter z",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠵",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 51,
+      "print_symbol": "Z",
+      "print_name": "LATIN CAPITAL LETTER Z",
+      "meaning": "capital letter Z",
+      "section": "4.1 English alphabet",
+      "printed_page": 45,
+      "pdf_page": 73,
+      "cells": [
+        [
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠵",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "print_symbol": "ŋ",
+      "print_name": "LATIN SMALL LETTER ENG",
+      "meaning": "eng",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠘⠝",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "print_symbol": "Ŋ",
+      "print_name": "LATIN CAPITAL LETTER ENG",
+      "meaning": "capital eng",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 3,
+      "braille": "⠠⠘⠝",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "print_symbol": "ə",
+      "print_name": "LATIN SMALL LETTER SCHWA",
+      "meaning": "schwa",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠢",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "print_symbol": "Ə",
+      "print_name": "LATIN CAPITAL LETTER SCHWA",
+      "meaning": "capital schwa",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "cell_count": 3,
+      "braille": "⠠⠸⠢",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "print_symbol": "α",
+      "print_name": "GREEK SMALL LETTER ALPHA",
+      "meaning": "Greek alpha",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠁",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "print_symbol": "β",
+      "print_name": "GREEK SMALL LETTER BETA",
+      "meaning": "Greek beta",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠃",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "print_symbol": "γ",
+      "print_name": "GREEK SMALL LETTER GAMMA",
+      "meaning": "Greek gamma",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠛",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "print_symbol": "δ",
+      "print_name": "GREEK SMALL LETTER DELTA",
+      "meaning": "Greek delta",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠙",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "print_symbol": "ε",
+      "print_name": "GREEK SMALL LETTER EPSILON",
+      "meaning": "Greek epsilon",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠑",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "print_symbol": "ζ",
+      "print_name": "GREEK SMALL LETTER ZETA",
+      "meaning": "Greek zeta",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠵",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "print_symbol": "η",
+      "print_name": "GREEK SMALL LETTER ETA",
+      "meaning": "Greek eta",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠱",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "print_symbol": "θ",
+      "print_name": "GREEK SMALL LETTER THETA",
+      "meaning": "Greek theta",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠹",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "print_symbol": "ι",
+      "print_name": "GREEK SMALL LETTER IOTA",
+      "meaning": "Greek iota",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠊",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "print_symbol": "κ",
+      "print_name": "GREEK SMALL LETTER KAPPA",
+      "meaning": "Greek kappa",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠅",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "print_symbol": "λ",
+      "print_name": "GREEK SMALL LETTER LAMDA",
+      "meaning": "Greek lambda",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠇",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "print_symbol": "μ",
+      "print_name": "GREEK SMALL LETTER MU",
+      "meaning": "Greek mu",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠍",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "print_symbol": "ν",
+      "print_name": "GREEK SMALL LETTER NU",
+      "meaning": "Greek nu",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠝",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "print_symbol": "ξ",
+      "print_name": "GREEK SMALL LETTER XI",
+      "meaning": "Greek xi",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠭",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "print_symbol": "ο",
+      "print_name": "GREEK SMALL LETTER OMICRON",
+      "meaning": "Greek omicron",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠕",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "print_symbol": "π",
+      "print_name": "GREEK SMALL LETTER PI",
+      "meaning": "Greek pi",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠏",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "print_symbol": "ρ",
+      "print_name": "GREEK SMALL LETTER RHO",
+      "meaning": "Greek rho",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 52,
+      "pdf_page": 80,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠗",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "print_symbol": "τ",
+      "print_name": "GREEK SMALL LETTER TAU",
+      "meaning": "Greek tau",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠞",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "print_symbol": "υ",
+      "print_name": "GREEK SMALL LETTER UPSILON",
+      "meaning": "Greek upsilon",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠥",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "print_symbol": "φ",
+      "print_name": "GREEK SMALL LETTER PHI",
+      "meaning": "Greek phi",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠋",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "print_symbol": "χ",
+      "print_name": "GREEK SMALL LETTER CHI",
+      "meaning": "Greek chi",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠯",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "print_symbol": "ψ",
+      "print_name": "GREEK SMALL LETTER PSI",
+      "meaning": "Greek psi",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠽",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "print_symbol": "ω",
+      "print_name": "GREEK SMALL LETTER OMEGA",
+      "meaning": "Greek omega ⠠⠨⠁ Α capital Greek alpha ⠠⠨⠃ Β capital Greek beta ⠠⠨⠛ Γ capital Greek gamma ⠠⠨⠙ Δ capital Greek delta ⠠⠨⠑ Ε capital Greek epsilon ⠠⠨⠵ Ζ capital Greek zeta ⠠⠨⠱ Η capital Greek eta ⠠⠨⠹ Θ capital Greek theta ⠠⠨⠊ Ι capital Greek iota ⠠⠨⠅ Κ capital Greek kappa ⠠⠨⠇ Λ capital Greek lambda ⠠⠨⠍ Μ capital Greek mu ⠠⠨⠝ Ν capital Greek nu ⠠⠨⠭ Ξ capital Greek xi ⠠⠨⠕ Ο capital Greek omicron ⠠⠨⠏ Π capital Greek pi ⠠⠨⠗ Ρ capital Greek rho ⠠⠨⠎ Σ capital Greek sigma ⠠⠨⠞ Τ capital Greek tau ⠠⠨⠥ Υ capital Greek upsilon ⠠⠨⠋ Φ capital Greek phi ⠠⠨⠯ Χ capital Greek chi ⠠⠨⠽ Ψ capital Greek psi ⠠⠨⠺ Ω capital Greek omega",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 53,
+      "pdf_page": 81,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠺",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "print_symbol": "ß",
+      "print_name": "LATIN SMALL LETTER SHARP S",
+      "meaning": "German letter sharp s (eszett) ⠠⠨⠮ ẞ capital German letter sharp s (eszett)",
+      "section": "4.2 English Braille numerals",
+      "printed_page": 54,
+      "pdf_page": 82,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠮",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "section_label_not_in_source",
+          "detail": "the source document heads this section as 'Modifiers', not '4.2 English Braille numerals'; the label is not a citation a reviewer can follow"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "print_symbol": ",",
+      "print_name": "COMMA",
+      "meaning": "comma",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠂",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 81,
+      "print_symbol": ";",
+      "print_name": "SEMICOLON",
+      "meaning": "semicolon",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          3
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠆",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 82,
+      "print_symbol": ":",
+      "print_name": "COLON",
+      "meaning": "colon",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠒",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 83,
+      "print_symbol": ".",
+      "print_name": "FULL STOP",
+      "meaning": "full stop (period, dot, decimal point) ⠲⠲⠲ ... ellipsis",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠲",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 84,
+      "print_symbol": "!",
+      "print_name": "EXCLAMATION MARK",
+      "meaning": "exclamation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠖",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 85,
+      "print_symbol": "?",
+      "print_name": "QUESTION MARK",
+      "meaning": "question mark [also]",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠦",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 86,
+      "print_symbol": "“",
+      "print_name": "LEFT DOUBLE QUOTATION MARK",
+      "meaning": "opening double quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠦",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'“' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "print_symbol": "”",
+      "print_name": "RIGHT DOUBLE QUOTATION MARK",
+      "meaning": "closing double quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠴",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'”' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "print_symbol": "“",
+      "print_name": "LEFT DOUBLE QUOTATION MARK",
+      "meaning": "two-cell opening double quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠘⠦",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'“' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "print_symbol": "”",
+      "print_name": "RIGHT DOUBLE QUOTATION MARK",
+      "meaning": "two-cell closing double quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠘⠴",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'”' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "print_symbol": "‘",
+      "print_name": "LEFT SINGLE QUOTATION MARK",
+      "meaning": "opening single quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠦",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "print_symbol": "’",
+      "print_name": "RIGHT SINGLE QUOTATION MARK",
+      "meaning": "closing single quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠴",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'’' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        },
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "print_symbol": "«",
+      "print_name": "LEFT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "meaning": "left-pointing double angle quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠦",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "print_symbol": "»",
+      "print_name": "RIGHT-POINTING DOUBLE ANGLE QUOTATION MARK",
+      "meaning": "right-pointing double angle quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠴",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "print_symbol": "\"",
+      "print_name": "QUOTATION MARK",
+      "meaning": "nondirectional double quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠶",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "print_symbol": "'",
+      "print_name": "APOSTROPHE",
+      "meaning": "nondirectional single quotation mark",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          3
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠄",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 96,
+      "print_symbol": "’",
+      "print_name": "RIGHT SINGLE QUOTATION MARK",
+      "meaning": "apostrophe",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          3
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠄",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "duplicate_symbol_in_section",
+          "detail": "'’' appears 2 times in '7 Punctuation index'; several readings are possible, meaning decides"
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "print_symbol": "(",
+      "print_name": "LEFT PARENTHESIS",
+      "meaning": "opening parenthesis (round bracket)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠐⠣",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "print_symbol": ")",
+      "print_name": "RIGHT PARENTHESIS",
+      "meaning": "closing parenthesis (round bracket)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠐⠜",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "print_symbol": "[",
+      "print_name": "LEFT SQUARE BRACKET",
+      "meaning": "opening square bracket",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠣",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "print_symbol": "]",
+      "print_name": "RIGHT SQUARE BRACKET",
+      "meaning": "closing square bracket",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠜",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "print_symbol": "<",
+      "print_name": "LESS-THAN SIGN",
+      "meaning": "opening angle bracket",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠈⠣",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "print_symbol": ">",
+      "print_name": "GREATER-THAN SIGN",
+      "meaning": "closing angle bracket",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠈⠜",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "print_symbol": "{",
+      "print_name": "LEFT CURLY BRACKET",
+      "meaning": "opening curly bracket (brace bracket)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠣",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "print_symbol": "}",
+      "print_name": "RIGHT CURLY BRACKET",
+      "meaning": "closing curly bracket (brace bracket)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠜",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "print_symbol": "/",
+      "print_name": "SOLIDUS",
+      "meaning": "solidus (forward slash)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠌",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "print_symbol": "\\",
+      "print_name": "REVERSE SOLIDUS",
+      "meaning": "reverse solidus (backslash)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠸⠡",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "print_symbol": "-",
+      "print_name": "HYPHEN-MINUS",
+      "meaning": "hyphen",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          3,
+          6
+        ]
+      ],
+      "cell_count": 1,
+      "braille": "⠤",
+      "classification": "MATCH",
+      "issues": []
+    },
+    {
+      "index": 108,
+      "print_symbol": "–",
+      "print_name": "EN DASH",
+      "meaning": "dash (when distinguished from hyphen(s) in print)",
+      "section": "7 Punctuation index",
+      "printed_page": 75,
+      "pdf_page": 103,
+      "cells": [
+        [
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠠⠤",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "print_symbol": "_",
+      "print_name": "LOW LINE",
+      "meaning": "low line (underscore)",
+      "section": "7 Punctuation index",
+      "printed_page": 76,
+      "pdf_page": 104,
+      "cells": [
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "cell_count": 2,
+      "braille": "⠨⠤",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "contextual_composition",
+          "detail": "multi-cell record: an indicator composition (capital sign, number sign, quotation indicator) rather than an atomic symbol mapping, so Grade 1, Grade 2 and position rules apply"
+        }
+      ]
+    }
+  ],
+  "unparsed": [
+    {
+      "pdf_page": 74,
+      "braille": "⠘⠸⠂",
+      "reason": "could not identify a print symbol in 'first transcriber-defined modifier on following letter'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'first transcriber-defined modifier on following letter'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 74,
+      "braille": "⠘⠸⠆",
+      "reason": "could not identify a print symbol in 'second transcriber-defined modifier on following letter'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'second transcriber-defined modifier on following letter'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 74,
+      "braille": "⠘⠸⠤",
+      "reason": "could not identify a print symbol in 'third transcriber-defined modifier on following letter'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'third transcriber-defined modifier on following letter'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 76,
+      "braille": "⠠⠍⠁⠓⠁⠇⠲",
+      "reason": "could not identify a print symbol in 'Săpânța, Romania ⠠⠎⠈⠬⠁⠏⠘⠩⠁⠝⠘⠸⠂⠞⠁⠂ ⠠⠗⠕⠍⠁⠝⠊⠁ [In this example, ⠘⠸⠂ represents a comma under the following letter.] Ħaġar Qim in Malta ⠠⠈⠒⠓⠁⠘⠸⠆⠛⠜ ⠠⠟⠊⠍ ⠔ ⠠⠍⠁⠇⠞⠁ [In this example, ⠘⠸⠆ represents a dot above the following letter.]'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'Săpânța, Romania ⠠⠎⠈⠬⠁⠏⠘⠩⠁⠝⠘⠸⠂⠞⠁⠂ ⠠⠗⠕⠍⠁⠝⠊⠁ [In this example, ⠘⠸⠂ represents a comma under the following letter.] Ħaġar Qim in Malta ⠠⠈⠒⠓⠁⠘⠸⠆⠛⠜ ⠠⠟⠊⠍ ⠔ ⠠⠍⠁⠇⠞⠁ [In this example, ⠘⠸⠆ represents a dot above the following letter.]'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 77,
+      "braille": "⠁⠒⠢⠞⠎",
+      "reason": "no description found",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "no description found"
+        }
+      ]
+    },
+    {
+      "pdf_page": 77,
+      "braille": "⠁⠒⠢⠞⠎",
+      "reason": "no description found",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "no description found"
+        }
+      ]
+    },
+    {
+      "pdf_page": 78,
+      "braille": "⠘⠖",
+      "reason": "could not identify a print symbol in 'ligature indicator ⠠⠘⠖ ligature indicator where only following letter is capitalised'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'ligature indicator ⠠⠘⠖ ligature indicator where only following letter is capitalised'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 81,
+      "braille": "⠨⠎",
+      "reason": "could not identify a print symbol in 'ς or σ Greek sigma'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'ς or σ Greek sigma'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠐⠣",
+      "reason": "could not identify a print symbol in 'multi-line opening parenthesis (round bracket) (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line opening parenthesis (round bracket) (see'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠐⠜",
+      "reason": "could not identify a print symbol in 'multi-line closing parenthesis (round bracket) (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line closing parenthesis (round bracket) (see'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠨⠣",
+      "reason": "could not identify a print symbol in 'multi-line opening square bracket (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line opening square bracket (see'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠨⠜",
+      "reason": "could not identify a print symbol in 'multi-line closing square bracket (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line closing square bracket (see'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠸⠣",
+      "reason": "could not identify a print symbol in 'multi-line opening curly bracket (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line opening curly bracket (see'"
+        }
+      ]
+    },
+    {
+      "pdf_page": 104,
+      "braille": "⠠⠸⠜",
+      "reason": "could not identify a print symbol in 'multi-line closing curly bracket (see'",
+      "classification": "REVIEW_REQUIRED",
+      "issues": [
+        {
+          "class": "REVIEW_REQUIRED",
+          "code": "source_row_not_extracted",
+          "detail": "could not identify a print symbol in 'multi-line closing curly bracket (see'"
+        }
+      ]
+    }
+  ]
+}

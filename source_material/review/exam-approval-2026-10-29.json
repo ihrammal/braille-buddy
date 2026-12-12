@@ -1,0 +1,15 @@
+{
+  "sheet": "review_for_iman\\08-نطاق-الاختبارات-بعد-التصحيح.txt",
+  "archived_sheet": "source_material\\review_archive\\iman-2026-10-29\\08-نطاق-الاختبارات-بعد-التصحيح.txt",
+  "sha256": "95e8788da0997eff303a8c7a76f122ccab749bfc053971115abe2ef4d51447c3",
+  "applied": [
+    "exam-course-ar-grade2",
+    "exam-course-ar-math",
+    "exam-course-ar-science",
+    "exam-course-en-math"
+  ],
+  "reviewer": "إيمان رمال",
+  "confirmation_date": "2026-10-29",
+  "confirmation": "Iman confirmed in chat on 2026-10-29: \"ok sheet 8 is done, you can proceed\". The original sheet has four individual موافق decisions; reviewer/date fields are blank and remain unchanged.",
+  "sheet_reviewer_date_fields": "blank; not edited"
+}

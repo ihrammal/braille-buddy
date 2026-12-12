@@ -1,0 +1,227 @@
+{
+  "id": "ar-g2-23",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 23,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 14",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-22"
+  ],
+  "symbols": [
+    "نحو",
+    "ناسب",
+    "نفس",
+    "ناحية",
+    "نعم",
+    "هناك",
+    "هكذا",
+    "هذا"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "نحو",
+      "body": "نحو: 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 117."
+    },
+    {
+      "kind": "explanation",
+      "title": "ناسب",
+      "body": "ناسب: 4 ثم 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 118."
+    },
+    {
+      "kind": "explanation",
+      "title": "نفس",
+      "body": "نفس: 5 ثم 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 119."
+    },
+    {
+      "kind": "explanation",
+      "title": "ناحية",
+      "body": "ناحية: 4-5 ثم 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 120."
+    },
+    {
+      "kind": "explanation",
+      "title": "نعم",
+      "body": "نعم: 4-5-6 ثم 1-3-4-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 25؛ المطبوعة 12؛ جدول الاختصارات، الصف الأصلي 121."
+    },
+    {
+      "kind": "explanation",
+      "title": "هناك",
+      "body": "هناك: 1-2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 122."
+    },
+    {
+      "kind": "explanation",
+      "title": "هكذا",
+      "body": "هكذا: 4 ثم 1-2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 123."
+    },
+    {
+      "kind": "explanation",
+      "title": "هذا",
+      "body": "هذا: 5 ثم 1-2-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 26؛ المطبوعة 13؛ جدول الاختصارات، الصف الأصلي 124."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-23-write-1",
+      "type": "write",
+      "symbol": "نحو",
+      "solution": [
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-006-018",
+      "question": "اكتب خلايا الرمز المنفرد: نحو.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: نحو.",
+      "explanation": "نحو: 1-3-4-5."
+    },
+    {
+      "id": "ar-g2-23-write-2",
+      "type": "write",
+      "symbol": "ناسب",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-006-019",
+      "question": "اكتب خلايا الرمز المنفرد: ناسب.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ناسب.",
+      "explanation": "ناسب: 4 ثم 1-3-4-5."
+    },
+    {
+      "id": "ar-g2-23-write-3",
+      "type": "write",
+      "symbol": "نفس",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-006-020",
+      "question": "اكتب خلايا الرمز المنفرد: نفس.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: نفس.",
+      "explanation": "نفس: 5 ثم 1-3-4-5."
+    },
+    {
+      "id": "ar-g2-23-write-4",
+      "type": "write",
+      "symbol": "ناحية",
+      "solution": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-006-021",
+      "question": "اكتب خلايا الرمز المنفرد: ناحية.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ناحية.",
+      "explanation": "ناحية: 4-5 ثم 1-3-4-5."
+    },
+    {
+      "id": "ar-g2-23-write-5",
+      "type": "write",
+      "symbol": "نعم",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-006-022",
+      "question": "اكتب خلايا الرمز المنفرد: نعم.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: نعم.",
+      "explanation": "نعم: 4-5-6 ثم 1-3-4-5."
+    },
+    {
+      "id": "ar-g2-23-write-6",
+      "type": "write",
+      "symbol": "هناك",
+      "solution": [
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-001",
+      "question": "اكتب خلايا الرمز المنفرد: هناك.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: هناك.",
+      "explanation": "هناك: 1-2-5."
+    },
+    {
+      "id": "ar-g2-23-write-7",
+      "type": "write",
+      "symbol": "هكذا",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-002",
+      "question": "اكتب خلايا الرمز المنفرد: هكذا.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: هكذا.",
+      "explanation": "هكذا: 4 ثم 1-2-5."
+    },
+    {
+      "id": "ar-g2-23-write-8",
+      "type": "write",
+      "symbol": "هذا",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-007-003",
+      "question": "اكتب خلايا الرمز المنفرد: هذا.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: هذا.",
+      "explanation": "هذا: 5 ثم 1-2-5."
+    }
+  ]
+}

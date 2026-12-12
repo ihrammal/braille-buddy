@@ -1,0 +1,60 @@
+{
+  "id": "en-g2-02",
+  "language": "en",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 2,
+  "standard": "ueb",
+  "title": "Groupsigns for letter pairs",
+  "objective": "Read and write the common letter-pair contractions.",
+  "introduction": "Groupsigns are the contractions you will meet first. Each one stands for two or three letters and can usually be used anywhere inside a word.",
+  "difficulty": 3,
+  "estimated_minutes": 18,
+  "symbols": ["ch", "sh", "wh", "ou", "ow", "ed", "er", "en", "in", "st", "ar", "ing"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Reading a groupsign",
+      "body": "Touch the contraction cell, say the letters it stands for, then continue. ch is dots 1 and 6. sh is dots 1, 4 and 6. th is dots 1, 4, 5 and 6. wh is dots 1, 5 and 6."
+    },
+    {
+      "kind": "explanation",
+      "title": "The two-sided signs",
+      "body": "Some signs look alike but mean different letters depending on where they appear. th may not be used at the start of a word, but st may be used anywhere. The reference section lists the condition for every sign."
+    },
+    {
+      "kind": "reading",
+      "title": "Read contracted words",
+      "body": "Read the words and say each contraction in full, not as a single sound, until it becomes automatic."
+    },
+    {
+      "kind": "writing",
+      "title": "Write contracted words",
+      "body": "Type one cell for the contraction, then carry on with the rest of the word."
+    }
+  ],
+  "examples": [
+    { "print": "child" },
+    { "print": "mother" },
+    { "print": "which" },
+    { "print": "house" },
+    { "print": "student" },
+    { "print": "car" }
+  ],
+  "exercises": [
+    { "id": "en-g2-02-e1", "type": "learn", "symbol": "ch" },
+    { "id": "en-g2-02-e2", "type": "learn", "symbol": "th" },
+    { "id": "en-g2-02-e3", "type": "learn", "symbol": "ow" },
+    { "id": "en-g2-02-e4", "type": "learn", "symbol": "ing" },
+    { "id": "en-g2-02-e5", "type": "identify", "symbol": "ch", "choices": ["ch", "sh", "th", "wh"] },
+    { "id": "en-g2-02-e6", "type": "identify", "symbol": "ow", "choices": ["ou", "ow", "ed", "er"] },
+    { "id": "en-g2-02-e7", "type": "identify", "symbol": "st", "choices": ["ar", "in", "st", "en"] },
+    { "id": "en-g2-02-e8", "type": "read", "text": "much" },
+    { "id": "en-g2-02-e9", "type": "read", "text": "school" },
+    { "id": "en-g2-02-e10", "type": "read", "text": "teacher" },
+    { "id": "en-g2-02-e11", "type": "write", "text": "ship" },
+    { "id": "en-g2-02-e12", "type": "write", "text": "going" },
+    { "id": "en-g2-02-e13", "type": "error_correction", "symbol": "ch" }
+  ],
+  "review": { "reinforce": ["ch", "sh", "th", "ow", "ing"] }
+}

@@ -1,0 +1,258 @@
+{
+  "id": "ar-sci-13",
+  "language": "ar",
+  "category": "science",
+  "level": "science",
+  "order": 13,
+  "standard": "arabic_2002",
+  "title": "رموز العناصر الكيميائية — 4",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم رمز كل عنصر منفردًا، بما فيه خلية التمييز في بدايته. الصيغ الكيميائية والأيونات تحتاج دروسًا مستقلة.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-sci-12"
+  ],
+  "symbols": [
+    "نحاس — Cu",
+    "ديسبروزيوم — Dy",
+    "إربيوم — Er",
+    "أينشتاينيوم — Es",
+    "يوروبيوم — Eu",
+    "فلور — F",
+    "حديد — Fe",
+    "فرميوم — Fm"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "نحاس — Cu",
+      "body": "نحاس — Cu: 5 ثم 1-4 ثم 1-3-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 25."
+    },
+    {
+      "kind": "explanation",
+      "title": "ديسبروزيوم — Dy",
+      "body": "ديسبروزيوم — Dy: 5 ثم 1-4-5 ثم 1-3-4-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 26."
+    },
+    {
+      "kind": "explanation",
+      "title": "إربيوم — Er",
+      "body": "إربيوم — Er: 5 ثم 1-5 ثم 1-2-3-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 27."
+    },
+    {
+      "kind": "explanation",
+      "title": "أينشتاينيوم — Es",
+      "body": "أينشتاينيوم — Es: 5 ثم 1-5 ثم 2-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 28."
+    },
+    {
+      "kind": "explanation",
+      "title": "يوروبيوم — Eu",
+      "body": "يوروبيوم — Eu: 5 ثم 1-5 ثم 1-3-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 29."
+    },
+    {
+      "kind": "explanation",
+      "title": "فلور — F",
+      "body": "فلور — F: 6 ثم 1-2-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 30."
+    },
+    {
+      "kind": "explanation",
+      "title": "حديد — Fe",
+      "body": "حديد — Fe: 5 ثم 1-2-4 ثم 1-5. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 31."
+    },
+    {
+      "kind": "explanation",
+      "title": "فرميوم — Fm",
+      "body": "فرميوم — Fm: 5 ثم 1-2-4 ثم 1-3-4. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 67؛ المطبوعة 54؛ جدول العناصر، الصف الأصلي 32."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-sci-13-write-1",
+      "type": "write",
+      "symbol": "نحاس — Cu",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-025",
+      "question": "اكتب خلايا الرمز المنفرد: نحاس — Cu.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: نحاس — Cu.",
+      "explanation": "نحاس — Cu: 5 ثم 1-4 ثم 1-3-6."
+    },
+    {
+      "id": "ar-sci-13-write-2",
+      "type": "write",
+      "symbol": "ديسبروزيوم — Dy",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-026",
+      "question": "اكتب خلايا الرمز المنفرد: ديسبروزيوم — Dy.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ديسبروزيوم — Dy.",
+      "explanation": "ديسبروزيوم — Dy: 5 ثم 1-4-5 ثم 1-3-4-5-6."
+    },
+    {
+      "id": "ar-sci-13-write-3",
+      "type": "write",
+      "symbol": "إربيوم — Er",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-027",
+      "question": "اكتب خلايا الرمز المنفرد: إربيوم — Er.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: إربيوم — Er.",
+      "explanation": "إربيوم — Er: 5 ثم 1-5 ثم 1-2-3-5."
+    },
+    {
+      "id": "ar-sci-13-write-4",
+      "type": "write",
+      "symbol": "أينشتاينيوم — Es",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-028",
+      "question": "اكتب خلايا الرمز المنفرد: أينشتاينيوم — Es.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: أينشتاينيوم — Es.",
+      "explanation": "أينشتاينيوم — Es: 5 ثم 1-5 ثم 2-3-4."
+    },
+    {
+      "id": "ar-sci-13-write-5",
+      "type": "write",
+      "symbol": "يوروبيوم — Eu",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-029",
+      "question": "اكتب خلايا الرمز المنفرد: يوروبيوم — Eu.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: يوروبيوم — Eu.",
+      "explanation": "يوروبيوم — Eu: 5 ثم 1-5 ثم 1-3-6."
+    },
+    {
+      "id": "ar-sci-13-write-6",
+      "type": "write",
+      "symbol": "فلور — F",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-030",
+      "question": "اكتب خلايا الرمز المنفرد: فلور — F.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: فلور — F.",
+      "explanation": "فلور — F: 6 ثم 1-2-4."
+    },
+    {
+      "id": "ar-sci-13-write-7",
+      "type": "write",
+      "symbol": "حديد — Fe",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-031",
+      "question": "اكتب خلايا الرمز المنفرد: حديد — Fe.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: حديد — Fe.",
+      "explanation": "حديد — Fe: 5 ثم 1-2-4 ثم 1-5."
+    },
+    {
+      "id": "ar-sci-13-write-8",
+      "type": "write",
+      "symbol": "فرميوم — Fm",
+      "solution": [
+        [
+          5
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "arabic-chemical-elements-review-001-032",
+      "question": "اكتب خلايا الرمز المنفرد: فرميوم — Fm.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: فرميوم — Fm.",
+      "explanation": "فرميوم — Fm: 5 ثم 1-2-4 ثم 1-3-4."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+نطاق الاختبارات بعد تطبيق مراجعة 28 أكتوبر 2026
+الموافقات السابقة محفوظة. نطلب مراجعة التغييرات فقط؛ لا تعيدي اعتماد الخلايا أو التصميم.
+أضيفت الإجابات التي اعتمدتها وأعيد بناء درسي الدرجة الثانية. تغيرت بصمات المسارات أدناه.
+تفاصيل الأسئلة الحالية: artifacts/exam-question-bank-review.txt
+اسم المراجعة: 
+تاريخ المراجعة: 
+
+المعرف: exam-course-ar-grade2
+البصمة: 417c622c021025ed112f1af93da0f641cf99d65cc07371384d007055f9f74084
+المسار: ar/grade2
+عدد الأسئلة: 35؛ بنك الأسئلة: 258
+الدروس: ar-g2-01, ar-g2-02, ar-g2-10, ar-g2-11, ar-g2-12, ar-g2-13, ar-g2-14, ar-g2-15, ar-g2-16, ar-g2-17, ar-g2-18, ar-g2-19, ar-g2-20, ar-g2-21, ar-g2-22, ar-g2-23, ar-g2-24, ar-g2-25, ar-g2-26, ar-g2-27, ar-g2-28, ar-g2-29, ar-g2-30, ar-g2-31, ar-g2-32, ar-g2-33, ar-g2-34, ar-g2-35, ar-g2-36, ar-g2-37, ar-g2-38, ar-g2-39, ar-g2-40, ar-g2-41, ar-g2-42
+القرار: موافق
+الملاحظات: 
+
+المعرف: exam-course-ar-math
+البصمة: 0c69a9cc60da0e467502cd06336a2b2618b3fc9160bc43c1afabb2caef05a3c1
+المسار: ar/math
+عدد الأسئلة: 22؛ بنك الأسئلة: 156
+الدروس: ar-math-01, ar-math-02, ar-math-10, ar-math-11, ar-math-12, ar-math-13, ar-math-14, ar-math-15, ar-math-16, ar-math-17, ar-math-18, ar-math-19, ar-math-20, ar-math-21, ar-math-22, ar-math-23, ar-math-24, ar-math-25, ar-math-26, ar-math-27, ar-math-28, ar-math-29
+القرار: موافق
+الملاحظات: 
+
+المعرف: exam-course-ar-science
+البصمة: 1cce5a23f39d4a13342793da26b6d0ee4229d6d255abee92969c0d6c7cfe7af4
+المسار: ar/science
+عدد الأسئلة: 29؛ بنك الأسئلة: 231
+الدروس: ar-sci-01, ar-sci-10, ar-sci-11, ar-sci-12, ar-sci-13, ar-sci-14, ar-sci-15, ar-sci-16, ar-sci-17, ar-sci-18, ar-sci-19, ar-sci-20, ar-sci-21, ar-sci-22, ar-sci-23, ar-sci-24, ar-sci-25, ar-sci-26, ar-sci-27, ar-sci-28, ar-sci-29, ar-sci-30, ar-sci-31, ar-sci-32, ar-sci-33, ar-sci-34, ar-sci-35, ar-sci-36, ar-sci-37
+القرار: موافق
+الملاحظات: 
+
+المعرف: exam-course-en-math
+البصمة: db5224538e3bdade4381926f6e53bee10da0c4a19ba7024888f4bf7986440ec0
+المسار: en/math
+عدد الأسئلة: 20؛ بنك الأسئلة: 22
+الدروس: en-math-01, en-math-02, en-math-03
+القرار: موافق
+الملاحظات: 
+

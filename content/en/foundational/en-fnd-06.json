@@ -1,0 +1,89 @@
+{
+  "id": "en-fnd-06",
+  "language": "en",
+  "category": "foundational",
+  "level": "foundational",
+  "order": 6,
+  "standard": "ueb",
+  "title": "Reading with your fingers",
+  "objective": "Adopt a light, steady, left-to-right touch for reading Braille.",
+  "introduction": "Good Braille reading uses light pressure and a smooth sweep. The fingertips rest just firmly enough to feel the dots, and the hands move from left to right along the line.",
+  "difficulty": 2,
+  "estimated_minutes": 7,
+  "symbols": [],
+  "curriculum_class": "draft_foundational",
+  "objectives": [
+    "Use a light touch over the dots",
+    "Sweep steadily from left to right along a line"
+  ],
+  "prerequisites": ["en-fnd-05"],
+  "paired_lesson_id": "ar-fnd-06",
+  "assessment_criteria": [
+    "Presses lightly enough to feel dots without flattening them",
+    "Keeps most of the movement in the left-to-right direction"
+  ],
+  "teacher_guidance": "Teacher and learner can compare touches on the same text: press too hard and the dots soon wear; press too softly and the dots are missed. A steady sweep matters more than speed at this stage, and re-reading a line is normal.",
+  "pedagogical_sources": [
+    {
+      "source_id": "braille_brain_ueb_foundation",
+      "location": "Unit 1 - Braille Letters and Numbers, Reading Workout"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Light touch",
+      "body": "Press just firmly enough to feel each dot. Heavy pressure flattens the paper and slows the hand down."
+    },
+    {
+      "kind": "explanation",
+      "title": "Steady sweep",
+      "body": "Move the fingertips smoothly from left to right, reading one cell after another. Do not zigzag or skip back and forth inside the line."
+    },
+    {
+      "kind": "note",
+      "title": "Slow is normal",
+      "body": "New readers often need to re-read a line to be sure. That is expected at the start and improves steadily with practice."
+    }
+  ],
+  "examples": [
+    { "note": "Light pressure keeps the dots readable" },
+    { "note": "Sweep steadily from left to right" },
+    { "note": "Re-reading a line at first is normal" }
+  ],
+  "exercises": [
+    {
+      "id": "en-fnd-06-e1",
+      "type": "multiple_choice",
+      "question": "How hard should you press while reading Braille?",
+      "choices": ["Just enough to feel the dots", "As hard as possible", "Hard enough to flatten the paper", "With no contact at all"],
+      "answer": "Just enough to feel the dots",
+      "explanation": "Light pressure is enough, and heavy pressure wears the dots."
+    },
+    {
+      "id": "en-fnd-06-e2",
+      "type": "multiple_choice",
+      "question": "Which way should your fingers sweep along a line?",
+      "choices": ["Left to right", "Right to left", "Top to bottom", "In circles"],
+      "answer": "Left to right",
+      "explanation": "The steady sweep of reading is left to right."
+    },
+    {
+      "id": "en-fnd-06-e3",
+      "type": "multiple_choice",
+      "question": "At the end of a line, what should you do?",
+      "choices": ["Move to the next line and keep sweeping", "Go back to the start of the same line", "Stop reading", "Skip the next line"],
+      "answer": "Move to the next line and keep sweeping",
+      "explanation": "After a line ends, the reader drops to the next line and continues."
+    },
+    {
+      "id": "en-fnd-06-e4",
+      "type": "multiple_choice",
+      "question": "When you are just learning, slow and occasional re-reading is what?",
+      "choices": ["Normal and expected", "A sign of failure", "Only for sighted readers", "Against the rules"],
+      "answer": "Normal and expected",
+      "explanation": "New readers re-read lines; the habit fades with practice."
+    }
+  ],
+  "review": { "reinforce": [] }
+}

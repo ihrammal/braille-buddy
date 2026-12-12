@@ -1,0 +1,29 @@
+# The sdist carries the read-only resources.  A wheel does not: setuptools can
+# only place package data inside a package, and the standards, lessons and
+# translations sit beside ``app`` rather than inside it.  Distribution is
+# therefore the PyInstaller bundle, which bundles all of them - see
+# braillebuddy.spec.  For a source checkout or a portable copy, set
+# BRAILLEBUDDY_RESOURCE_ROOT to the folder that holds these three directories.
+
+include pyproject.toml
+include requirements.txt
+include braillebuddy.spec
+include README.md
+include ARCHITECTURE.md
+include ACCESSIBILITY.md
+include BRAILLE_STANDARDS.md
+include DEVELOPMENT.md
+include TESTING.md
+
+recursive-include app *.py *.sql
+include app/py.typed
+
+recursive-include locales *.json
+recursive-include standards *.json *.md
+recursive-include content *.json *.md
+
+recursive-include scripts *.py
+recursive-include tests *.py
+
+global-exclude __pycache__
+global-exclude *.py[cod]

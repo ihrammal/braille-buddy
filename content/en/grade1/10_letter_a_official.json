@@ -1,0 +1,83 @@
+{
+  "id": "en-g1-10",
+  "language": "en",
+  "category": "grade1",
+  "level": "grade1",
+  "order": 10,
+  "standard": "ueb",
+  "title": "The letter a (official)",
+  "objective": "Read and write the letter a from its verified UEB 2024 mapping: one cell, dot 1.",
+  "introduction": "This is the first official lesson. It teaches one verified mapping: the letter a is a single cell with only dot 1, the upper-left dot, raised.",
+  "curriculum_class": "official",
+  "release_class": "official",
+  "required_mappings": [
+    { "standard": "ueb", "entry_id": "letters-000-a", "symbol": "a" }
+  ],
+  "difficulty": 1,
+  "estimated_minutes": 8,
+  "symbols": ["a"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "The letter a",
+      "body": "The letter a is written as a single cell with one raised dot: dot 1, the upper-left dot of the six-dot cell. It is described as dot 1."
+    },
+    {
+      "kind": "demonstration",
+      "title": "Feel the cell",
+      "body": "Place one raised dot in the top of the left-hand column. There is no dot below it and nothing in the right-hand column. That cell is the letter a."
+    },
+    {
+      "kind": "reading",
+      "title": "Read it",
+      "body": "When you meet a single cell with only dot 1 raised, the letter is a. Say the letter, then move to the next cell."
+    },
+    {
+      "kind": "writing",
+      "title": "Write it",
+      "body": "Write dot 1 alone, then move to the next cell. Exactly one raised dot, no second dot underneath."
+    },
+    {
+      "kind": "note",
+      "title": "Verified mapping",
+      "body": "This lesson depends on standards row letters-000-a, verified by human review against the Rules of Unified English Braille, Third Edition, 2024, section 4.1 English alphabet, printed page 45."
+    }
+  ],
+  "examples": [
+    { "print": "a", "note": "⠁ dot 1" }
+  ],
+  "exercises": [
+    {
+      "id": "en-g1-10-e1",
+      "type": "learn",
+      "symbol": "a",
+      "explanation": "The letter a is one raised dot: dot 1."
+    },
+    {
+      "id": "en-g1-10-e2",
+      "type": "identify",
+      "symbol": "a",
+      "choices": ["a", "b", "c", "e"],
+      "explanation": "A single cell with only dot 1 raised is a."
+    },
+    {
+      "id": "en-g1-10-e3",
+      "type": "read",
+      "text": "aa",
+      "explanation": "Two a cells: each cell is dot 1."
+    },
+    {
+      "id": "en-g1-10-e4",
+      "type": "write",
+      "text": "a",
+      "hints": ["Start with dot 1.", "No other dot is raised."]
+    },
+    {
+      "id": "en-g1-10-e5",
+      "type": "error_correction",
+      "symbol": "a",
+      "explanation": "The letter a needs only dot 1."
+    }
+  ],
+  "review": { "reinforce": ["a"] }
+}

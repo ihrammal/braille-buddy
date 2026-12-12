@@ -1,0 +1,16 @@
+{
+  "standard": "nemeth",
+  "name": "Nemeth Braille Code for Mathematics and Science Notation",
+  "language": "nemeth",
+  "edition": "The Nemeth Braille Code for Mathematics and Science Notation 2022",
+  "authority": "Braille Authority of North America (BANA)",
+  "dataset_version": "1.0.0",
+  "last_verified": "",
+  "is_sample": false,
+  "verification": "provisional",
+  "languages": [
+    "nemeth"
+  ],
+  "sources": [],
+  "notes": "Every row cites its rule and PDF page. All rows are provisional until Iman signs review_for_iman/nemeth_2022_review_sheet.txt."
+}

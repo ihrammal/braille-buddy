@@ -1,0 +1,309 @@
+{
+  "id": "en-math-03",
+  "language": "en",
+  "category": "math",
+  "level": "math",
+  "order": 3,
+  "standard": "ueb",
+  "title": "Fractions, decimals, percent and roots",
+  "objective": "Read the notation for fractions, decimal points, percent, ratios and square roots.",
+  "introduction": "These notations add extra cells before or after the number. Learning them makes equations much easier to read.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    ".",
+    "%",
+    "/",
+    "√",
+    "²"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Decimals and percentages",
+      "body": "The decimal point is dots 2-5-6. Numeric mode continues through the decimal point and comma. Percent is a two-cell sign: dots 4-6 followed by dots 3-5-6. For example, 50% is numeric indicator, digit 5, digit 0, then the two-cell percent sign. Sources: UEB 2024 sections 6 and 3.21, PDF pages 93-94 and 64."
+    },
+    {
+      "kind": "explanation",
+      "title": "Linear fractions",
+      "body": "When print uses an ordinary slash, as in 3/8, use the two-cell solidus: dots 4-5-6 followed by dots 3-4. The denominator starts with a new numeric indicator. This differs from a stacked numeric fraction, whose fraction line is dots 3-4 and does not end numeric mode. Source: section 11.3.3, printed page 183, PDF page 211."
+    },
+    {
+      "kind": "explanation",
+      "title": "Square roots and powers",
+      "body": "A square root needs both an opening and a closing radical sign. The complete example sqrt(9), printed as a square-root sign followed by 9, is grade 1 symbol indicator, opening radical (dots 1-4-6), numeric indicator, digit 9, and closing radical (dots 3-4-6). A superscript such as the 2 in a squared uses a level-change-up sign and a numeric indicator. A printed caret and underscore are ordinary print signs; they are not substitutes for UEB superscript and subscript indicators. Sources: sections 11.4-11.5, PDF pages 212-214."
+    }
+  ],
+  "examples": [
+    {
+      "print": "3.5"
+    },
+    {
+      "print": "50%"
+    },
+    {
+      "print": "3/8"
+    },
+    {
+      "print": "√9"
+    },
+    {
+      "print": "a²"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "en-math-03-e1",
+      "type": "learn",
+      "symbol": "%"
+    },
+    {
+      "id": "en-math-03-e2",
+      "type": "learn",
+      "symbol": "."
+    },
+    {
+      "id": "en-math-03-e3",
+      "type": "learn",
+      "symbol": "√"
+    },
+    {
+      "id": "en-math-03-e4",
+      "type": "identify",
+      "symbol": "%",
+      "choices": [
+        "%",
+        ".",
+        ":",
+        "√"
+      ]
+    },
+    {
+      "id": "en-math-03-e5",
+      "type": "read",
+      "text": "3.5"
+    },
+    {
+      "id": "en-math-03-e6",
+      "type": "read",
+      "text": "50%"
+    },
+    {
+      "id": "en-math-03-e7",
+      "type": "write",
+      "text": "12.5",
+      "include_indicators": true
+    },
+    {
+      "id": "en-math-03-e8",
+      "type": "error_correction",
+      "symbol": "%"
+    },
+    {
+      "id": "en-math-03-e9",
+      "type": "read",
+      "text": "3/8"
+    },
+    {
+      "id": "en-math-03-e10",
+      "type": "read",
+      "text": "√9"
+    },
+    {
+      "id": "en-math-03-e11",
+      "type": "write",
+      "text": "a²",
+      "include_indicators": true
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-007-write",
+      "type": "write",
+      "symbol": "7 + 2 = 9",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [],
+        [
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-context-20261022-007",
+      "question": "Write the complete sequence: 7 + 2 = 9",
+      "audio_text": "7 + 2 = 9",
+      "explanation": "Exact instructor-reviewed answer; preserve blank cells."
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-008-write",
+      "type": "write",
+      "symbol": "2/5",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-context-20261022-008",
+      "question": "Write the complete sequence: 2/5",
+      "audio_text": "2/5",
+      "explanation": "Exact instructor-reviewed answer; preserve blank cells."
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-009-write",
+      "type": "write",
+      "symbol": "3^2",
+      "solution": [
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-context-20261022-009",
+      "question": "Write the complete sequence: 3^2",
+      "audio_text": "3^2",
+      "explanation": "Exact instructor-reviewed answer; preserve blank cells."
+    },
+    {
+      "id": "reviewed-context-release-context-20261022-010-write",
+      "type": "write",
+      "symbol": "√25",
+      "solution": [
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "reviewed-context-release-context-20261022-010",
+      "question": "Write the complete sequence: √25",
+      "audio_text": "√25",
+      "explanation": "Exact instructor-reviewed answer; preserve blank cells."
+    }
+  ],
+  "review": {
+    "reinforce": [
+      ".",
+      "%",
+      "/",
+      "√",
+      "²"
+    ]
+  }
+}

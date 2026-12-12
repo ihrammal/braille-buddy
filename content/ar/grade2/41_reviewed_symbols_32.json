@@ -1,0 +1,47 @@
+{
+  "id": "ar-g2-41",
+  "language": "ar",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 41,
+  "standard": "arabic_2002",
+  "title": "اختصارات منفردة — 32",
+  "objective": "التعرف على الرموز المعروضة وكتابة جميع خلاياها بالترتيب الصحيح.",
+  "introduction": "نتعلم خلايا الاختصار المعروض منفردًا. لا نطبّق في هذا الدرس قواعد الاختصار داخل الكلمات أو الجمل.",
+  "difficulty": 3,
+  "estimated_minutes": 12,
+  "curriculum_class": "draft_mapping_dependent",
+  "release_class": "development",
+  "prerequisites": [
+    "ar-g2-40"
+  ],
+  "symbols": [
+    "ون"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "ون",
+      "body": "ون: 4-5-6. اقرأ الخلايا من اليسار إلى اليمين. المصدر: الملف صفحة 31؛ المطبوعة 18؛ جدول الاختصارات، الصف الأصلي 252."
+    }
+  ],
+  "examples": [],
+  "exercises": [
+    {
+      "id": "ar-g2-41-write-1",
+      "type": "write",
+      "symbol": "ون",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "arabic-contractions-review-012-021",
+      "question": "اكتب خلايا الرمز المنفرد: ون.",
+      "audio_text": "اكتب خلايا الرمز المنفرد: ون.",
+      "explanation": "ون: 4-5-6."
+    }
+  ]
+}

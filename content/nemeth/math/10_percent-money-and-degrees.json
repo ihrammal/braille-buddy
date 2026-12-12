@@ -1,0 +1,469 @@
+{
+  "id": "nm-math-10",
+  "language": "nemeth",
+  "category": "math",
+  "level": "math",
+  "order": 10,
+  "standard": "nemeth",
+  "title": "Percent, money and degrees",
+  "objective": "Write percent, the dollar and cent signs, and degrees.",
+  "introduction": "Several common signs are written with dot 4 in front of a letter or digit.",
+  "difficulty": 4,
+  "estimated_minutes": 15,
+  "symbols": [
+    "%",
+    "$",
+    "¢",
+    "∞",
+    "!",
+    "′",
+    "∴",
+    "90° + 90° = 180°",
+    "80%–90%",
+    "$1,378.07"
+  ],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Percent and money",
+      "body": "Percent is dot 4 then dots 3-5-6. The dollar sign is dot 4 then the letter s, and the cent sign is dot 4 then the letter c. (Rule 23, PDF page 307.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Degrees",
+      "body": "The degree sign is a superscript hollow dot: the superscript indicator, then dots 4-6 and 1-6. (Example 23-13, PDF page 312.)"
+    },
+    {
+      "kind": "explanation",
+      "title": "Other signs",
+      "body": "Infinity is dot 6 then the full cell. Factorial is dots 1-2-3-4-6. The prime is dot 3. Therefore is dot 6 then dots 1-6. (Rule 23, PDF pages 306 and 307.)"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "nm-math-10-w1",
+      "type": "write",
+      "symbol": "%",
+      "solution": [
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-059-percent",
+      "question": "Write the % (percent).",
+      "audio_text": "percent",
+      "explanation": "The percent is written 4, 3-5-6. Source: PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w2",
+      "type": "write",
+      "symbol": "$",
+      "solution": [
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-060-dollar",
+      "question": "Write the $ (dollar).",
+      "audio_text": "dollar",
+      "explanation": "The dollar is written 4, 2-3-4. Source: PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w3",
+      "type": "write",
+      "symbol": "¢",
+      "solution": [
+        [
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-061-cent",
+      "question": "Write the ¢ (cent).",
+      "audio_text": "cent",
+      "explanation": "The cent is written 4, 1-4. Source: PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w4",
+      "type": "write",
+      "symbol": "∞",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-062-infinity",
+      "question": "Write the ∞ (infinity).",
+      "audio_text": "infinity",
+      "explanation": "The infinity is written 6, 1-2-3-4-5-6. Source: PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w5",
+      "type": "write",
+      "symbol": "!",
+      "solution": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-063-factorial",
+      "question": "Write the ! (factorial).",
+      "audio_text": "factorial",
+      "explanation": "The factorial is written 1-2-3-4-6. Source: PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w6",
+      "type": "write",
+      "symbol": "′",
+      "solution": [
+        [
+          3
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-064-prime",
+      "question": "Write the ′ (prime).",
+      "audio_text": "prime",
+      "explanation": "The prime is written 3. Source: PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-w7",
+      "type": "write",
+      "symbol": "∴",
+      "solution": [
+        [
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-math-065-therefore",
+      "question": "Write the ∴ (therefore).",
+      "audio_text": "therefore",
+      "explanation": "The therefore is written 6, 1-6. Source: PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols."
+    },
+    {
+      "id": "nm-math-10-i8",
+      "type": "identify",
+      "symbol": "%",
+      "choices": [
+        "%",
+        "$",
+        "¢",
+        "∞"
+      ],
+      "question": "Which sign is written 4, 3-5-6?"
+    },
+    {
+      "id": "nm-math-10-x9",
+      "type": "write",
+      "symbol": "90° + 90° = 180°",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          5
+        ],
+        [
+          3,
+          4,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-23-13",
+      "question": "Write in Nemeth Code, with the switch indicators: 90° + 90° = 180°",
+      "audio_text": "90° + 90° = 180°",
+      "explanation": "Rulebook Example 23-13, PDF page 312: 4-5-6, 1-4-6, space, 3-4-5-6, 3-5, 3-5-6, 4-5, 4-6, 1-6, 5, 3-4-6, 3-5, 3-5-6, 4-5, 4-6, 1-6, space, 4-6, 1-3, space, 3-4-5-6, 2, 2-3-6, 3-5-6, 4-5, 4-6, 1-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-10-x10",
+      "type": "write",
+      "symbol": "80%–90%",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          4
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-64",
+      "question": "Write in Nemeth Code, with the switch indicators: 80%–90%",
+      "audio_text": "80%–90%",
+      "explanation": "Rulebook Example 3-64, PDF page 42: 4-5-6, 1-4-6, space, 3-4-5-6, 2-3-6, 3-5-6, 4, 3-5-6, 3-6, 3-5, 3-5-6, 4, 3-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    },
+    {
+      "id": "nm-math-10-x11",
+      "type": "write",
+      "symbol": "$1,378.07",
+      "solution": [
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          4,
+          6
+        ],
+        [],
+        [
+          4
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          6
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          2,
+          3,
+          5,
+          6
+        ],
+        [],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          1,
+          5,
+          6
+        ]
+      ],
+      "reference_entry_id": "nemeth-example-3-2",
+      "question": "Write in Nemeth Code, with the switch indicators: $1,378.07",
+      "audio_text": "$1,378.07",
+      "explanation": "Rulebook Example 3-2, PDF page 29: 4-5-6, 1-4-6, space, 4, 2-3-4, 2, 6, 2-5, 2-3-5-6, 2-3-6, 4-6, 3-5-6, 2-3-5-6, space, 4-5-6, 1-5-6. Keep the spaces."
+    }
+  ]
+}

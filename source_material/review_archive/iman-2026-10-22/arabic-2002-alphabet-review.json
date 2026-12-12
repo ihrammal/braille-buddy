@@ -1,0 +1,1232 @@
+{
+  "source": "braille references/arabic-brail.pdf",
+  "items": [
+    {
+      "item": 1,
+      "symbol": "ا",
+      "name": "ألف",
+      "dots": [
+        1
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ا",
+        "name": "ألف",
+        "dots": [
+          1
+        ]
+      },
+      "entry_id": "letters-000-ا"
+    },
+    {
+      "item": 2,
+      "symbol": "ب",
+      "name": "باء",
+      "dots": [
+        1,
+        2
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ب",
+        "name": "باء",
+        "dots": [
+          1,
+          2
+        ]
+      },
+      "entry_id": "letters-001-ب"
+    },
+    {
+      "item": 3,
+      "symbol": "ت",
+      "name": "تاء",
+      "dots": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ت",
+        "name": "تاء",
+        "dots": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "entry_id": "letters-002-ت"
+    },
+    {
+      "item": 4,
+      "symbol": "ث",
+      "name": "ثاء",
+      "dots": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ث",
+        "name": "ثاء",
+        "dots": [
+          1,
+          4,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-003-ث"
+    },
+    {
+      "item": 5,
+      "symbol": "ج",
+      "name": "جيم",
+      "dots": [
+        2,
+        4,
+        5
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ج",
+        "name": "جيم",
+        "dots": [
+          2,
+          4,
+          5
+        ]
+      },
+      "entry_id": "letters-004-ج"
+    },
+    {
+      "item": 6,
+      "symbol": "ح",
+      "name": "حاء",
+      "dots": [
+        1,
+        5,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ح",
+        "name": "حاء",
+        "dots": [
+          1,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-005-ح"
+    },
+    {
+      "item": 7,
+      "symbol": "خ",
+      "name": "خاء",
+      "dots": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "خ",
+        "name": "خاء",
+        "dots": [
+          1,
+          3,
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-006-خ"
+    },
+    {
+      "item": 8,
+      "symbol": "د",
+      "name": "دال",
+      "dots": [
+        1,
+        4,
+        5
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "د",
+        "name": "دال",
+        "dots": [
+          1,
+          4,
+          5
+        ]
+      },
+      "entry_id": "letters-007-د"
+    },
+    {
+      "item": 9,
+      "symbol": "ذ",
+      "name": "ذال",
+      "dots": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ذ",
+        "name": "ذال",
+        "dots": [
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-029-ذ"
+    },
+    {
+      "item": 10,
+      "symbol": "ر",
+      "name": "راء",
+      "dots": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ر",
+        "name": "راء",
+        "dots": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "entry_id": "letters-008-ر"
+    },
+    {
+      "item": 11,
+      "symbol": "ز",
+      "name": "زاي",
+      "dots": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ز",
+        "name": "زاي",
+        "dots": [
+          1,
+          3,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-009-ز"
+    },
+    {
+      "item": 12,
+      "symbol": "س",
+      "name": "سين",
+      "dots": [
+        2,
+        3,
+        4
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "س",
+        "name": "سين",
+        "dots": [
+          2,
+          3,
+          4
+        ]
+      },
+      "entry_id": "letters-010-س"
+    },
+    {
+      "item": 13,
+      "symbol": "ش",
+      "name": "شين",
+      "dots": [
+        1,
+        4,
+        6
+      ],
+      "pdf_page": 14,
+      "printed_page": 1,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ش",
+        "name": "شين",
+        "dots": [
+          1,
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-011-ش"
+    },
+    {
+      "item": 14,
+      "symbol": "ص",
+      "name": "صاد",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ص",
+        "name": "صاد",
+        "dots": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-012-ص"
+    },
+    {
+      "item": 15,
+      "symbol": "ض",
+      "name": "ضاد",
+      "dots": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ض",
+        "name": "ضاد",
+        "dots": [
+          1,
+          2,
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-013-ض"
+    },
+    {
+      "item": 16,
+      "symbol": "ط",
+      "name": "طاء",
+      "dots": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ط",
+        "name": "طاء",
+        "dots": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-014-ط"
+    },
+    {
+      "item": 17,
+      "symbol": "ظ",
+      "name": "ظاء",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ظ",
+        "name": "ظاء",
+        "dots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-015-ظ"
+    },
+    {
+      "item": 18,
+      "symbol": "ع",
+      "name": "عين",
+      "dots": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ع",
+        "name": "عين",
+        "dots": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-016-ع"
+    },
+    {
+      "item": 19,
+      "symbol": "غ",
+      "name": "غين",
+      "dots": [
+        1,
+        2,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "غ",
+        "name": "غين",
+        "dots": [
+          1,
+          2,
+          6
+        ]
+      },
+      "entry_id": "letters-017-غ"
+    },
+    {
+      "item": 20,
+      "symbol": "ف",
+      "name": "فاء",
+      "dots": [
+        1,
+        2,
+        4
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ف",
+        "name": "فاء",
+        "dots": [
+          1,
+          2,
+          4
+        ]
+      },
+      "entry_id": "letters-018-ف"
+    },
+    {
+      "item": 21,
+      "symbol": "ق",
+      "name": "قاف",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ق",
+        "name": "قاف",
+        "dots": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "entry_id": "letters-019-ق"
+    },
+    {
+      "item": 22,
+      "symbol": "ك",
+      "name": "كاف",
+      "dots": [
+        1,
+        3
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ك",
+        "name": "كاف",
+        "dots": [
+          1,
+          3
+        ]
+      },
+      "entry_id": "letters-020-ك"
+    },
+    {
+      "item": 23,
+      "symbol": "ل",
+      "name": "لام",
+      "dots": [
+        1,
+        2,
+        3
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ل",
+        "name": "لام",
+        "dots": [
+          1,
+          2,
+          3
+        ]
+      },
+      "entry_id": "letters-021-ل"
+    },
+    {
+      "item": 24,
+      "symbol": "م",
+      "name": "ميم",
+      "dots": [
+        1,
+        3,
+        4
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "م",
+        "name": "ميم",
+        "dots": [
+          1,
+          3,
+          4
+        ]
+      },
+      "entry_id": "letters-022-م"
+    },
+    {
+      "item": 25,
+      "symbol": "ن",
+      "name": "نون",
+      "dots": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ن",
+        "name": "نون",
+        "dots": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "entry_id": "letters-023-ن"
+    },
+    {
+      "item": 26,
+      "symbol": "ه",
+      "name": "هاء",
+      "dots": [
+        1,
+        2,
+        5
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ه",
+        "name": "هاء",
+        "dots": [
+          1,
+          2,
+          5
+        ]
+      },
+      "entry_id": "letters-024-ه"
+    },
+    {
+      "item": 27,
+      "symbol": "و",
+      "name": "واو",
+      "dots": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "و",
+        "name": "واو",
+        "dots": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "entry_id": "letters-025-و"
+    },
+    {
+      "item": 28,
+      "symbol": "ي",
+      "name": "ياء",
+      "dots": [
+        2,
+        4
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ي",
+        "name": "ياء",
+        "dots": [
+          2,
+          4
+        ]
+      },
+      "entry_id": "letters-027-ي"
+    },
+    {
+      "item": 29,
+      "symbol": "لا",
+      "name": "لام ألف",
+      "dots": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "لا",
+        "name": "لام ألف",
+        "dots": [
+          1,
+          2,
+          3,
+          6
+        ]
+      },
+      "entry_id": "letters-028-لا"
+    },
+    {
+      "item": 30,
+      "symbol": "ى",
+      "name": "ألف مقصورة",
+      "dots": [
+        1,
+        3,
+        5
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ى",
+        "name": "ألف مقصورة",
+        "dots": [
+          1,
+          3,
+          5
+        ]
+      },
+      "entry_id": "letters-026-ى"
+    },
+    {
+      "item": 31,
+      "symbol": "أ",
+      "name": "همزة على الألف",
+      "dots": [
+        3,
+        4
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "أ",
+        "name": "ألف بهمزة فوق",
+        "dots": [
+          3,
+          4
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-031"
+    },
+    {
+      "item": 32,
+      "symbol": "ة",
+      "name": "تاء مربوطة",
+      "dots": [
+        1,
+        6
+      ],
+      "pdf_page": 15,
+      "printed_page": 2,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ة",
+        "name": "تاء مربوطة",
+        "dots": [
+          1,
+          6
+        ]
+      },
+      "entry_id": "letters-030-ة"
+    },
+    {
+      "item": 33,
+      "symbol": "ء",
+      "name": "همزة منفردة أو همزة على السطر",
+      "dots": [
+        3
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة (تمت إضافة التسمية الأخرى للهمزة المنفردة)",
+      "previous_transcription": {
+        "symbol": "ء",
+        "name": "همزة منفردة",
+        "dots": [
+          3
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-033"
+    },
+    {
+      "item": 34,
+      "symbol": "ؤ",
+      "name": "همزة على الواو",
+      "dots": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "ؤ",
+        "name": "واو بهمزة",
+        "dots": [
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-034"
+    },
+    {
+      "item": 35,
+      "symbol": "ئ",
+      "name": "همزة على الياء أو همزة على نبرة",
+      "dots": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "ئ",
+        "name": "ياء بهمزة",
+        "dots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-035"
+    },
+    {
+      "item": 36,
+      "symbol": "آ",
+      "name": "ألف مد أو ألف ممدودة",
+      "dots": [
+        3,
+        4,
+        5
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "آ",
+        "name": "ألف بمدّة",
+        "dots": [
+          3,
+          4,
+          5
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-036"
+    },
+    {
+      "item": 37,
+      "symbol": "إ",
+      "name": "همزة تحت الألف",
+      "dots": [
+        4,
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "إ",
+        "name": "ألف بهمزة تحت",
+        "dots": [
+          4,
+          6
+        ]
+      },
+      "entry_id": "letters-031-إ"
+    },
+    {
+      "item": 38,
+      "symbol": "َ",
+      "name": "فتحة",
+      "dots": [
+        2
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "َ",
+        "name": "فتحة",
+        "dots": [
+          2
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-038"
+    },
+    {
+      "item": 39,
+      "symbol": "ِ",
+      "name": "كسرة",
+      "dots": [
+        1,
+        5
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ِ",
+        "name": "كسرة",
+        "dots": [
+          1,
+          5
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-039"
+    },
+    {
+      "item": 40,
+      "symbol": "ُ",
+      "name": "ضمة",
+      "dots": [
+        1,
+        3,
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ُ",
+        "name": "ضمة",
+        "dots": [
+          1,
+          3,
+          6
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-040"
+    },
+    {
+      "item": 41,
+      "symbol": "ً",
+      "name": "تنوين الفتح",
+      "dots": [
+        2,
+        3
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "ً",
+        "name": "تنوين فتح",
+        "dots": [
+          2,
+          3
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-041"
+    },
+    {
+      "item": 42,
+      "symbol": "ٍ",
+      "name": "تنوين الكسر",
+      "dots": [
+        3,
+        5
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "ٍ",
+        "name": "تنوين كسر",
+        "dots": [
+          3,
+          5
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-042"
+    },
+    {
+      "item": 43,
+      "symbol": "ٌ",
+      "name": "تنوين الضم",
+      "dots": [
+        2,
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "تم التعديل",
+      "previous_transcription": {
+        "symbol": "ٌ",
+        "name": "تنوين ضم",
+        "dots": [
+          2,
+          6
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-043"
+    },
+    {
+      "item": 44,
+      "symbol": "ّ",
+      "name": "شدة",
+      "dots": [
+        6
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ّ",
+        "name": "شدة",
+        "dots": [
+          6
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-044"
+    },
+    {
+      "item": 45,
+      "symbol": "ْ",
+      "name": "سكون",
+      "dots": [
+        2,
+        5
+      ],
+      "pdf_page": 16,
+      "printed_page": 3,
+      "decision": "APPROVE",
+      "origin": "human_reviewed_corrected_transcription",
+      "reviewer": "iman",
+      "review_date": "2026-10-13",
+      "review_annotation": "موافقة",
+      "previous_transcription": {
+        "symbol": "ْ",
+        "name": "سكون",
+        "dots": [
+          2,
+          5
+        ]
+      },
+      "entry_id": "arabic-2002-review-item-045"
+    }
+  ]
+}

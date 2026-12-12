@@ -1,0 +1,26 @@
+{
+  "id": "arabic_2002",
+  "name": "Arabic Braille 2002",
+  "language": "ar",
+  "version": "Arabic Braille 2002 — 392 human-reviewed provisional mappings",
+  "description": "Arabic literary braille as standardised in 2002.",
+  "notes": "392 human-reviewed provisional mappings: letters and diacritics, numbers and punctuation, and the first technical batch. Includes 175 additional contraction reference entries and 103 chemical elements approved on 2026-10-18 and 2026-10-19; 36 isolated writing lessons available. Publication metadata remains incomplete. Contraction and chemical element entries support isolated writing lessons; automatic contextual translation remains disabled. Unreviewed rows remain blocked.",
+  "sources": [],
+  "languages": {
+    "ar": {
+      "standard": "arabic_2002",
+      "default": true,
+      "native_name": "العربية"
+    }
+  },
+  "tables": {
+    "letters": "letters.json",
+    "numbers": "numbers.json",
+    "punctuation": "punctuation.json",
+    "indicators": "indicators.json",
+    "grade1": "grade1.json",
+    "grade2": "grade2.json",
+    "math": "math.json",
+    "science": "science.json"
+  }
+}

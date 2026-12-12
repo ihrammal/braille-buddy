@@ -1,0 +1,49 @@
+{
+  "id": "en-g2-04",
+  "language": "en",
+  "category": "grade2",
+  "level": "grade2",
+  "order": 4,
+  "standard": "ueb",
+  "title": "Contractions in sentences",
+  "objective": "Apply contractions in continuous text and check your own writing.",
+  "introduction": "Real reading is a mixture of single letters, groupsigns and wordsigns. This lesson mixes all three.",
+  "difficulty": 4,
+  "estimated_minutes": 18,
+  "symbols": ["ch", "sh", "th", "ed", "er", "en", "in", "st", "ar", "ing", "the", "and", "for", "of", "with"],
+  "sections": [
+    {
+      "kind": "explanation",
+      "title": "Reading whole sentences",
+      "body": "Read each cell once. Say the letters a contraction stands for. Do not stop to analyse the rule while you read; learn the rules, then read."
+    },
+    {
+      "kind": "writing",
+      "title": "Writing whole sentences",
+      "body": "Write the sentence with contractions, then check it cell by cell. Where you are unsure, write the letters out."
+    },
+    {
+      "kind": "review",
+      "title": "Review",
+      "body": "Any contraction you got wrong has been added to your review list. Practise those first."
+    }
+  ],
+  "examples": [
+    { "print": "the teacher" },
+    { "print": "she went with the children" },
+    { "print": "reading and writing" }
+  ],
+  "exercises": [
+    { "id": "en-g2-04-e1", "type": "learn", "symbol": "the teacher" },
+    { "id": "en-g2-04-e2", "type": "learn", "symbol": "she went with the children" },
+    { "id": "en-g2-04-e3", "type": "read", "text": "the teacher" },
+    { "id": "en-g2-04-e4", "type": "read", "text": "she went with the children" },
+    { "id": "en-g2-04-e5", "type": "read", "text": "reading and writing" },
+    { "id": "en-g2-04-e6", "type": "write", "text": "the teacher" },
+    { "id": "en-g2-04-e7", "type": "write", "text": "reading" },
+    { "id": "en-g2-04-e8", "type": "dictation", "text": "child", "audio_text": "child" },
+    { "id": "en-g2-04-e9", "type": "error_correction", "symbol": "th" },
+    { "id": "en-g2-04-e10", "type": "speed", "symbol": "the", "seconds": 20, "optional": true }
+  ],
+  "review": { "reinforce": ["the", "and", "of", "ch", "sh", "th", "ing"] }
+}
