@@ -36,7 +36,7 @@
       "id": "entering-braille",
       "heading": "Entering Braille",
       "body": [
-        "An exercise that asks for a Braille cell is answered with the six dot keys, in the pattern chosen in Settings.",
+        "An exercise that asks for a Braille cell is answered with the six dot keys, in the standard six-key pattern.",
         "The default pattern uses the keys F, D, S, J, K and L for dots 1 to 6. This is the common computer keyboard Braille layout.",
         "You can also answer in print, using the letter or punctuation the cell stands for, if the exercise allows it."
       ]
@@ -46,18 +46,19 @@
       "heading": "Reading a cell",
       "body": [
         "A cell is shown as a rounded rectangle with six positions: 1, 2 and 3 down the left, and 4, 5 and 6 down the right.",
-        "A raised dot is filled. An unraised dot is empty. The empty cell means a space.",
-        "Turn on Show dot numbers in Settings to see the numbers 1 to 6 printed beside the positions."
+        "A raised dot is filled. An unraised dot is empty. The empty cell means a space."
       ]
     },
     {
       "id": "keyboard-navigation",
       "heading": "Moving around without a mouse",
       "body": [
-        "The window has two parts: the screen list on the left, and the current screen on the right. When you arrive on a screen, focus is on the screen list.",
-        "In the screen list, Up and Down arrow move to the previous or next screen and open it straight away. Press Tab to move into the screen.",
-        "From anywhere, Ctrl+Tab goes to the next screen and Ctrl+Shift+Tab to the previous one. Alt+1 to Alt+8 go straight to a screen.",
-        "Tab and Shift+Tab move forward and backward between the controls of a screen. Arrow keys move within a list or a box. Enter activates the selected item. Escape closes a dialog or a menu.",
+        "The window has two parts: the Screens list on the left, and the open screen beside it.",
+        "In the Screens list, use the Up and Down arrows to choose a screen, then press Enter to open it. Focus moves into the screen, on its first control.",
+        "On any screen, press Escape to come back to the Screens list. Nothing you were doing is lost: a lesson stays open where you left it.",
+        "From anywhere, Ctrl+Tab goes to the next screen and Ctrl+Shift+Tab to the previous one. Alt+1 to Alt+7 open a screen directly: Home, Lessons, Practice, Exams and certificates, Progress, Braille reference and Help.",
+        "Tab and Shift+Tab move forward and backward between the controls of a screen; Tab always leaves a table. Arrow keys move within a list, a table or a box. Enter activates the selected item.",
+        "Settings opens in its own window (Alt+S). Ctrl+Tab moves between its pages. Changes are saved only when you press OK or Apply; Cancel or Escape closes it without saving.",
         "Ctrl+Shift+R repeats the last message that was spoken, such as the result of an answer."
       ]
     },
@@ -66,10 +67,10 @@
       "heading": "The menu bar",
       "body": [
         "Press Alt or F10 to reach the menu bar, then Left and Right arrow to move between menus, Down arrow to open one, and Enter to choose an item. Every shortcut is shown beside its menu item.",
-        "Application: Settings, Export my progress, Import progress, and Exit.",
+        "File: Settings, Export my progress, Import progress, and Exit.",
         "Go to: every screen of the program, and Next screen and Previous screen.",
         "Lessons: Continue with the next lesson, Category, Open a lesson, Learn English Braille, Learn Arabic Braille, Learn Nemeth Code, and the lesson commands Previous step, Next step, Hint and Listen.",
-        "Help: Help topics, Keyboard shortcuts, Finding a category and a lesson, Accessibility guide, Repeat the last message, Report a problem by email, License and activation, and About BrailleBuddy."
+        "Help: Help topics, Keyboard shortcuts, Finding a category and a lesson, Accessibility guide, Repeat the last message, Report a problem by email, Contact us, Check for updates, License and activation, and About BrailleBuddy."
       ]
     },
     {
@@ -85,7 +86,7 @@
       "id": "exams-and-certificates",
       "heading": "Final exams and certificates",
       "body": [
-        "Open Exams and certificates with Alt+8. Choose the learning language and level first, on the Home screen or in Settings.",
+        "Open Exams and certificates with Alt+4, or from the More group on the Home screen. Choose the learning language and level first, on the Home screen or in Settings.",
         "Every required lesson in the course must be completed before the final exam can start. Type your name as it should appear on the certificate.",
         "A score of 80% or more earns a certificate of completion; 90% or more earns Excellent. You can retake the exam, and certificates you have earned are kept.",
         "Select a certificate and choose Download certificate. Save it as PDF for printing, or as HTML for a copy that reads well with a screen reader."
@@ -113,7 +114,7 @@
       "id": "trial-and-license",
       "heading": "Free trial and license",
       "body": [
-        "BrailleBuddy works fully for 30 days from the first time you open it. The days left, or the name the program is licensed to, are shown at the top of the Home screen.",
+        "BrailleBuddy works fully for 30 days from the first time you open it. The days left, or the name the program is licensed to, are shown in the window title and in the More group on the Home screen.",
         "When the trial ends, lessons, practice and final exams are locked. Your progress, the Braille reference, Help, Settings and certificates you have earned stay available, and nothing is deleted.",
         "To buy BrailleBuddy, contact Iman Rammal at iman.rammal@gmail.com. Press Ctrl+F12, or choose License and activation in the Help menu, then choose Email to buy.",
         "When you receive your license key, copy it from the email (you can copy the whole email), press Ctrl+F12 and choose Paste key and activate. The key is pasted and checked in one step, and the result is read out. You can also paste the key into the License key box and press Enter. Keep the email: you need the key again if you reinstall Windows."
@@ -167,17 +168,17 @@
     },
     {
       "keys": "Up / Down arrows",
-      "action": "Move within a list; in the screen list, open the previous or next screen",
+      "action": "Move within a list or a table; in the Screens list, choose a screen",
       "group": "General"
     },
     {
       "keys": "Enter",
-      "action": "Activate the selected item, open the selected lesson, or check the answer",
+      "action": "Open the chosen screen, activate the selected item, open the selected lesson, or check the answer",
       "group": "General"
     },
     {
       "keys": "Escape",
-      "action": "Close a dialog or a menu",
+      "action": "Close a window or a menu; on a screen, go back to the Screens list",
       "group": "General"
     },
     {
@@ -207,27 +208,22 @@
     },
     {
       "keys": "Alt+4",
-      "action": "Go to Progress",
+      "action": "Go to Exams and certificates",
       "group": "Moving between screens"
     },
     {
       "keys": "Alt+5",
-      "action": "Go to the Braille reference",
+      "action": "Go to Progress",
       "group": "Moving between screens"
     },
     {
       "keys": "Alt+6",
-      "action": "Go to Settings",
+      "action": "Go to the Braille reference",
       "group": "Moving between screens"
     },
     {
       "keys": "Alt+7",
       "action": "Go to Help",
-      "group": "Moving between screens"
-    },
-    {
-      "keys": "Alt+8",
-      "action": "Go to Exams and certificates",
       "group": "Moving between screens"
     },
     {
@@ -272,7 +268,7 @@
     },
     {
       "keys": "Alt+S",
-      "action": "Open Settings",
+      "action": "Open the Settings window (OK saves, Cancel closes without saving)",
       "group": "Application"
     },
     {

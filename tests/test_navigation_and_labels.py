@@ -38,7 +38,7 @@ def test_home_lists_categories_then_only_that_categorys_lessons(window):  # noqa
 
 
 def test_every_settings_control_has_a_spoken_name(window):  # noqa: F811
-    settings = _screen(window, "settings")
+    settings = window.settings_dialog()
     controls = [w for kind in (QCheckBox, QComboBox, QSpinBox) for w in settings.findChildren(kind)]
     assert controls
     for control in controls:
@@ -49,7 +49,7 @@ def test_every_settings_control_has_a_spoken_name(window):  # noqa: F811
 
 
 def test_settings_that_do_nothing_are_not_offered(window):  # noqa: F811
-    settings = _screen(window, "settings")
+    settings = window.settings_dialog()
     assert "braille_input_mode" not in settings._editors
     assert "first_run_complete" not in settings._editors
     category = settings._editors["learning_category"]

@@ -126,6 +126,8 @@ class ReferenceScreen(Screen):
         layout.addWidget(self._count)
 
         self._table_view = QTableWidget(self)
+        # Tab leaves the table; arrows move between its cells.
+        self._table_view.setTabKeyNavigation(False)
         self._table_view.setObjectName("referenceTableView")
         self._table_view.setColumnCount(len(_COLUMNS))
         self._table_view.setHorizontalHeaderLabels([self.tr(key) for key in _COLUMNS])

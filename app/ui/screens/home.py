@@ -1,6 +1,7 @@
-"""The home screen: choose a language, then a category, then a lesson.
+"""The home screen: continue, or choose a language, a category and a lesson.
 
-The path is three plain steps a screen reader can follow in order:
+Continue where you left off comes first.  Then three plain steps a screen
+reader can follow in order:
 
 1. the learning language (a combo box),
 2. the Categories list - each category says how many of its lessons are done,
@@ -63,39 +64,50 @@ class HomeScreen(Screen):
         return self.tr("nav.home")
 
     def build(self) -> None:
+        """Three groups, read in order: continue, choose a lesson, more.
+
+        1. Continue where you left off: one button, the quickest way back in.
+        2. Choose a lesson: learning language, its categories, their lessons,
+           and Open lesson.
+        3. More: Practice, Exams, Progress and Reference, then the trial or
+           licence state.
+        """
         layout = self.layout()
 
-        # Trial state first, as a button: it is read on arrival, says how many
-        # days are left, and opens the buy / enter-key dialog when pressed.
-        self._license = QPushButton(self)
-        self._license.setObjectName("licenseButton")
-        self._license.clicked.connect(lambda: self.navigate.emit("license"))
-        self._license.setVisible(self.context.license is not None)
-        layout.addWidget(self._license)
-        self.refresh_license()
+        # 1. Continue.
+        continue_group = QGroupBox(self.tr("home.continueLearning"), self)
+        continue_group.setObjectName("continueGroup")
+        continue_layout = QVBoxLayout(continue_group)
+        self._resume = QPushButton(self.tr("menu.continueLesson"), continue_group)
+        self._resume.setObjectName("resumeButton")
+        self._resume.setMinimumHeight(40)
+        self._resume.clicked.connect(self._resume_lesson)
+        continue_layout.addWidget(self._resume)
+        layout.addWidget(continue_group)
 
-        layout.addWidget(self._build_start_group())
+        # 2. Choose a lesson.
+        choose_group = QGroupBox(self.tr("home.chooseLesson"), self)
+        choose_group.setObjectName("chooseGroup")
+        choose = QVBoxLayout(choose_group)
 
-        # Step 1: the learning language.
         language_row = QHBoxLayout()
-        language_label = QLabel(self.tr("settings.learningLanguage"), self)
-        self._language = QComboBox(self)
+        language_label = QLabel(self.tr("settings.learningLanguage"), choose_group)
+        self._language = QComboBox(choose_group)
         self._language.setObjectName("learningLanguage")
         language_label.setBuddy(self._language)
         accessible_label_for(self._language, self.tr("settings.learningLanguage"))
         self._language.currentTextChanged.connect(self._on_language_changed)
         language_row.addWidget(language_label)
         language_row.addWidget(self._language, 1)
-        layout.addLayout(language_row)
+        choose.addLayout(language_row)
 
-        # Steps 2 and 3: categories beside the lessons of the chosen one.
         lists = QHBoxLayout()
         lists.setSpacing(12)
 
         category_column = QVBoxLayout()
-        category_label = QLabel(self.tr("home.categories"), self)
+        category_label = QLabel(self.tr("home.categories"), choose_group)
         category_label.setObjectName("categoryHeading")
-        self._categories = QListWidget(self)
+        self._categories = QListWidget(choose_group)
         self._categories.setObjectName("categoryList")
         category_label.setBuddy(self._categories)
         accessible_label_for(
@@ -108,9 +120,9 @@ class HomeScreen(Screen):
         lists.addLayout(category_column, 2)
 
         lesson_column = QVBoxLayout()
-        self._lessons_heading = QLabel(self.tr("nav.lessons"), self)
+        self._lessons_heading = QLabel(self.tr("nav.lessons"), choose_group)
         self._lessons_heading.setObjectName("lessonHeading")
-        self._list = QListWidget(self)
+        self._list = QListWidget(choose_group)
         self._list.setObjectName("lessonList")
         self._lessons_heading.setBuddy(self._list)
         accessible_label_for(self._list, self.tr("nav.lessons"), self.tr("home.lessonsHint"))
@@ -123,32 +135,62 @@ class HomeScreen(Screen):
         lesson_column.addWidget(self._lessons_heading)
         lesson_column.addWidget(self._list, 1)
         lists.addLayout(lesson_column, 3)
-        layout.addLayout(lists, 1)
+        choose.addLayout(lists, 1)
 
-        self._summary = QLabel(self)
+        self._summary = QLabel(choose_group)
         self._summary.setWordWrap(True)
         self._summary.setObjectName("trackSummary")
-        layout.addWidget(self._summary)
+        choose.addWidget(self._summary)
 
         # Learner-safety banner.  When the standards data behind a track cannot
         # back instruction, that is stated in its own framed panel rather than
         # in the small summary line, because the learner deserves to know why.
-        self._unavailable = QLabel(self)
+        self._unavailable = QLabel(choose_group)
         self._unavailable.setObjectName("trackUnavailableBanner")
         self._unavailable.setWordWrap(True)
         self._unavailable.setFrameShape(QFrame.Shape.StyledPanel)
         self._unavailable.setVisible(False)
         accessible_label_for(self._unavailable, self.tr("content.emptyTrack"))
-        layout.addWidget(self._unavailable)
+        choose.addWidget(self._unavailable)
 
         buttons = QHBoxLayout()
-        self._continue = QPushButton(self.tr("home.openLesson"), self)
+        self._continue = QPushButton(self.tr("home.openLesson"), choose_group)
         self._continue.setObjectName("continueButton")
-        self._continue.setDefault(True)
         self._continue.clicked.connect(self._open_selected)
         buttons.addWidget(self._continue)
         buttons.addStretch(1)
-        layout.addLayout(buttons)
+        choose.addLayout(buttons)
+        layout.addWidget(choose_group, 1)
+
+        # 3. More.
+        layout.addWidget(self._build_more_group())
+
+    def _build_more_group(self) -> QGroupBox:
+        """Practice, Exams, Progress, Reference, and the trial or licence state."""
+        group = QGroupBox(self.tr("home.more"), self)
+        group.setObjectName("moreGroup")
+        grid = QGridLayout(group)
+        grid.setSpacing(8)
+        self._practice = self._start_button(
+            "nav.practice", "practiceButton", grid, lambda: self.navigate.emit("practice")
+        )
+        self._exams = self._start_button(
+            "exam.title", "examsButton", grid, lambda: self.navigate.emit("exams")
+        )
+        self._progress = self._start_button(
+            "nav.progress", "progressButton", grid, lambda: self.navigate.emit("progress")
+        )
+        self._reference = self._start_button(
+            "nav.reference", "referenceButton", grid, lambda: self.navigate.emit("reference")
+        )
+        # The trial state, as a button that opens the buy / enter-key window.
+        self._license = QPushButton(group)
+        self._license.setObjectName("licenseButton")
+        self._license.clicked.connect(lambda: self.navigate.emit("license"))
+        self._license.setVisible(self.context.license is not None)
+        grid.addWidget(self._license, 2, 0, 1, 2)
+        self.refresh_license()
+        return group
 
     def retranslate(self) -> None:
         # Rebuild from an empty layout: building on top of the old widgets
@@ -157,47 +199,52 @@ class HomeScreen(Screen):
         self.build()
         self.became_active()
 
-    def _build_start_group(self) -> QGroupBox:
-        """Quick ways in: learn English, Arabic or Nemeth, practise, progress.
-
-        These are real buttons that navigate, so a learner can reach every
-        track without the lists below.
-        """
-        group = QGroupBox(self.tr("home.startHere"), self)
-        group.setObjectName("startGroup")
-        grid = QGridLayout(group)
-        grid.setSpacing(8)
-
-        self._learn_english = self._start_button(
-            "home.learnEnglish", "learnEnglishButton", grid, lambda: self._learn("en")
-        )
-        self._learn_arabic = self._start_button(
-            "home.learnArabic", "learnArabicButton", grid, lambda: self._learn("ar")
-        )
-        self._learn_nemeth = self._start_button(
-            "home.learnNemeth", "learnNemethButton", grid, lambda: self._learn("nemeth")
-        )
-        self._practice = self._start_button(
-            "nav.practice", "practiceButton", grid, lambda: self.navigate.emit("practice")
-        )
-        self._progress = self._start_button(
-            "nav.progress", "progressButton", grid, lambda: self.navigate.emit("progress")
-        )
-        return group
+    def focus_first(self) -> None:
+        """Start on Continue, the quickest way back into learning."""
+        if self._resume.isEnabled():
+            self._resume.setFocus(Qt.FocusReason.OtherFocusReason)
+        else:
+            self._categories.setFocus(Qt.FocusReason.OtherFocusReason)
 
     def _start_button(
         self, key: str, object_name: str, grid: QGridLayout, handler: Callable[[], None]
     ) -> QPushButton:
-        """One start button wired to *handler*."""
+        """One button wired to *handler*, two to a row."""
         button = QPushButton(self.tr(key), self)
         button.setObjectName(object_name)
-        button.setMinimumHeight(48)
+        button.setMinimumHeight(40)
         button.setAccessibleName(self.tr(key))
-        button.setAccessibleDescription(self.tr(f"{key}Hint"))
+        hint = self.tr(f"{key}Hint")
+        if not hint.startswith("[") and hint != f"{key}Hint":
+            button.setAccessibleDescription(hint)
         button.clicked.connect(handler)
         index = grid.count()
-        grid.addWidget(button, index // 3, index % 3)
+        grid.addWidget(button, index // 2, index % 2)
         return button
+
+    def _resume_target(self):
+        engine = self.context.lesson_engine
+        try:
+            return engine.continue_target(self.context.language, self.context.category)
+        except Exception:
+            return None
+
+    def _refresh_resume(self) -> None:
+        """Name the lesson Continue will open, so the button says where it goes."""
+        entry = self._resume_target()
+        if entry is None:
+            self._resume.setText(self.tr("track.empty"))
+            self._resume.setEnabled(False)
+        else:
+            text = self.tr("home.continueWith", lesson=entry.title).replace("&", "&&")
+            self._resume.setText(text)
+            self._resume.setEnabled(True)
+        self._resume.setAccessibleName(self._resume.text().replace("&&", "&"))
+
+    def _resume_lesson(self) -> None:
+        entry = self._resume_target()
+        if entry is not None:
+            self.open_lesson.emit(str(entry.lesson_id))
 
     def _learn(self, language: str) -> None:
         """Switch to *language* and put focus on its categories."""
@@ -224,6 +271,7 @@ class HomeScreen(Screen):
         self._ensure_category()
         self._fill_choices()
         self._load_track()
+        self._refresh_resume()
 
     # ------------------------------------------------------------------ choices
     def _ensure_category(self) -> None:
@@ -370,6 +418,8 @@ class HomeScreen(Screen):
         self._select_next_lesson()
         self._update_summary()
         self._continue.setEnabled(bool(self._lessons))
+        if hasattr(self, "_resume"):
+            self._refresh_resume()
 
     def _status_label(self, status: str) -> str:
         return self.tr(

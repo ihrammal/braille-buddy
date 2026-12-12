@@ -153,7 +153,7 @@ repository).
 versioned JSON document, validates it on the way in, and restores it through the
 same repository methods the live application uses. The format carries a schema
 version, so a file written by an older build is recognised rather than
-misread. The Settings screen offers both directions and reports what was
+misread. The Settings window (Your data tab) offers both directions and reports what was
 restored.
 
 ## Resource resolution

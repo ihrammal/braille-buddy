@@ -45,6 +45,8 @@ class ProgressScreen(Screen):
         layout.addWidget(self._summary)
 
         self._table = QTableWidget(self)
+        # Tab leaves the table; arrows move between its cells.
+        self._table.setTabKeyNavigation(False)
         self._table.setObjectName("progressTable")
         self._table.setColumnCount(len(_COLUMNS))
         self._table.setHorizontalHeaderLabels([self.tr(key) for key in _COLUMNS])

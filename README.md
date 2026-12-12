@@ -31,8 +31,8 @@ from the keyboard with a screen reader.
 - **Standards reference.** Browse the Braille tables for the learning language,
   with dot patterns, a usage note and a per-entry verification state.
 - **Screen-reader first.** Every control is reachable and operable by keyboard,
-  carries an accessible name, and the learner can choose whether focus moves to
-  the navigation list when a screen changes.
+  carries an accessible name, Enter opens a screen and Escape returns to the
+  Screens list, and Settings is a tabbed window with OK, Cancel and Apply.
 - **Adjustable presentation.** Interface language, text size, Braille cell size,
   theme, high contrast, reduced motion, speech on/off with rate and volume, and
   two input keyboard maps.

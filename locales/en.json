@@ -146,7 +146,7 @@
   "lesson.showAnswer": "Show the answer",
   "lesson.step": "Step {current} of {total}",
   "menu.exit": "Exit",
-  "menu.settings": "Settings",
+  "menu.settings": "Settings…",
   "nav.help": "Help",
   "nav.home": "Home",
   "nav.lessons": "Lessons",
@@ -430,5 +430,16 @@
   "reference.value.variables": "Variables",
   "nav.practiceHint": "Go to free practice.",
   "nav.progressHint": "Go to your progress and review queue.",
-  "braille.noCells": "no cells"
+  "braille.noCells": "no cells",
+  "settings.tab.general": "General",
+  "settings.tab.display": "Display",
+  "settings.tabsName": "Settings pages",
+  "common.ok": "OK",
+  "common.apply": "Apply",
+  "settings.resetConfirm": "Put every setting back to its default now? Your lessons and progress are kept.",
+  "settings.resetDone": "Every setting is back to its default.",
+  "nav.screensHint": "Use the Up and Down arrows to choose a screen, then press Enter to open it. On any screen, press Escape to come back to this list.",
+  "home.chooseLesson": "Choose a lesson",
+  "home.more": "More",
+  "home.continueWith": "Continue: {lesson}"
 }

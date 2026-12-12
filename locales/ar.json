@@ -146,7 +146,7 @@
   "lesson.showAnswer": "اعرض الإجابة",
   "lesson.step": "الخطوة {current} من {total}",
   "menu.exit": "خروج",
-  "menu.settings": "الإعدادات",
+  "menu.settings": "الإعدادات…",
   "nav.help": "المساعدة",
   "nav.home": "الرئيسية",
   "nav.lessons": "الدروس",
@@ -430,5 +430,16 @@
   "reference.value.variables": "المتغيّرات",
   "nav.practiceHint": "الانتقال إلى التدريب الحر.",
   "nav.progressHint": "الانتقال إلى تقدّمك وقائمة المراجعة.",
-  "braille.noCells": "لا توجد خلايا"
+  "braille.noCells": "لا توجد خلايا",
+  "settings.tab.general": "عام",
+  "settings.tab.display": "العرض",
+  "settings.tabsName": "صفحات الإعدادات",
+  "common.ok": "موافق",
+  "common.apply": "تطبيق",
+  "settings.resetConfirm": "هل تريد إعادة كل الإعدادات إلى قيمها الافتراضية الآن؟ تبقى دروسك وتقدّمك كما هي.",
+  "settings.resetDone": "أُعيدت كل الإعدادات إلى قيمها الافتراضية.",
+  "nav.screensHint": "استخدم السهمين للأعلى وللأسفل لاختيار شاشة، ثم اضغط Enter لفتحها. في أي شاشة، اضغط Escape للعودة إلى هذه القائمة.",
+  "home.chooseLesson": "اختيار درس",
+  "home.more": "المزيد",
+  "home.continueWith": "متابعة: {lesson}"
 }

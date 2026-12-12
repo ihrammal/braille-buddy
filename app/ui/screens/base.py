@@ -101,6 +101,8 @@ class Screen(QWidget):
     announce = Signal(str, bool)
     #: Emitted when the learner changed something the rest of the app must know.
     changed = Signal()
+    #: Emitted when the learner presses Escape: go back to the Screens list.
+    back = Signal()
 
     #: Stable id used for navigation and for remembering the last screen.
     screen_id = "screen"
@@ -113,12 +115,20 @@ class Screen(QWidget):
         self.layout().setSpacing(12)
 
     def keyPressEvent(self, event) -> None:  # noqa: N802 - Qt naming
-        """Enter presses the focused button, as Windows users expect.
+        """Enter presses the focused button; Escape goes back to the Screens list.
 
         Qt only uses Space for that outside dialogs, so a learner pressing
         Enter on Next or Start heard nothing happen.  Text boxes and Braille
         cell boxes handle Enter themselves and never pass it up to here.
+
+        Escape reaches this handler only when the focused control did not use
+        it itself (a list that steps back first, an open drop-down), so it
+        always means "leave this screen": focus returns to the Screens list,
+        the same as closing a window would.  Nothing in progress is lost.
         """
+        if event.key() == Qt.Key.Key_Escape and not event.modifiers():
+            self.back.emit()
+            return
         if event.key() in (Qt.Key.Key_Return, Qt.Key.Key_Enter):
             focused = QApplication.focusWidget()
             if isinstance(focused, QPushButton) and focused.isEnabled() and self.isAncestorOf(focused):
@@ -150,6 +160,22 @@ class Screen(QWidget):
 
     def became_active(self) -> None:
         """Called whenever the screen becomes the visible one."""
+
+    def focus_first(self) -> None:
+        """Put focus on the first control a learner works with on this screen.
+
+        The first in tab order, which is reading order, not creation order.
+        A screen may override this to start somewhere more useful.
+        """
+        widget = self.nextInFocusChain()
+        for _ in range(1000):
+            if widget is self:
+                return
+            if (self.isAncestorOf(widget) and widget.isVisibleTo(self) and widget.isEnabled()
+                    and widget.focusPolicy() & Qt.FocusPolicy.TabFocus):
+                widget.setFocus(Qt.FocusReason.TabFocusReason)
+                return
+            widget = widget.nextInFocusChain()
 
     def retranslate(self) -> None:
         """Rebuild text after the interface language changes."""

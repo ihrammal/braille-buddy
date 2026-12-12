@@ -85,8 +85,8 @@ Settings are declarative. Add a `SettingSpec` to `SETTINGS` in
 SettingSpec("my_setting", "bool", False, "section", "settings.mySetting"),
 ```
 
-Then add `settings.mySetting` to both locale files. The Settings screen builds
-its control from the spec, so there is nothing else to wire up, and
+Then add `settings.mySetting` to both locale files. The Settings window
+(`app/ui/settings_dialog.py`) builds its control from the spec, so there is nothing else to wire up, and
 `test_it_shows_a_control_for_every_setting` will fail if the control is missing.
 
 Settings are stored in the SQLite settings table, so a new setting needs no

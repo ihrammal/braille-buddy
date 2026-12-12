@@ -252,11 +252,17 @@ def test_ended_trial_blocks_lessons_practice_and_exams(locked_window):
     assert len(win.shown_license) == 3
 
 
-def test_ended_trial_keeps_progress_reference_and_help_open(locked_window):
+def test_ended_trial_keeps_progress_reference_and_help_open(locked_window, monkeypatch):
+    from app.ui.settings_dialog import SettingsDialog
+
     win = locked_window
-    for screen_id in ("progress", "reference", "settings", "help", "exams", "home"):
+    for screen_id in ("progress", "reference", "help", "exams", "home"):
         win.navigate(screen_id)
         assert win._current_screen().screen_id == screen_id
+    opened = []
+    monkeypatch.setattr(SettingsDialog, "exec", lambda self: opened.append(self) or 0)
+    win.navigate("settings")
+    assert len(opened) == 1
     assert win.shown_license == []
 
 

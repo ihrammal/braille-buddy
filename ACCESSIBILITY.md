@@ -23,22 +23,26 @@ the learner uses.
 
 ## Keyboard
 
-Nothing needs a pointing device. The navigation list is a `QListWidget`, so
-`Tab` and `Shift+Tab` move between controls in the order they were built, arrows
-move within a list, and `Enter` activates.
+Nothing needs a pointing device. The Screens list is a `QListWidget`: arrows
+choose a screen and `Enter` opens it, with focus on the screen's first control.
+`Escape` on any screen returns to the Screens list. `Tab` and `Shift+Tab` move
+between controls in reading order; `Tab` always leaves a table. Settings is a
+separate window with tabs and OK, Cancel and Apply; nothing is saved before OK
+or Apply, and `Escape` cancels.
 
 | Keys | Action |
 | --- | --- |
-| `Up` / `Down` in the screen list | Open the previous / next screen |
+| `Up` / `Down`, then `Enter`, in the Screens list | Choose a screen, then open it |
+| `Escape` on a screen | Back to the Screens list |
 | `Ctrl+Tab` / `Ctrl+Shift+Tab` | Next / previous screen, from anywhere |
-| `Alt+1` … `Alt+8` | Jump to a screen in navigation order |
+| `Alt+1` … `Alt+7` | Home, Lessons, Practice, Exams, Progress, Reference, Help |
 | `Ctrl+L` | Continue with the next lesson |
 | `Ctrl+PgDown` / `Ctrl+PgUp` | Next / previous lesson step |
 | `Ctrl+H` / `Ctrl+R` | Hint / read the exercise aloud |
 | `Ctrl+Shift+R` | Repeat the last message |
 | `F1` | Open Help |
 | `Ctrl+Shift+K` | Show the shortcut table in Help |
-| `Alt+S` | Open Settings |
+| `Alt+S` | Open the Settings window (`Ctrl+Tab` moves between its tabs) |
 | `Ctrl+F12` | License and purchase |
 | `Ctrl+Q` | Exit |
 | `F10` or `Alt` | Focus the menu bar, then the arrow keys move through it |
@@ -83,10 +87,9 @@ exercise allows it.
   `QAccessibleAnnouncementEvent` without moving focus.
   Every answer result, every screen change and every settings change is announced
   there, so a learner who is not watching the exercise still hears the outcome.
-- **Focus on navigation.** By default focus moves to the navigation list when the
-  screen changes, so a screen reader re-reads the new screen's name. This is
-  `focus_on_screen_change` in Settings, and it can be turned off for a learner
-  who prefers to stay in the exercise.
+- **Focus moves into the screen.** By default, opening a screen puts focus on
+  its first control (on Home, the Continue button), and the screen's name is
+  announced. This is `focus_on_screen_change` in Settings.
 - **Errors are spoken, not only shown.** A wrong answer names the cell that
   differs and what was expected.
 - **Confirmation before losing work.** Leaving a lesson in progress asks first.
@@ -160,11 +163,11 @@ Be explicit about this rather than claiming compliance:
 Run this on a real Windows machine with the assistive technology the learner
 actually uses. Each step should be passable with the keyboard alone.
 
-1. Start the application. Confirm the window title and that the navigation list
-   is announced as the main menu.
+1. Start the application. Confirm the window title, and that the Screens list
+   and the menu bar are announced with different names.
 2. `Tab` through every control on the Home screen. Confirm each announces a name
    and a role, and that the focus highlight is visible against the background.
-3. Activate each of the four Home entries by keyboard. Confirm each goes to the
+3. Activate Continue and each of the four More entries on Home by keyboard. Confirm each goes to the
    screen its name says.
 4. Start a lesson. Answer one exercise correctly and one incorrectly. Confirm both
    outcomes are spoken, and that the wrong answer names what was expected.

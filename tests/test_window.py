@@ -109,7 +109,7 @@ def _answer_file_dialog(monkeypatch, chosen: str) -> None:
     An empty string is what Qt returns when the learner cancels, so the cancel
     path is testable the same way as the accept path.
     """
-    from app.ui.screens import settings as settings_screen
+    from app.ui import settings_dialog as settings_screen
 
     monkeypatch.setattr(
         settings_screen.QFileDialog, "getSaveFileName", staticmethod(lambda *a, **k: (chosen, ""))
@@ -131,7 +131,6 @@ class TestWindowStructure:
             "practice",
             "progress",
             "reference",
-            "settings",
             "help",
             "exams",
         }
@@ -148,11 +147,10 @@ class TestWindowStructure:
             "Home",
             "Lessons",
             "Free practice",
+            "Exams and certificates",
             "Your progress",
             "Braille reference",
-            "Settings",
             "Help",
-            "Exams and certificates",
         ]
 
     def test_no_navigation_label_is_a_translation_key(self, window) -> None:
@@ -161,7 +159,7 @@ class TestWindowStructure:
 
 
 class TestNavigation:
-    @pytest.mark.parametrize("screen_id", ["progress", "reference", "practice", "settings", "home"])
+    @pytest.mark.parametrize("screen_id", ["progress", "reference", "practice", "exams", "home"])
     def test_each_screen_can_be_shown(self, window, screen_id: str) -> None:
         window.navigate(screen_id)
         assert window._stack.currentWidget().screen_id == screen_id
@@ -191,11 +189,54 @@ class TestNavigation:
         assert not screen._choose.isHidden()
         assert screen._check.isHidden()
 
-    def test_arrow_keys_move_through_every_screen(self, window) -> None:
+    def test_arrow_keys_only_choose_and_enter_opens(self, window, qapp) -> None:
+        from PySide6.QtCore import Qt
+        from PySide6.QtTest import QTest
+        from PySide6.QtWidgets import QApplication
+
+        window.show()
+        qapp.processEvents()
         for row in range(window._nav.count()):
+            window._nav.setFocus()
             window._nav.setCurrentRow(row)
+            qapp.processEvents()
+            QTest.keyClick(window._nav, Qt.Key.Key_Return)
+            qapp.processEvents()
+            screen = window._stack.currentWidget()
             assert window._stack.currentIndex() == row
-            assert window._nav.currentRow() == row
+            focused = QApplication.focusWidget()
+            assert focused is not None and screen.isAncestorOf(focused), (row, focused)
+
+    def test_arrows_in_the_screen_list_do_not_switch_screens(self, window) -> None:
+        window.navigate("home")
+        window._nav.setCurrentRow(3)
+        assert window._stack.currentWidget().screen_id == "home"
+
+    def test_escape_on_a_screen_returns_to_the_screen_list(self, window, qapp) -> None:
+        from PySide6.QtCore import Qt
+        from PySide6.QtTest import QTest
+        from PySide6.QtWidgets import QApplication
+
+        window.show()
+        for screen_id in window._screens:
+            window.navigate(screen_id)
+            qapp.processEvents()
+            focused = QApplication.focusWidget()
+            QTest.keyClick(focused, Qt.Key.Key_Escape)
+            qapp.processEvents()
+            if screen_id == "help":
+                # Help steps back from its text to its contents first.
+                QTest.keyClick(QApplication.focusWidget(), Qt.Key.Key_Escape)
+                qapp.processEvents()
+            assert QApplication.focusWidget() is window._nav, screen_id
+            assert window._nav.currentItem().data(0x0100) == screen_id
+
+    @pytest.mark.parametrize("screen_id", ["progress", "reference"])
+    def test_tab_leaves_a_table(self, window, screen_id) -> None:
+        from PySide6.QtWidgets import QTableWidget
+
+        for table in window._screens[screen_id].findChildren(QTableWidget):
+            assert not table.tabKeyNavigation()
 
     def test_ctrl_tab_cycles_screens_and_wraps(self, window) -> None:
         ids = list(window._screens)
@@ -260,40 +301,58 @@ class TestHomeScreen:
 
 
 class TestHomeStartButtons:
-    """The explicit ways in, which a learner can reach without the choosers."""
+    """Continue first, then the lesson choosers, then the More buttons."""
+
+    def _more(self, screen):
+        return [screen._practice, screen._exams, screen._progress, screen._reference]
 
     def test_it_offers_every_entry(self, window) -> None:
         screen = _screen(window, "home")
-        buttons = [screen._learn_english, screen._learn_arabic, screen._learn_nemeth,
-                   screen._practice, screen._progress]
-        assert [b.objectName() for b in buttons] == [
-            "learnEnglishButton",
-            "learnArabicButton",
-            "learnNemethButton",
+        assert [b.objectName() for b in self._more(screen)] == [
             "practiceButton",
+            "examsButton",
             "progressButton",
+            "referenceButton",
         ]
 
     def test_every_entry_is_named_for_a_screen_reader(self, window) -> None:
         screen = _screen(window, "home")
-        for button in (screen._learn_english, screen._learn_arabic, screen._practice, screen._progress):
+        for button in [screen._resume, *self._more(screen)]:
             assert button.accessibleName()
-            assert "." not in button.accessibleName()
+            assert "home." not in button.accessibleName() and "nav." not in button.accessibleName()
 
     def test_no_entry_shows_a_translation_key(self, window) -> None:
         screen = _screen(window, "home")
-        for button in (screen._learn_english, screen._learn_arabic, screen._practice, screen._progress):
-            assert "." not in button.text()
+        for button in [screen._resume, *self._more(screen)]:
+            assert "home." not in button.text() and "nav." not in button.text()
 
-    def test_learn_english_switches_the_track(self, window) -> None:
-        window.context.settings.set("learning_language", "ar")
-        _screen(window, "home")._learn_english.click()
+    def test_continue_names_and_opens_the_next_lesson(self, window) -> None:
+        window.navigate("home")
+        screen = _screen(window, "home")
+        assert screen._resume.isEnabled()
+        assert screen._resume.text().startswith("Continue: ")
+        screen._resume.click()
+        assert window._stack.currentWidget().screen_id == "lesson"
+
+    def test_home_opens_on_continue(self, window, qapp) -> None:
+        from PySide6.QtWidgets import QApplication
+
+        window.show()
+        window.navigate("lesson")
+        window.navigate("home")
+        qapp.processEvents()
+        assert QApplication.focusWidget() is _screen(window, "home")._resume
+
+    def test_the_lessons_menu_still_switches_the_track(self, window) -> None:
+        window.context.settings.set("learning_language", "en")
+        window._learn("ar")
+        assert window.context.settings.get("learning_language") == "ar"
+        window._learn("en")
         assert window.context.settings.get("learning_language") == "en"
 
-    def test_learn_arabic_switches_the_track(self, window) -> None:
-        window.context.settings.set("learning_language", "en")
-        _screen(window, "home")._learn_arabic.click()
-        assert window.context.settings.get("learning_language") == "ar"
+    def test_the_exams_entry_navigates_to_exams(self, window) -> None:
+        _screen(window, "home")._exams.click()
+        assert window._stack.currentWidget().screen_id == "exams"
 
     def test_the_practice_entry_navigates_to_practice(self, window) -> None:
         _screen(window, "home")._practice.click()
@@ -321,9 +380,13 @@ class TestMenuAndExit:
         assert not window.isVisible()
 
 
-    def test_settings_is_reachable_from_the_menu(self, window) -> None:
+    def test_settings_is_reachable_from_the_menu(self, window, monkeypatch) -> None:
+        from app.ui.settings_dialog import SettingsDialog
+
+        opened = []
+        monkeypatch.setattr(SettingsDialog, "exec", lambda self: opened.append(self) or 0)
         window._menu_settings.trigger()
-        assert window._stack.currentWidget().screen_id == "settings"
+        assert len(opened) == 1 and opened[0].windowTitle() == "Settings"
 
     def test_the_help_action_opens_help(self, window) -> None:
         window._menu_help.trigger()
@@ -623,61 +686,110 @@ class TestLanguageSwitch:
         assert window.layoutDirection() == Qt.LayoutDirection.LeftToRight
 
 
-class TestSettingsScreen:
+class TestSettingsWindow:
+    """Settings is a window with tabs; nothing is saved before OK or Apply."""
+
     def test_it_shows_a_control_for_every_setting(self, window, context) -> None:
-        from app.settings.settings import SETTINGS
+        from app.ui.settings_dialog import shown_settings
 
-        from app.ui.screens.settings import _HIDDEN_SETTINGS
+        dialog = window.settings_dialog()
+        assert len(dialog._editors) == len(shown_settings())
 
-        screen = _screen(window, "settings")
-        shown = [s for s in SETTINGS if s.key not in _HIDDEN_SETTINGS and s.kind != "json"]
-        assert len(screen._editors) == len(shown)
+    def test_it_has_named_tabs_and_ok_cancel_apply(self, window) -> None:
+        dialog = window.settings_dialog()
+        tabs = [dialog._tabs.tabText(i) for i in range(dialog._tabs.count())]
+        assert tabs == ["General", "Display", "Learning", "Speech", "Accessibility", "Your data"]
+        assert [dialog._ok.text(), dialog._cancel.text(), dialog._apply.text()] == ["OK", "Cancel", "Apply"]
+        assert dialog._ok.isDefault()
 
-    def test_toggling_a_setting_persists_it(self, window, context) -> None:
-        screen = _screen(window, "settings")
-        editor = screen._editors["high_contrast"]
+    def test_a_change_is_saved_only_when_applied(self, window, context) -> None:
+        dialog = window.settings_dialog()
         wanted = not context.settings.get("high_contrast")
-
-        editor.setChecked(wanted)
-
+        dialog._editors["high_contrast"].setChecked(wanted)
+        assert context.settings.get("high_contrast") is not wanted
+        assert dialog._apply.isEnabled()
+        dialog.apply()
         assert context.settings.get("high_contrast") is wanted
+        assert not dialog._apply.isEnabled()
 
-    def test_a_slider_writes_its_value(self, window, context) -> None:
-        screen = _screen(window, "settings")
-        slider = screen._editors["font_size"]
-        slider.setValue(slider.maximum())
-        assert context.settings.get("font_size") == slider.maximum()
-        slider.setValue(slider.minimum())
+    def test_cancel_discards_changes(self, window, context) -> None:
+        before = context.settings.get("font_size")
+        dialog = window.settings_dialog()
+        spin = dialog._editors["font_size"]
+        spin.setValue(spin.maximum() if before != spin.maximum() else spin.minimum())
+        dialog._cancel.click()
+        assert context.settings.get("font_size") == before
+
+    def test_ok_saves_and_closes(self, window, context) -> None:
+        dialog = window.settings_dialog()
+        spin = dialog._editors["font_size"]
+        spin.setValue(spin.maximum())
+        dialog._ok.click()
+        assert context.settings.get("font_size") == spin.maximum()
+        assert dialog.result() == dialog.DialogCode.Accepted
+
+    def test_the_level_list_follows_the_language_chosen_in_the_window(self, window, context) -> None:
+        context.settings.set("learning_language", "en")
+        dialog = window.settings_dialog("learning")
+        language = dialog._editors["learning_language"]
+        language.setCurrentIndex(language.findData("ar"))
+        levels = dialog._editors["learning_category"]
+        values = [levels.itemData(i) for i in range(levels.count())]
+        assert values == context.lesson_engine.categories("ar")
+        assert context.settings.get("learning_language") == "en"
+
+    def test_applying_the_interface_language_switches_the_window(self, window, context) -> None:
+        dialog = window.settings_dialog()
+        box = dialog._editors["ui_language"]
+        box.setCurrentIndex(box.findData("ar"))
+        dialog.apply()
+        assert window._last_language == "ar"
+        assert dialog._ok.text() == "موافق"
+        assert dialog._cancel.text() == "إلغاء"
+        assert dialog._apply.text() == "تطبيق"
+        window._install_language("en")
 
     def test_no_setting_label_is_shown_as_a_key(self, window) -> None:
         from PySide6.QtWidgets import QLabel
 
-        screen = _screen(window, "settings")
-        labels = [label.text() for label in screen.findChildren(QLabel)]
+        dialog = window.settings_dialog()
+        labels = [label.text() for label in dialog.findChildren(QLabel)]
         assert not any(text.startswith("settings.") for text in labels)
 
 
 class TestSettingsDataSection:
     def test_it_offers_export_and_import(self, window) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         assert screen.findChild(QPushButton, "exportProgressButton") is not None
         assert screen.findChild(QPushButton, "importProgressButton") is not None
 
     def test_every_button_is_named_for_a_screen_reader(self, window) -> None:
-        screen = _screen(window, "settings")
-        for name in ("exportProgressButton", "importProgressButton"):
+        screen = window.settings_dialog("data")
+        for name in ("exportProgressButton", "importProgressButton", "resetSettingsButton"):
             button = screen.findChild(QPushButton, name)
             assert button is not None, name
             assert button.accessibleName(), name
 
     def test_no_data_label_is_shown_as_a_key(self, window) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         status = screen.findChild(QLabel, "dataStatusLabel")
         assert status is not None
         assert not status.text().startswith("settings.")
 
+    def test_reset_asks_first(self, window, context, monkeypatch) -> None:
+        from PySide6.QtWidgets import QMessageBox
+
+        context.settings.set("high_contrast", True)
+        screen = window.settings_dialog("data")
+        monkeypatch.setattr(QMessageBox, "question", lambda *a, **k: QMessageBox.StandardButton.No)
+        screen._reset_all()
+        assert context.settings.get("high_contrast") is True
+        monkeypatch.setattr(QMessageBox, "question", lambda *a, **k: QMessageBox.StandardButton.Yes)
+        screen._reset_all()
+        assert context.settings.get("high_contrast") is False
+
     def test_an_export_reaches_a_file(self, window, context, tmp_path, monkeypatch) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         target = tmp_path / "backup.json"
         _answer_file_dialog(monkeypatch, str(target))
 
@@ -688,7 +800,7 @@ class TestSettingsDataSection:
         assert screen._data_status.text() == screen.tr("settings.exportDone", name=target.name)
 
     def test_a_cancelled_export_writes_nothing(self, window, tmp_path, monkeypatch) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         _answer_file_dialog(monkeypatch, "")
 
         screen._export_progress()
@@ -697,7 +809,7 @@ class TestSettingsDataSection:
         assert list(tmp_path.glob("*.partial")) == []
 
     def test_a_failed_export_reports_a_message(self, window, tmp_path, monkeypatch) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         target = tmp_path / "missing" / "deeper" / "backup.json"
         monkeypatch.setattr(
             screen.context.tracker, "export_payload", _raise_storage_error, raising=True
@@ -709,7 +821,7 @@ class TestSettingsDataSection:
         assert screen._data_status.text() == screen.tr("error.exportFailed")
 
     def test_an_import_reports_what_it_restored(self, window, tmp_path, monkeypatch) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         backup = tmp_path / "backup.json"
         _answer_file_dialog(monkeypatch, str(backup))
         screen._export_progress()
@@ -725,7 +837,7 @@ class TestSettingsDataSection:
         )
 
     def test_a_refused_import_reports_a_message(self, window, tmp_path, monkeypatch) -> None:
-        screen = _screen(window, "settings")
+        screen = window.settings_dialog("data")
         alien = tmp_path / "alien.json"
         alien.write_text('{"schema": "someone.else/9"}', encoding="utf-8")
         _answer_file_dialog(monkeypatch, str(alien))

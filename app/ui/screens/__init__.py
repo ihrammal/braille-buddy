@@ -9,7 +9,6 @@ from .lesson import LessonScreen
 from .practice import PracticeScreen
 from .progress import ProgressScreen
 from .reference import ReferenceScreen
-from .settings import SettingsScreen
 from .exams import ExamsScreen
 
 __all__ = [
@@ -21,7 +20,6 @@ __all__ = [
     "PracticeScreen",
     "ProgressScreen",
     "ReferenceScreen",
-    "SettingsScreen",
     "SCREEN_CLASSES",
 ]
 
@@ -30,9 +28,10 @@ SCREEN_CLASSES: tuple[type[Screen], ...] = (
     HomeScreen,
     LessonScreen,
     PracticeScreen,
+    ExamsScreen,
     ProgressScreen,
     ReferenceScreen,
-    SettingsScreen,
     HelpScreen,
-    ExamsScreen,
 )
+# Settings is not a screen: it is a window with OK, Cancel and Apply
+# (app.ui.settings_dialog), opened from File > Settings or Alt+S.

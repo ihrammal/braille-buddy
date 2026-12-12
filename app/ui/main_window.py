@@ -33,7 +33,7 @@ _ROLE = Qt.ItemDataRole.UserRole
 
 #: Number keys that jump straight to a screen, so a learner who knows the layout
 #: never has to step through the list.  The order matches ``SCREEN_CLASSES``.
-_NAV_SHORTCUTS = ("1", "2", "3", "4", "5", "6", "7", "8")
+_NAV_SHORTCUTS = ("1", "2", "3", "4", "5", "6", "7", "8", "9")
 
 #: Where learners reach the developer.
 CONTACT_EMAIL = "iman.rammal@gmail.com"
@@ -57,7 +57,6 @@ _SCREEN_TITLE_KEYS = {
     "practice": "nav.practice",
     "progress": "nav.progress",
     "reference": "nav.reference",
-    "settings": "nav.settings",
     "help": "nav.help",
     "exams": "exam.title",
 }
@@ -379,16 +378,44 @@ class MainWindow(QMainWindow):
         self._menu_texts.append((action, key))
         return action
 
-    def _go_to_settings(self) -> None:
-        self.navigate("settings")
+    def settings_dialog(self, tab: str = "general"):
+        """A Settings window for this window, not yet shown."""
+        from app.ui.settings_dialog import SettingsDialog
+
+        dialog = SettingsDialog(self.context, self, tab=tab)
+        dialog.applied.connect(self._settings_applied)
+        return dialog
+
+    def _go_to_settings(self, _checked: bool = False, tab: str = "general") -> None:
+        """Open the Settings window; focus comes back where it was."""
+        focused = _application().focusWidget()
+        dialog = self.settings_dialog(tab)
+        dialog.exec()
+        dialog.deleteLater()
+        if focused is not None:
+            try:
+                focused.setFocus(Qt.FocusReason.OtherFocusReason)
+            except RuntimeError:  # rebuilt in another language meanwhile
+                self._focus_screens()
+
+    def _settings_applied(self, keys: list) -> None:
+        """Make saved settings take effect: theme, language, every screen."""
+        apply_theme(_application(), self.context.settings)
+        self.announcer.enabled = bool(self.context.settings.get("screen_reader_compat", True))
+        if "check_updates_automatically" in keys or not keys:
+            self._menu_auto_updates.setChecked(
+                bool(self.context.settings.get("check_updates_automatically", True)))
+        self._on_screen_changed()
 
     def _export_progress(self) -> None:
-        self.navigate("settings")
-        self._screens["settings"]._export_progress()
+        dialog = self.settings_dialog("data")
+        dialog._export_progress()
+        dialog.deleteLater()
 
     def _import_progress(self) -> None:
-        self.navigate("settings")
-        self._screens["settings"]._import_progress()
+        dialog = self.settings_dialog("data")
+        dialog._import_progress()
+        dialog.deleteLater()
 
     def _step_screen(self, delta: int) -> None:
         """Move to the next or previous screen, wrapping at either end."""
@@ -526,8 +553,13 @@ class MainWindow(QMainWindow):
         # "Screens", not "menu": the menu bar is a different control, and one
         # shared name made a screen reader mix the two up.
         self._nav.setAccessibleName(self.context.tr("nav.screens"))
-        self._nav.currentItemChanged.connect(self._on_nav_changed)
+        self._nav.setAccessibleDescription(self.context.tr("nav.screensHint"))
+        # Arrows only move through the list; Enter (or a click) opens the
+        # screen and puts focus inside it.  Opening a screen on every arrow
+        # press made the screen reader read the list and the new screen at
+        # once, and left focus in the list, where Enter did nothing.
         self._nav.itemActivated.connect(self._on_nav_activated)
+        self._nav.itemClicked.connect(self._on_nav_activated)
         layout.addWidget(self._nav)
 
         right = QWidget(central)
@@ -556,6 +588,7 @@ class MainWindow(QMainWindow):
         screen.open_lesson.connect(self.open_lesson)
         screen.announce.connect(self.announce)
         screen.changed.connect(self._on_screen_changed)
+        screen.back.connect(self._focus_screens)
         return screen
 
     def _rebuild_screens_in_new_language(self) -> None:
@@ -570,7 +603,7 @@ class MainWindow(QMainWindow):
         current_id = getattr(current, "screen_id", None)
         for index, screen_class in enumerate(SCREEN_CLASSES):
             old = self._screens.get(screen_class.screen_id)
-            if old is None or screen_class.screen_id == "settings":
+            if old is None:
                 continue
             if getattr(old, "_session", None) is not None:
                 old.retranslate()
@@ -612,9 +645,12 @@ class MainWindow(QMainWindow):
 
     # -------------------------------------------------------------- navigation
     def navigate(self, screen_id: str) -> None:
-        """Show the screen with *screen_id*."""
+        """Show the screen with *screen_id*, with focus inside it."""
         if screen_id == "license":
             self.show_license("license.locked")
+            return
+        if screen_id == "settings":
+            self._go_to_settings()
             return
         if screen_id not in self._screens:
             return
@@ -630,17 +666,22 @@ class MainWindow(QMainWindow):
         self._select_nav(screen_id)
         self._announce_screen(self._screens[screen_id])
 
-    def _on_nav_changed(self, current: QListWidgetItem | None, _previous=None) -> None:
-        if self._building or current is None:
+    def _on_nav_activated(self, current: QListWidgetItem) -> None:
+        """Enter or a click on a screen's name: open it, focus inside it."""
+        screen_id = current.data(_ROLE) if current is not None else None
+        if not screen_id:
             return
-        screen_id = current.data(_ROLE)
-        if screen_id:
+        if self._current_screen() is self._screens.get(screen_id):
+            self._announce_screen(self._screens[screen_id])
+        else:
             self.navigate(screen_id)
 
-    def _on_nav_activated(self, current: QListWidgetItem) -> None:
-        screen_id = current.data(_ROLE)
-        if screen_id == "home":
-            self.navigate("home")
+    def _focus_screens(self) -> None:
+        """Escape on a screen: back to the Screens list, on that screen's name."""
+        current = self._current_screen()
+        if current is not None:
+            self._select_nav(current.screen_id)
+        self._nav.setFocus(Qt.FocusReason.OtherFocusReason)
 
     def _index_of(self, screen_id: str) -> int:
         for index in range(self._stack.count()):
@@ -682,9 +723,9 @@ class MainWindow(QMainWindow):
 
     def _announce_screen(self, screen) -> None:
         screen.became_active()
-        if self.context.settings.get("focus_on_screen_change", True):
-            self._nav.setFocus(Qt.FocusReason.OtherFocusReason)
         self.announce(screen.title())
+        if self.context.settings.get("focus_on_screen_change", True):
+            screen.focus_first()
 
     def _on_screen_changed(self) -> None:
         self._fill_nav()
@@ -717,12 +758,11 @@ class MainWindow(QMainWindow):
             self._update_title()
             self.setAccessibleName(translator.tr("app.title"))
             self._nav.setAccessibleName(translator.tr("nav.screens"))
+            self._nav.setAccessibleDescription(translator.tr("nav.screensHint"))
             self.announcer.region.setAccessibleName(translator.tr("status"))
             self.announcer.clear()
             apply_theme(_application(), self.context.settings)
             self._retranslate_menu()
-            if "settings" in self._screens:
-                self._screens["settings"].retranslate()
             self._rebuild_screens_in_new_language()
         finally:
             self._installing_language = False
