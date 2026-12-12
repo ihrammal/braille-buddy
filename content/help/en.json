@@ -56,6 +56,7 @@
         "The window has two parts: the Screens list on the left, and the open screen beside it.",
         "In the Screens list, use the Up and Down arrows to choose a screen, then press Enter to open it. Focus moves into the screen, on its first control.",
         "On any screen, press Escape to come back to the Screens list. Nothing you were doing is lost: a lesson stays open where you left it.",
+        "In Help, the topic you choose is shown beside the contents. Press Enter on a topic to open it as a web page in your browser: the contents, the previous and next topics, and every web and email address there are links.",
         "From anywhere, Ctrl+Tab goes to the next screen and Ctrl+Shift+Tab to the previous one. Alt+1 to Alt+7 open a screen directly: Home, Lessons, Practice, Exams and certificates, Progress, Braille reference and Help.",
         "Tab and Shift+Tab move forward and backward between the controls of a screen; Tab always leaves a table. Arrow keys move within a list, a table or a box. Enter activates the selected item.",
         "Settings opens in its own window (Alt+S). Ctrl+Tab moves between its pages. Changes are saved only when you press OK or Apply; Cancel or Escape closes it without saving.",

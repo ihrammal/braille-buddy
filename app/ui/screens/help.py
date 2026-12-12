@@ -10,6 +10,8 @@ the learner wants to come back to should not interrupt what they were doing.
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QKeySequence, QShortcut
 from PySide6.QtWidgets import (
@@ -52,9 +54,10 @@ class HelpScreen(Screen):
     def build(self) -> None:
         layout = self.layout()
 
-        # Contents on one side, the topic text on the other, like a help
-        # window: arrows move through the topics, Enter reads the topic, and
-        # Escape goes back to the contents.
+        # Contents on one side, the topic text on the other: arrows move
+        # through the topics and show each one beside the list.  Enter opens
+        # the topic as a web page in the learner's browser, where the contents
+        # are real links and a screen reader reads headings and links as usual.
         body = QHBoxLayout()
         contents = QVBoxLayout()
         contents_label = QLabel(self.tr("help.contents"), self)
@@ -63,7 +66,7 @@ class HelpScreen(Screen):
         contents_label.setBuddy(self._topics)
         accessible_label_for(self._topics, self.tr("help.contents"), self.tr("help.contentsHint"))
         self._topics.currentRowChanged.connect(lambda _row: self._show_topic())
-        self._topics.itemActivated.connect(lambda _item: self._read_topic())
+        self._topics.itemActivated.connect(lambda _item: self.open_in_browser())
         contents.addWidget(contents_label)
         contents.addWidget(self._topics, 1)
 
@@ -71,6 +74,13 @@ class HelpScreen(Screen):
         self._shortcuts_button.setObjectName("helpShortcutsButton")
         self._shortcuts_button.clicked.connect(self.show_shortcuts)
         contents.addWidget(self._shortcuts_button)
+
+        self._browser_button = QPushButton(self.tr("help.openInBrowser"), self)
+        self._browser_button.setObjectName("helpOpenInBrowserButton")
+        self._browser_button.setAccessibleName(self.tr("help.openInBrowser"))
+        self._browser_button.setAccessibleDescription(self.tr("help.openInBrowserHint"))
+        self._browser_button.clicked.connect(lambda: self.open_in_browser())
+        contents.addWidget(self._browser_button)
         body.addLayout(contents, 1)
 
         self._browser = QTextBrowser(self)
@@ -155,6 +165,37 @@ class HelpScreen(Screen):
             if self._topics.item(row).data(Qt.ItemDataRole.UserRole) == topic_id:
                 return row
         return -1
+
+    def open_in_browser(self, topic_id: str | None = None) -> Path | None:
+        """Open the chosen topic (or the contents) as a web page in the browser.
+
+        Returns the page opened, or None when there is no help to show.
+        """
+        if self._document is None:
+            return None
+        from app.config.paths import get_paths
+        from app.ui.help_pages import write_help_pages
+
+        folder = get_paths().data_root / "help" / self._document.language
+        try:
+            pages = write_help_pages(
+                self._document, folder, self.tr,
+                language=self._document.language,
+                rtl=self._document.language == "ar",
+            )
+        except OSError:
+            self.say(self.tr("error.missingHelp"), visible=True)
+            return None
+        wanted = topic_id or self._current_topic() or "__contents__"
+        page = pages.get(wanted, pages["__contents__"])
+        item = self._topics.item(self._row_of(wanted)) if self._row_of(wanted) >= 0 else None
+        title = item.text() if item is not None else self.tr("help.contents")
+        from PySide6.QtCore import QUrl
+        from PySide6.QtGui import QDesktopServices
+
+        QDesktopServices.openUrl(QUrl.fromLocalFile(str(page)))
+        self.say(self.tr("help.opening", topic=title), visible=True)
+        return page
 
     def _read_topic(self) -> None:
         """Enter on a topic: move to its text so it can be read line by line."""

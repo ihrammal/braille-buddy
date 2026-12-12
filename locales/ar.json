@@ -374,7 +374,7 @@
   "menu.accessibilityGuide": "دليل إمكانية الوصول",
   "menu.reportProblem": "الإبلاغ عن مشكلة بالبريد الإلكتروني",
   "help.contents": "محتويات المساعدة",
-  "help.contentsHint": "استخدم السهمين للأعلى وللأسفل لاختيار موضوع، ثم اضغط Enter لقراءته. اضغط Escape داخل النص للعودة إلى هنا.",
+  "help.contentsHint": "استخدم السهمين للأعلى وللأسفل لاختيار موضوع، ويظهر نصه بجانب هذه القائمة. اضغط Enter لفتح الموضوع صفحةَ ويب في المتصفح، وفيها المحتويات روابط. أو اضغط Tab لقراءة النص هنا.",
   "about.links": "المشروع والتواصل",
   "about.github": "صفحة المشروع على GitHub",
   "about.email": "البريد الإلكتروني",
@@ -441,5 +441,13 @@
   "nav.screensHint": "استخدم السهمين للأعلى وللأسفل لاختيار شاشة، ثم اضغط Enter لفتحها. في أي شاشة، اضغط Escape للعودة إلى هذه القائمة.",
   "home.chooseLesson": "اختيار درس",
   "home.more": "المزيد",
-  "home.continueWith": "متابعة: {lesson}"
+  "home.continueWith": "متابعة: {lesson}",
+  "help.openInBrowser": "فتح في متصفح الويب",
+  "help.openInBrowserHint": "يفتح الموضوع المختار صفحةَ ويب، وفيها محتويات المساعدة روابط.",
+  "help.opening": "يجري فتح {topic} في متصفح الويب.",
+  "help.backToContents": "العودة إلى محتويات المساعدة",
+  "help.previousTopic": "الموضوع السابق: {topic}",
+  "help.nextTopic": "الموضوع التالي: {topic}",
+  "help.keys": "المفاتيح",
+  "help.action": "الوظيفة"
 }

@@ -374,7 +374,7 @@
   "menu.accessibilityGuide": "Accessibility guide",
   "menu.reportProblem": "Report a problem by email",
   "help.contents": "Help contents",
-  "help.contentsHint": "Use the Up and Down arrows to choose a topic, then press Enter to read it. Press Escape in the text to come back here.",
+  "help.contentsHint": "Use the Up and Down arrows to choose a topic; its text is shown beside this list. Press Enter to open the topic as a web page in your browser, where the contents are links. Press Tab to read the text here instead.",
   "about.links": "Project and contact",
   "about.github": "Project page on GitHub",
   "about.email": "Email",
@@ -441,5 +441,13 @@
   "nav.screensHint": "Use the Up and Down arrows to choose a screen, then press Enter to open it. On any screen, press Escape to come back to this list.",
   "home.chooseLesson": "Choose a lesson",
   "home.more": "More",
-  "home.continueWith": "Continue: {lesson}"
+  "home.continueWith": "Continue: {lesson}",
+  "help.openInBrowser": "Open in web browser",
+  "help.openInBrowserHint": "Opens the chosen topic as a web page, with the help contents as links.",
+  "help.opening": "Opening {topic} in your web browser.",
+  "help.backToContents": "Back to help contents",
+  "help.previousTopic": "Previous topic: {topic}",
+  "help.nextTopic": "Next topic: {topic}",
+  "help.keys": "Keys",
+  "help.action": "What it does"
 }
