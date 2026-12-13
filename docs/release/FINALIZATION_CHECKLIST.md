@@ -1,6 +1,6 @@
 # Finalization checklist — 29 October 2026
 
-Publication remains on hold. Approved cells and the certificate design do not
+Published 13 December 2026 as v1.0.1. Approved cells and the certificate design do not
 need blanket reapproval. See the current release handoff for the decision record.
 
 - [x] Apply signed sheets 01–06 and archive exact signed files with hashes.
@@ -18,14 +18,16 @@ need blanket reapproval. See the current release handoff for the decision record
       (Iman, previous build, reported 13 December 2026).
 - [x] Nemeth: all 120 rows, the course, exam and certificate approved by Iman
       on 13 December 2026 (signed sheets archived in iman-2026-12-13).
-- [ ] Final check by Iman on the new installer (NVDA, Braille Emotion, Nemeth
-      lessons with the Arabic interface).
+- [x] Final check by Iman on the new installer (NVDA, Braille Emotion, Nemeth
+      lessons with the Arabic interface): tested, reported 13 December 2026.
 - [ ] Run NV-24 through NV-26 in a separate account or clean machine.
 - [ ] Record clean installation, upgrade and learner-data preservation results.
-- [ ] Resolve remaining reference publication metadata or retain its explicit
-      incomplete/provisional labeling in the accepted release description.
-- [ ] Record final accepted installer filename and SHA256.
-- [ ] Obtain explicit publication authorization for that accepted build.
+- [x] Retain the explicit provisional labeling of Arabic reference data in the
+      release description.
+- [x] Final accepted installer: BrailleBuddy-Setup-1.0.1.exe,
+      SHA256 643dc78ffd0d9407076825cdc77c0b868c3f58108352361678bf36beb43a6ae3.
+- [x] Publication authorized by Iman on 13 December 2026 ("I tested it, publish
+      braille buddy"); published as GitHub release v1.0.1.
 
 Use NVDA_CHECKLIST_AR.txt and NVDA_RESULTS.txt in this directory. The dated
 review installer is for acceptance testing; its successful startup does not

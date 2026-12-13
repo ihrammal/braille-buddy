@@ -11,11 +11,11 @@ is on hold until Iman approves it. See the
 Earlier dated reports were removed in the 18 November cleanup; they are kept
 in git history and in `D:\my apps\BrailleBuddy-removed-files-2026-11-18.zip`.
 
-## Publication hold
+## Publication
 
-Iman instructed: do not publish until all steps are finished and the
-application is ready for use. Do not push, create a repository, upload an
-installer or create a release until Iman authorizes publication.
+Iman tested the final installer and authorized publication on 13 December
+2026. Published as GitHub release v1.0.1: BrailleBuddy-Setup-1.0.1.exe,
+SHA256 643dc78ffd0d9407076825cdc77c0b868c3f58108352361678bf36beb43a6ae3. Any later release needs her authorization again.
 
 ## Still required before release
 

@@ -8,11 +8,11 @@ teaches a structured curriculum, generates exercises from the Braille standards
 data, tracks progress across sessions, and is built to be operated entirely
 from the keyboard with a screen reader.
 
-> **Development preview — 18 November 2026:** All 134 lessons and all ten
-> desktop exam scopes are available. BrailleBuddy runs as a 30-day trial and
-> is unlocked with a licence key from Iman Rammal. See
-> [the current handoff](RELEASE_HANDOFF_2026-11-18.md). NVDA/Braille Emotion,
-> clean installation and upgrade acceptance remain pending; publication is on hold.
+> **Version 1.0.1 — 13 December 2026:** the first public release. All English
+> and Arabic lessons, the Nemeth Code course and eleven exam scopes are
+> available. BrailleBuddy runs as a 30-day trial and is unlocked with a licence
+> key from Iman Rammal. Download the installer from the
+> [Releases page](https://github.com/ihrammal/braille-buddy/releases).
 
 ## Features
 

@@ -1,4 +1,4 @@
-# Unreleased — 30 November 2026
+# BrailleBuddy 1.0.1 — first public release, 13 December 2026
 
 - Home screen in three steps: learning language, then a Categories list that
   says how much of each category is done, then the Lessons list of that
