@@ -20,8 +20,10 @@ need blanket reapproval. See the current release handoff for the decision record
       on 13 December 2026 (signed sheets archived in iman-2026-12-13).
 - [x] Final check by Iman on the new installer (NVDA, Braille Emotion, Nemeth
       lessons with the Arabic interface): tested, reported 13 December 2026.
-- [ ] Run NV-24 through NV-26 in a separate account or clean machine.
-- [ ] Record clean installation, upgrade and learner-data preservation results.
+- [x] Run NV-24 through NV-26 in a separate account or clean machine
+      (Iman, reported 13 December 2026).
+- [x] Record clean installation, upgrade and learner-data preservation results:
+      Iman reported the clean installation test done on 13 December 2026.
 - [x] Retain the explicit provisional labeling of Arabic reference data in the
       release description.
 - [x] Final accepted installer: BrailleBuddy-Setup-1.0.1.exe,
