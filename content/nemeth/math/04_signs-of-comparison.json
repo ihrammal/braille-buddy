@@ -27,12 +27,16 @@
     {
       "kind": "explanation",
       "title": "Equals and its relatives",
-      "body": "Equals is dots 4-6 then 1-3. Not equal puts dots 3-4 in front of it. Greater than is dots 4-6 then dot 2; less than is dot 5 then dots 1-3. (Rule 21, PDF page 277.)"
+      "body": "Equals is dots 4-6 then 1-3. Not equal puts dots 3-4 in front of it. Greater than is dots 4-6 then dot 2; less than is dot 5 then dots 1-3. (Rule 21, PDF page 277.)",
+      "title_ar": "علامة المساواة وما يشبهها",
+      "body_ar": "علامة المساواة هي النقطتان 4-6 ثم 1-3، وعلامة «لا يساوي» تضع النقطتين 3-4 قبلها. وعلامة «أكبر من» هي النقطتان 4-6 ثم النقطة 2، وعلامة «أصغر من» هي النقطة 5 ثم النقطتان 1-3. (القاعدة 21، صفحة PDF رقم 277.)"
     },
     {
       "kind": "explanation",
       "title": "Spacing",
-      "body": "Leave a space before and after a comparison sign. A number after that space takes the numeric indicator. (Examples 3-25 and 21-29, PDF pages 32 and 292.)"
+      "body": "Leave a space before and after a comparison sign. A number after that space takes the numeric indicator. (Examples 3-25 and 21-29, PDF pages 32 and 292.)",
+      "title_ar": "المسافات",
+      "body_ar": "تُترك مسافة قبل علامة المقارنة وبعدها، والعدد الذي يأتي بعد هذه المسافة يُكتب قبله مؤشر الرقم. (المثالان 3-25 و21-29، صفحتا PDF رقم 32 و292.)"
     }
   ],
   "exercises": [

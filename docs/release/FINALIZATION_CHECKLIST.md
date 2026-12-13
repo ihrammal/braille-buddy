@@ -14,7 +14,12 @@ need blanket reapproval. See the current release handoff for the decision record
 - [x] Apply all four sheet 08 approvals after checking current fingerprints.
 - [x] Preserve sheet 08 and record Iman's explicit chat confirmation on 29 October.
 - [x] Confirm all ten desktop course fingerprints are approved.
-- [ ] Run NV-01 through NV-23 using actual NVDA and Braille Emotion.
+- [x] Run NV-01 through NV-23 using actual NVDA and Braille Emotion
+      (Iman, previous build, reported 13 December 2026).
+- [x] Nemeth: all 120 rows, the course, exam and certificate approved by Iman
+      on 13 December 2026 (signed sheets archived in iman-2026-12-13).
+- [ ] Final check by Iman on the new installer (NVDA, Braille Emotion, Nemeth
+      lessons with the Arabic interface).
 - [ ] Run NV-24 through NV-26 in a separate account or clean machine.
 - [ ] Record clean installation, upgrade and learner-data preservation results.
 - [ ] Resolve remaining reference publication metadata or retain its explicit

@@ -27,12 +27,16 @@
     {
       "kind": "explanation",
       "title": "The four operations",
-      "body": "Plus is dots 3-4-6. Minus is dots 3-6. The multiplication cross is dot 4 then dots 1-6, and the multiplication dot is dots 1-6. Divided by is dots 4-6 then dots 3-4. (Rule 20, PDF pages 266 and 267.)"
+      "body": "Plus is dots 3-4-6. Minus is dots 3-6. The multiplication cross is dot 4 then dots 1-6, and the multiplication dot is dots 1-6. Divided by is dots 4-6 then dots 3-4. (Rule 20, PDF pages 266 and 267.)",
+      "title_ar": "العمليات الأربع",
+      "body_ar": "علامة الجمع هي النقاط 3-4-6، وعلامة الطرح هي النقطتان 3-6. وعلامة الضرب (×) هي النقطة 4 ثم النقطتان 1-6، ونقطة الضرب هي النقطتان 1-6. وعلامة القسمة هي النقطتان 4-6 ثم النقطتان 3-4. (القاعدة 20، صفحتا PDF رقم 266 و267.)"
     },
     {
       "kind": "explanation",
       "title": "No spaces",
-      "body": "No space is left before or after a sign of operation. In 12 ÷ 3 the number 3 follows the sign directly, so it has no numeric indicator. (Example 20-10, PDF page 269.)"
+      "body": "No space is left before or after a sign of operation. In 12 ÷ 3 the number 3 follows the sign directly, so it has no numeric indicator. (Example 20-10, PDF page 269.)",
+      "title_ar": "بلا مسافات",
+      "body_ar": "لا تُترك مسافة قبل علامة العملية ولا بعدها. ففي 12 ÷ 3 يأتي الرقم 3 بعد العلامة مباشرة، لذلك لا يُكتب قبله مؤشر الرقم. (المثال 20-10، صفحة PDF رقم 269.)"
     }
   ],
   "exercises": [

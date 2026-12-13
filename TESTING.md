@@ -47,7 +47,7 @@ last full audit; run `pytest --collect-only -q` for current numbers.
 | `test_paths.py` | 19 | Resource discovery, `BRAILLEBUDDY_RESOURCE_ROOT`, missing resources, data directory |
 | `test_ui.py` | 44 | Widgets, Braille rendering, cell views, theme, announcements |
 | `test_window.py` | 91 | The window, navigation, menu, Exit, screens, language switching, reference banner, help, the blocked-practice explanation, screen-reader focus on lesson text, Enter on buttons, Ctrl+Tab screen switching |
-| `test_nemeth_course.py` | 9 | The Nemeth 2022 track: generated data is current, every lesson is startable and assessable, the exam waits for instructor approval, the certificate |
+| `test_nemeth_course.py` | 11 | The Nemeth 2022 track: generated data is current, every row is verified from the signed sheet, every explanation has Arabic and it shows with the Arabic interface, every lesson is startable and assessable, the exam is approved and waits for the lessons, the certificate |
 | `test_reference_screen.py` | 16 | Reference columns, filters, inherited level/category, search, cell display |
 | `test_sources.py` | 105 | The source registry, ingestion, comparison, and every promotion gate |
 | `test_review_queues.py` | 31 | The UEB and Arabic review queues, their batches, and the reviewer tool |

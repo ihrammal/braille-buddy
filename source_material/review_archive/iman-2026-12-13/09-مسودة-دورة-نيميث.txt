@@ -1,0 +1,85 @@
+مسودة دورة نيميث (Nemeth) — للمراجعة فقط، غير مضافة إلى البرنامج
+Nemeth course draft — FOR REVIEW ONLY, not added to the app
+تاريخ / Date: 2026-11-18
+
+لماذا ليست في البرنامج بعد؟ / Why it is not in the app yet
+- المشروع لا يملك نسخة من كتاب نيميث 2022 الصادر عن BANA. الرموز أدناه كتبتها
+  من معرفتي العامة، ولم أطابقها مع الكتاب. قاعدة المشروع: لا يرى المتعلم أي رمز
+  قبل مراجعتك له مقابل المصدر.
+- The project does not hold BANA's Nemeth Code 2022. The cells below are from
+  general knowledge and have NOT been checked against the book. The project
+  rule is that learners see no symbol until you have checked it at the source.
+- البرنامج حاليًا يربط كل لغة بمعيار واحد (الإنجليزية = UEB). إضافة نيميث تحتاج
+  إلى تعديل برمجي في المحرك والاختبارات والشهادات، وسأنفّذه بعد موافقتك على
+  الجدول.
+- The engine binds one standard per language (English = UEB). Nemeth needs an
+  engine change for lessons, exams and certificates, done after you approve.
+
+المصدر المطلوب / Source needed
+BANA, The Nemeth Braille Code for Mathematics and Science Notation, 2022
+(with April 2025 updates): https://www.brailleauthority.org/nemeth-code
+يسمح الكتاب بالنسخ لكن يمنع التعديل والبيع؛ لذلك الدروس ستكون بصياغتنا الخاصة.
+
+ترتيب الدروس المقترح / Proposed lessons
+ 1. ما هو نيميث ومتى يُستخدم مع UEB / What Nemeth is; switching from UEB
+ 2. الأرقام: مؤشر الرقم والأرقام في الجزء السفلي من الخلية / Numbers
+ 3. الفاصلة العشرية / Decimal point
+ 4. العمليات الأربع / The four operations
+ 5. علاقات المساواة والمقارنة / Equals, greater than, less than
+ 6. الكسور البسيطة والأعداد الكسرية / Simple fractions and mixed numbers
+ 7. الأسس والجذور / Superscripts and square roots
+ 8. الأقواس والنسبة المئوية والعملة / Grouping, percent, dollar
+ 9. مراجعة واختبار نهائي / Review and final exam
+
+جدول الرموز — يحتاج كل سطر إلى: صحيح / خطأ (مع التصحيح) / رقم الصفحة
+Symbol table — mark each line CORRECT / WRONG (with correction) / page number
+
+ #  الرمز / Symbol                         النقاط / Dots          الخلية   حكمك / Your decision
+ 1  Opening Nemeth indicator (in UEB text)  456, 146              ⠸⠩      ______
+ 2  Closing Nemeth indicator                456, 156              ⠸⠱      ______
+ 3  Numeric indicator                       3456                  ⠼       ______
+ 4  Digit 1                                 2                     ⠂       ______
+ 5  Digit 2                                 2-3                   ⠆       ______
+ 6  Digit 3                                 2-5                   ⠒       ______
+ 7  Digit 4                                 2-5-6                 ⠲       ______
+ 8  Digit 5                                 2-6                   ⠢       ______
+ 9  Digit 6                                 2-3-5                 ⠖       ______
+10  Digit 7                                 2-3-5-6               ⠶       ______
+11  Digit 8                                 2-3-6                 ⠦       ______
+12  Digit 9                                 3-5                   ⠔       ______
+13  Digit 0                                 3-5-6                 ⠴       ______
+14  Decimal point                           46                    ⠨       ______
+15  Plus                                    346                   ⠬       ______
+16  Minus                                   36                    ⠤       ______
+17  Times (cross)                           4, 16                 ⠈⠡      ______
+18  Times (dot)                             16                    ⠡       ______
+19  Divided by                              46, 34                ⠨⠌      ______
+20  Equals (spaced before and after)        46, 13                ⠨⠅      ______
+21  Greater than                            46, 2                 ⠨⠂      ______
+22  Less than                               5, 13                 ⠐⠅      ______
+23  Simple fraction, open                   1456                  ⠹       ______
+24  Fraction line                           34                    ⠌       ______
+25  Simple fraction, close                  3456                  ⠼       ______
+26  Mixed number fraction, open             456, 1456             ⠸⠹      ______
+27  Mixed number fraction, close            456, 3456             ⠸⠼      ______
+28  Superscript (level) indicator           45                    ⠘       ______
+29  Baseline indicator                      5                     ⠐       ______
+30  Square root (radical)                   345                   ⠜       ______
+31  Termination of radical                  12456                 ⠻       ______
+32  Opening parenthesis                     12356                 ⠷       ______
+33  Closing parenthesis                     23456                 ⠾       ______
+34  Percent                                 4, 356                ⠈⠴      ______
+35  Dollar sign                             4, 234                ⠈⠎      ______
+36  Punctuation indicator                   456                   ⠸       ______
+
+قرار مطلوب منك / Decisions needed
+[ ] هل أنزّل كتاب BANA نيميث 2022 (PDF مجاني من الموقع الرسمي) لأطابق الجدول؟
+    May I download the free BANA Nemeth 2022 PDF to check this table?
+[ ] هل تكون الدورة باللغة الإنجليزية فقط، أم بشرح عربي أيضًا؟
+    English only, or with Arabic explanations as well?
+[ ] هل تدخل الدورة في الشهادات والاختبارات النهائية؟
+    Should Nemeth have its own final exam and certificate? yes
+The course is in English, and Arabic explanation	
+the same certificate standards apply to this course: also quizzes and exams. yes
+
+approve by Iman Rammal 13/12/2026

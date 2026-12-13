@@ -24,12 +24,16 @@
     {
       "kind": "explanation",
       "title": "Level indicators",
-      "body": "The superscript indicator is dots 4-5, the subscript indicator is dots 5-6, and the baseline indicator, which returns to the main line, is dot 5. (Rule 14, PDF page 170.)"
+      "body": "The superscript indicator is dots 4-5, the subscript indicator is dots 5-6, and the baseline indicator, which returns to the main line, is dot 5. (Rule 14, PDF page 170.)",
+      "title_ar": "مؤشرات المستوى",
+      "body_ar": "مؤشر الأس (الكتابة المرتفعة) هو النقطتان 4-5، ومؤشر الكتابة المنخفضة هو النقطتان 5-6، ومؤشر العودة إلى السطر الأساسي هو النقطة 5. (القاعدة 14، صفحة PDF رقم 170.)"
     },
     {
       "kind": "explanation",
       "title": "Returning to the baseline",
-      "body": "After a superscript, the baseline indicator is needed before a sign that continues on the main line, as in (x² + y²). A space also returns to the baseline. (Example 19-9, PDF page 255.)"
+      "body": "After a superscript, the baseline indicator is needed before a sign that continues on the main line, as in (x² + y²). A space also returns to the baseline. (Example 19-9, PDF page 255.)",
+      "title_ar": "العودة إلى السطر الأساسي",
+      "body_ar": "بعد الأس، يلزم مؤشر السطر الأساسي قبل أي رمز يكمل على السطر الرئيسي، كما في (x² + y²). والمسافة أيضًا تعيد الكتابة إلى السطر الأساسي. (المثال 19-9، صفحة PDF رقم 255.)"
     }
   ],
   "exercises": [

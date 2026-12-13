@@ -4,7 +4,7 @@
   "language": "nemeth",
   "version": "BANA 2022",
   "description": "Nemeth Code, the braille code for mathematics used with UEB in North America.",
-  "notes": "Rows copied from the 2022 rulebook with page citations; provisional until reviewed. Built by scripts/build_nemeth_course.py.",
+  "notes": "Rows copied from the 2022 rulebook with page citations; all verified by Iman Rammal on 13 December 2026. Built by scripts/build_nemeth_course.py.",
   "sources": [
     "The Nemeth Braille Code for Mathematics and Science Notation 2022 (BANA)"
   ],

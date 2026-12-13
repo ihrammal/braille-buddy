@@ -27,12 +27,16 @@
     {
       "kind": "explanation",
       "title": "Parentheses, brackets, braces",
-      "body": "The left parenthesis is dots 1-2-3-5-6 and the right one is dots 2-3-4-5-6. Brackets put dot 4 in front; braces put dots 4-6 in front. (Rule 19, PDF page 253.)"
+      "body": "The left parenthesis is dots 1-2-3-5-6 and the right one is dots 2-3-4-5-6. Brackets put dot 4 in front; braces put dots 4-6 in front. (Rule 19, PDF page 253.)",
+      "title_ar": "الأقواس بأنواعها",
+      "body_ar": "القوس الأيسر هو النقاط 1-2-3-5-6، والقوس الأيمن هو النقاط 2-3-4-5-6. والأقواس المربعة تضع النقطة 4 قبلهما، والأقواس المعقوفة تضع النقطتين 4-6 قبلهما. (القاعدة 19، صفحة PDF رقم 253.)"
     },
     {
       "kind": "explanation",
       "title": "No numeric indicator after a left grouping sign",
-      "body": "A number that follows a left grouping sign directly does not take the numeric indicator. (Examples 3-65 and 19-10, PDF pages 43 and 255.)"
+      "body": "A number that follows a left grouping sign directly does not take the numeric indicator. (Examples 3-65 and 19-10, PDF pages 43 and 255.)",
+      "title_ar": "لا مؤشر رقم بعد قوس الفتح",
+      "body_ar": "العدد الذي يأتي مباشرة بعد قوس فتح لا يُكتب قبله مؤشر الرقم. (المثالان 3-65 و19-10، صفحتا PDF رقم 43 و255.)"
     }
   ],
   "exercises": [

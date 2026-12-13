@@ -66,7 +66,7 @@ Both are now in `sources/document_inventory.json`.
 
 ### Status (30 November 2026)
 
-Steps 1 to 4 and 6 are done. Step 5 waits for Iman's signed review sheet.
+All steps are done (step 5 on 13 December 2026).
 
 - **Standard data:** `standards/nemeth/`, 120 rows (82 signs and indicators,
   38 worked examples), every row `provisional` with its rule and PDF page.
@@ -81,10 +81,15 @@ Steps 1 to 4 and 6 are done. Step 5 waits for Iman's signed review sheet.
 - **Check against the source:** `scripts/build_nemeth_course.py` rebuilds all
   of this, re-reads every cited example and symbol from the PDF and stops if
   anything differs. `--check` fails the tests if the files go stale.
-- **Review sheet:** `review_for_iman/nemeth_2022_review_sheet.txt`, one line
-  per row with braille, dots and page, and a decision line.
-- **Exam:** the exam screen says "awaiting instructor review" for Nemeth until
-  the course fingerprint is added to `assets/exam_policy.json` after review.
+- **Review (done 13 December 2026):** Iman marked all 120 rows ok and signed
+  the sheet, and approved sheet 09: the course is in English with Arabic
+  explanations, with its own quizzes, final exam and certificate under the same
+  standards. Both signed files are archived with hashes in
+  `source_material/review_archive/iman-2026-12-13`. The build script reads the
+  signed sheet and stops unless every item is ok.
+- **Arabic explanations:** every lesson section has `title_ar` and `body_ar`,
+  shown after the English text when the interface is Arabic.
+- **Exam:** approved; the course fingerprint is in `assets/exam_policy.json`.
 - **Certificate:** issued in English, level "Nemeth Braille Code for
   Mathematics — Nemeth Code 2022", same layout and signature as the others.
 - **Help:** new topic "Nemeth Code for mathematics" in both languages.

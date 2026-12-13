@@ -22,7 +22,8 @@
       "type": "string",
       "enum": [
         "en",
-        "ar"
+        "ar",
+        "nemeth"
       ],
       "description": "Learning language. Independent of the UI language."
     },
@@ -194,6 +195,14 @@
               "braille": {
                 "type": "string",
                 "description": "Pre-rendered Braille Patterns text, for content authors who want to control the exact cells."
+              },
+              "title_ar": {
+                "type": "string",
+                "description": "Arabic title of the explanation, shown with body_ar."
+              },
+              "body_ar": {
+                "type": "string",
+                "description": "Arabic explanation, shown after the English body when the interface is Arabic."
               }
             }
           }

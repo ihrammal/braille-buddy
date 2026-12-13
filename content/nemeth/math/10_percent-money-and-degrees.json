@@ -26,17 +26,23 @@
     {
       "kind": "explanation",
       "title": "Percent and money",
-      "body": "Percent is dot 4 then dots 3-5-6. The dollar sign is dot 4 then the letter s, and the cent sign is dot 4 then the letter c. (Rule 23, PDF page 307.)"
+      "body": "Percent is dot 4 then dots 3-5-6. The dollar sign is dot 4 then the letter s, and the cent sign is dot 4 then the letter c. (Rule 23, PDF page 307.)",
+      "title_ar": "النسبة المئوية والعملة",
+      "body_ar": "النسبة المئوية هي النقطة 4 ثم النقاط 3-5-6. وعلامة الدولار هي النقطة 4 ثم الحرف s، وعلامة السنت هي النقطة 4 ثم الحرف c. (القاعدة 23، صفحة PDF رقم 307.)"
     },
     {
       "kind": "explanation",
       "title": "Degrees",
-      "body": "The degree sign is a superscript hollow dot: the superscript indicator, then dots 4-6 and 1-6. (Example 23-13, PDF page 312.)"
+      "body": "The degree sign is a superscript hollow dot: the superscript indicator, then dots 4-6 and 1-6. (Example 23-13, PDF page 312.)",
+      "title_ar": "الدرجات",
+      "body_ar": "علامة الدرجة نقطة مجوّفة مرتفعة: مؤشر الأس، ثم النقطتان 4-6 ثم 1-6. (المثال 23-13، صفحة PDF رقم 312.)"
     },
     {
       "kind": "explanation",
       "title": "Other signs",
-      "body": "Infinity is dot 6 then the full cell. Factorial is dots 1-2-3-4-6. The prime is dot 3. Therefore is dot 6 then dots 1-6. (Rule 23, PDF pages 306 and 307.)"
+      "body": "Infinity is dot 6 then the full cell. Factorial is dots 1-2-3-4-6. The prime is dot 3. Therefore is dot 6 then dots 1-6. (Rule 23, PDF pages 306 and 307.)",
+      "title_ar": "رموز أخرى",
+      "body_ar": "اللانهاية هي النقطة 6 ثم الخلية الكاملة. والمضروب (!) هو النقاط 1-2-3-4-6. وعلامة الشرطة (′) هي النقطة 3. وعلامة «إذن» (∴) هي النقطة 6 ثم النقطتان 1-6. (القاعدة 23، صفحتا PDF رقم 306 و307.)"
     }
   ],
   "exercises": [

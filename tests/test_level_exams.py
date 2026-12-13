@@ -42,12 +42,19 @@ def test_image_signature_is_frozen_and_pdf_has_readable_text(exams,tmp_path,qapp
 def test_signed_exam_approvals_preserve_reviewed_fingerprints():
     policy=json.loads((ROOT/'assets/exam_policy.json').read_text(encoding='utf-8'))
     reviewed=json.loads((ROOT/'source_material/review/exam-blueprints-2026-10-28.json').read_text(encoding='utf-8'))
-    assert policy['approved_courses']=={f"{r['language']}/{r['category']}":r['fingerprint'] for r in reviewed['plans'] if 'fingerprint' in r}
+    approved=dict(policy['approved_courses'])
+    # Nemeth was approved separately on 13 December 2026 (signed sheets in
+    # source_material/review_archive/iman-2026-12-13).
+    nemeth=approved.pop('nemeth/math')
+    assert approved=={f"{r['language']}/{r['category']}":r['fingerprint'] for r in reviewed['plans'] if 'fingerprint' in r}
+    assert any('exam-course-nemeth-math' in e['approved_items'] and e['date']=='2026-12-13'
+               for e in policy['review_evidence'])
+    assert len(nemeth)==64
     assert policy['signature_review_approved'] is True
 
 
 @pytest.mark.parametrize('language,category',[(language,category) for language in ('ar','en')
-    for category in ('foundational','grade1','grade2','math','science')])
+    for category in ('foundational','grade1','grade2','math','science')]+[('nemeth','math')])
 def test_approved_release_courses_keep_completion_gate_and_issue_test_certificate(
         database,lesson_engine,tracker,language,category):
     service=ExamService(database,lesson_engine,tracker,ROOT/'assets/exam_policy.json')

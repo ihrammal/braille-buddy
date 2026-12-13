@@ -3,7 +3,7 @@
   "language": "nemeth",
   "level": "math",
   "category": "math",
-  "verification": "provisional",
+  "verification": "verified",
   "notes": "Nemeth Code 2022; see each row's source.",
   "sources": [],
   "symbols": [
@@ -31,7 +31,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: +",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -42,10 +42,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 33 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
@@ -76,7 +76,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: -",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -87,10 +87,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 34 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
@@ -125,7 +125,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @*",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -136,10 +136,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 35 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
@@ -170,7 +170,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: *",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -181,10 +181,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 36 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
@@ -221,7 +221,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: ./",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -232,10 +232,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 37 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.266; printed p.20-1; Rule 20, Signs and Symbols of Operation",
@@ -274,7 +274,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: +-",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -285,10 +285,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 38 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
@@ -327,7 +327,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: -+",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -338,10 +338,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 39 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.267; printed p.20-2; Rule 20, Signs and Symbols of Operation",
@@ -378,7 +378,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .k",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -389,10 +389,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 40 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -435,7 +435,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: /.k",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -446,10 +446,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 41 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -484,7 +484,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .1",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -495,10 +495,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 42 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -533,7 +533,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: \"k",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -544,10 +544,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 43 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -588,7 +588,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _l",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -599,10 +599,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 44 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -637,7 +637,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @e",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -648,10 +648,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 45 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -694,7 +694,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _\"k",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -705,10 +705,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 46 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.277; printed p.21-1; Rule 21, Signs and Symbols of Comparison",
@@ -741,7 +741,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: \"1",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -752,10 +752,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 47 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
@@ -792,7 +792,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: ;2",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -803,10 +803,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 48 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
@@ -843,7 +843,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -854,10 +854,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 49 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
@@ -900,7 +900,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: $l",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -911,10 +911,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 50 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
@@ -959,7 +959,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: $p",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -970,10 +970,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 51 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.278; printed p.21-2; Rule 21, Signs and Symbols of Comparison",
@@ -1010,7 +1010,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: (",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1021,10 +1021,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 52 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1061,7 +1061,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: )",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1072,10 +1072,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 53 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1116,7 +1116,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @(",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1127,10 +1127,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 54 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1171,7 +1171,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @)",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1182,10 +1182,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 55 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1228,7 +1228,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .(",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1239,10 +1239,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 56 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1285,7 +1285,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .)",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1296,10 +1296,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 57 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1334,7 +1334,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: \\",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1345,10 +1345,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 58 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.253; printed p.19-1; Rule 19, Signs and Symbols of Grouping",
@@ -1381,7 +1381,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: >",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1392,10 +1392,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.222; printed p.16-1; Rule 16, Radicals",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 59 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.16-1; Rule 16, Radicals",
@@ -1432,7 +1432,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @0",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1443,10 +1443,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 60 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
@@ -1483,7 +1483,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @s",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1494,10 +1494,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 61 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
@@ -1532,7 +1532,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: @c",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1543,10 +1543,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 62 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
@@ -1589,7 +1589,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: ,=",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1600,10 +1600,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 63 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
@@ -1640,7 +1640,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: &",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1651,10 +1651,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 64 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.306; printed p.23-1; Rule 23, Miscellaneous Signs and Symbols",
@@ -1683,7 +1683,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: '",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1694,10 +1694,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 65 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
@@ -1732,7 +1732,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: ,*",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1743,10 +1743,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 66 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.307; printed p.23-2; Rule 23, Miscellaneous Signs and Symbols",
@@ -1819,7 +1819,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% +3 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1830,10 +1830,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.31; printed p.; Rule 3; Example 3-13",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 67 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.31; printed p.; Rule 3; Example 3-13",
@@ -1928,7 +1928,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x .k y _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -1939,10 +1939,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.291; printed p.; Rule 21; Example 21-26",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 68 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.291; printed p.; Rule 21; Example 21-26",
@@ -2035,7 +2035,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #3.14 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2046,10 +2046,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.30; printed p.; Rule 3; Example 3-6",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 69 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.30; printed p.; Rule 3; Example 3-6",
@@ -2128,7 +2128,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% -#1 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2139,10 +2139,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.30; printed p.; Rule 3; Example 3-11",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 70 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.30; printed p.; Rule 3; Example 3-11",
@@ -2267,7 +2267,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #1,478.00 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2278,10 +2278,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.29; printed p.; Rule 3; Example 3-4",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 71 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.29; printed p.; Rule 3; Example 3-4",
@@ -2378,7 +2378,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #12./3 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2389,10 +2389,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.269; printed p.; Rule 20; Example 20-10",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 72 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.269; printed p.; Rule 20; Example 20-10",
@@ -2485,7 +2485,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #2@*4 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2496,10 +2496,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.38; printed p.; Rule 3; Example 3-54",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 73 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.38; printed p.; Rule 3; Example 3-54",
@@ -2642,7 +2642,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #1+x+y .k #0 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2653,10 +2653,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.31; printed p.; Rule 3; Example 3-14",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 74 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.31; printed p.; Rule 3; Example 3-14",
@@ -2751,7 +2751,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x+-y _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2762,10 +2762,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.274; printed p.; Rule 20; Example 20-40",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 75 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.274; printed p.; Rule 20; Example 20-40",
@@ -2866,7 +2866,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #0 .k x _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2877,10 +2877,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.32; printed p.; Rule 3; Example 3-25",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 76 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.32; printed p.; Rule 3; Example 3-25",
@@ -2973,7 +2973,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x .1 y _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -2984,10 +2984,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.292; printed p.; Rule 21; Example 21-29",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 77 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.292; printed p.; Rule 21; Example 21-29",
@@ -3144,7 +3144,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #1 \"1 #2 ;2 #3 \"1 #6 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3155,10 +3155,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.292; printed p.; Rule 21; Example 21-34",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 78 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.292; printed p.; Rule 21; Example 21-34",
@@ -3283,7 +3283,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% (x .k #0) _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3294,10 +3294,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.32; printed p.; Rule 3; Example 3-24",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 79 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.32; printed p.; Rule 3; Example 3-24",
@@ -3405,7 +3405,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% @(0, 1@) _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3416,10 +3416,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.43; printed p.; Rule 3; Example 3-65",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 80 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.43; printed p.; Rule 3; Example 3-65",
@@ -3508,7 +3508,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% \\x\\ _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3519,10 +3519,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.259; printed p.; Rule 19; Example 19-26",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 81 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.259; printed p.; Rule 19; Example 19-26",
@@ -3725,7 +3725,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #4-3`(4-2(6-3)`)./3 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3736,10 +3736,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.255; printed p.; Rule 19; Example 19-10",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 82 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.255; printed p.; Rule 19; Example 19-10",
@@ -3834,7 +3834,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% ?1/3# _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3845,10 +3845,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.156; printed p.; Rule 13; Example 13-1",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 83 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.156; printed p.; Rule 13; Example 13-1",
@@ -3957,7 +3957,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% ?a+b/c# _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -3968,10 +3968,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.156; printed p.; Rule 13; Example 13-3",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 84 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.156; printed p.; Rule 13; Example 13-3",
@@ -4064,7 +4064,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #1_/3 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4075,10 +4075,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.158; printed p.; Rule 13; Example 13-10",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 85 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.158; printed p.; Rule 13; Example 13-10",
@@ -4187,7 +4187,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x?3/8# _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4198,10 +4198,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.160; printed p.; Rule 13; Example 13-20",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 86 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.160; printed p.; Rule 13; Example 13-20",
@@ -4334,7 +4334,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #4_?3/8_# _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4345,10 +4345,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.158; printed p.; Rule 13; Example 13-8",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 87 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.158; printed p.; Rule 13; Example 13-8",
@@ -4497,7 +4497,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% ,?2_/3,/3_/2,# _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4508,10 +4508,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.161; printed p.; Rule 13; Example 13-25",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 88 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.161; printed p.; Rule 13; Example 13-25",
@@ -4592,7 +4592,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x^2 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4603,10 +4603,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.38; printed p.; Rule 3; Example 3-50",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 89 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.38; printed p.; Rule 3; Example 3-50",
@@ -4689,7 +4689,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% y~3 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4700,10 +4700,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-4",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 90 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-4",
@@ -4782,7 +4782,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x;a _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4793,10 +4793,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-7",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 91 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-7",
@@ -4883,7 +4883,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% x~-2 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -4894,10 +4894,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.172; printed p.; Rule 14; Example 14-6",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 92 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.172; printed p.; Rule 14; Example 14-6",
@@ -5094,7 +5094,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% (x~2\"+y~2\")(x-y) _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5105,10 +5105,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.255; printed p.; Rule 19; Example 19-9",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 93 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.255; printed p.; Rule 19; Example 19-9",
@@ -5193,7 +5193,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% >2] _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5204,10 +5204,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.222; printed p.; Rule 16; Example 16-1",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 94 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.; Rule 16; Example 16-1",
@@ -5316,7 +5316,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% >x+y] _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5327,10 +5327,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.222; printed p.; Rule 16; Example 16-2",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 95 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.222; printed p.; Rule 16; Example 16-2",
@@ -5429,7 +5429,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #3>a] _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5440,10 +5440,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.223; printed p.; Rule 16; Example 16-6",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 96 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.223; printed p.; Rule 16; Example 16-6",
@@ -5542,7 +5542,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% <3>2] _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5553,10 +5553,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.224; printed p.; Rule 16; Example 16-10",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 97 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.224; printed p.; Rule 16; Example 16-10",
@@ -5763,7 +5763,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #90~.*\"+90~.* .k #180~.* _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5774,10 +5774,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.312; printed p.; Rule 23; Example 23-13",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 98 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.312; printed p.; Rule 23; Example 23-13",
@@ -5906,7 +5906,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% #80`0-90`0 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -5917,10 +5917,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.42; printed p.; Rule 3; Example 3-64",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 99 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.42; printed p.; Rule 3; Example 3-64",
@@ -6047,7 +6047,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% `s1,378.07 _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -6058,10 +6058,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.29; printed p.; Rule 3; Example 3-2",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 100 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.29; printed p.; Rule 3; Example 3-2",
@@ -6130,7 +6130,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% .a _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -6141,10 +6141,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 101 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
@@ -6221,7 +6221,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% .,s _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -6232,10 +6232,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 102 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
@@ -6310,7 +6310,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% .p _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -6321,10 +6321,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.; Rule 6; Example 6-1",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 103 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.; Rule 6; Example 6-1",
@@ -6405,7 +6405,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: _% .a.b _:",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -6416,10 +6416,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.90; printed p.; Rule 6; Example 6-6",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 104 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.90; printed p.; Rule 6; Example 6-6",

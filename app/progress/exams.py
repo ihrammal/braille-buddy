@@ -80,6 +80,12 @@ class ExamService:
             # Installation locations differ. Only teaching content and grading
             # answers define the course version, never the developer's path.
             lesson_material.pop('source_path', None)
+            # Arabic explanations were added in December 2026.  A lesson
+            # without them keeps the fingerprint it was approved with.
+            for section in lesson_material.get('sections', ()):
+                for key in ('body_ar', 'title_ar'):
+                    if not section.get(key):
+                        section.pop(key, None)
             material.append(dict(lesson=lesson_material,
                 answers=[dict(payload=q.payload, expected=q.expected_answer,
                               cells=q.solution_cells()) for q in questions]))

@@ -361,6 +361,10 @@ class LessonScreen(Screen):
         self._result_view.setVisible(False)
         section = step.section
         body = section.body if section is not None else ""
+        if section is not None and section.body_ar and self.context.translator.language == "ar":
+            # The Nemeth course is taught in English with an Arabic explanation.
+            heading = f"{section.title_ar}\n" if section.title_ar else ""
+            body = f"{body}\n\n{heading}{section.body_ar}"
         self._heading.setText(body or step.title)
         self._heading.setAccessibleName(self._heading.text())
 

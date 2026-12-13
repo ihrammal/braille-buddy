@@ -22,7 +22,9 @@
     {
       "kind": "explanation",
       "title": "Putting it together",
-      "body": "Each exercise is a complete example from the Nemeth Code 2022 rulebook. Write every cell, including the switch indicators and spaces."
+      "body": "Each exercise is a complete example from the Nemeth Code 2022 rulebook. Write every cell, including the switch indicators and spaces.",
+      "title_ar": "جمع ما تعلّمته",
+      "body_ar": "كل تمرين هنا مثال كامل من كتاب قواعد نيميث 2022. اكتب كل خلية، بما في ذلك مؤشرات التبديل والمسافات."
     }
   ],
   "exercises": [

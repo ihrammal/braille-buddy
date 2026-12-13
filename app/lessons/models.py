@@ -136,6 +136,11 @@ class LessonSection:
     kind: str
     body: str
     title: str = ""
+    #: Optional Arabic explanation, shown after the English text when the
+    #: interface is Arabic.  Used by the Nemeth course, which is taught in
+    #: English with Arabic explanations.
+    body_ar: str = ""
+    title_ar: str = ""
 
     def __post_init__(self) -> None:
         if self.kind not in SECTION_KINDS:
@@ -163,6 +168,8 @@ class LessonSection:
             kind=str(payload.get("kind", "explanation")),
             body=normalise_text(body).strip(),
             title=str(payload.get("title", "")),
+            body_ar=normalise_text(str(payload.get("body_ar", ""))).strip(),
+            title_ar=str(payload.get("title_ar", "")),
         )
 
 

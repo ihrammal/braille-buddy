@@ -22,12 +22,16 @@
     {
       "kind": "explanation",
       "title": "Mixed numbers",
-      "body": "The fractional part of a mixed number opens with dots 4-5-6 then 1-4-5-6 and closes with dots 4-5-6 then 3-4-5-6. (Rule 13, PDF pages 155 and 158.)"
+      "body": "The fractional part of a mixed number opens with dots 4-5-6 then 1-4-5-6 and closes with dots 4-5-6 then 3-4-5-6. (Rule 13, PDF pages 155 and 158.)",
+      "title_ar": "الأعداد الكسرية",
+      "body_ar": "الجزء الكسري من العدد الكسري يبدأ بالنقاط 4-5-6 ثم 1-4-5-6، وينتهي بالنقاط 4-5-6 ثم 3-4-5-6. (القاعدة 13، صفحتا PDF رقم 155 و158.)"
     },
     {
       "kind": "explanation",
       "title": "Complex fractions",
-      "body": "A complex fraction, whose numerator or denominator is itself a fraction, opens with dot 6 then 1-4-5-6 and closes with dot 6 then 3-4-5-6. Its main fraction line is dot 6 then 3-4. (Rule 13.5, PDF pages 155 and 161.)"
+      "body": "A complex fraction, whose numerator or denominator is itself a fraction, opens with dot 6 then 1-4-5-6 and closes with dot 6 then 3-4-5-6. Its main fraction line is dot 6 then 3-4. (Rule 13.5, PDF pages 155 and 161.)",
+      "title_ar": "الكسور المركّبة",
+      "body_ar": "الكسر المركّب، الذي يكون بسطه أو مقامه كسرًا، يبدأ بالنقطة 6 ثم 1-4-5-6، وينتهي بالنقطة 6 ثم 3-4-5-6. وخط الكسر الرئيسي فيه هو النقطة 6 ثم 3-4. (القاعدة 13.5، صفحتا PDF رقم 155 و161.)"
     }
   ],
   "exercises": [

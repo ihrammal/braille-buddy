@@ -34,12 +34,16 @@
     {
       "kind": "explanation",
       "title": "The Greek letter indicator",
-      "body": "Dots 4-6 come before each Greek letter, and the letter is the matching English letter: alpha is a, beta is b, pi is p. Theta, which has no English partner, is dots 1-4-5-6. (Rule 6.1.4, PDF page 88.)"
+      "body": "Dots 4-6 come before each Greek letter, and the letter is the matching English letter: alpha is a, beta is b, pi is p. Theta, which has no English partner, is dots 1-4-5-6. (Rule 6.1.4, PDF page 88.)",
+      "title_ar": "مؤشر الحرف اليوناني",
+      "body_ar": "تأتي النقطتان 4-6 قبل كل حرف يوناني، ثم الحرف الإنجليزي المقابل له: ألفا هي a، وبيتا هي b، وباي هي p. أما ثيتا، التي ليس لها حرف إنجليزي مقابل، فهي النقاط 1-4-5-6. (القاعدة 6.1.4، صفحة PDF رقم 88.)"
     },
     {
       "kind": "explanation",
       "title": "Capitals and sequences",
-      "body": "A capital Greek letter puts the capitalization indicator after the Greek letter indicator. Each letter in a sequence has its own indicator. (Examples 6-1 and 6-6, PDF pages 89 and 90.)"
+      "body": "A capital Greek letter puts the capitalization indicator after the Greek letter indicator. Each letter in a sequence has its own indicator. (Examples 6-1 and 6-6, PDF pages 89 and 90.)",
+      "title_ar": "الحروف الكبيرة والمتتالية",
+      "body_ar": "الحرف اليوناني الكبير يضع مؤشر الحرف الكبير بعد مؤشر الحرف اليوناني. ولكل حرف في سلسلة من الحروف اليونانية مؤشره الخاص. (المثالان 6-1 و6-6، صفحتا PDF رقم 89 و90.)"
     }
   ],
   "exercises": [

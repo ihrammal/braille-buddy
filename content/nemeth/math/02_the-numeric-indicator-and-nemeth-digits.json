@@ -32,17 +32,23 @@
     {
       "kind": "explanation",
       "title": "Lower-cell digits",
-      "body": "Digit 1 is dot 2, digit 2 is dots 2-3, digit 3 is dots 2-5, and so on, down to digit 0, dots 3-5-6. (Rule 3.1.2, PDF page 28.)"
+      "body": "Digit 1 is dot 2, digit 2 is dots 2-3, digit 3 is dots 2-5, and so on, down to digit 0, dots 3-5-6. (Rule 3.1.2, PDF page 28.)",
+      "title_ar": "الأرقام في أسفل الخلية",
+      "body_ar": "الرقم 1 هو النقطة 2، والرقم 2 هو النقطتان 2-3، والرقم 3 هو النقطتان 2-5، وهكذا حتى الرقم 0، وهو النقاط 3-5-6. فالأرقام في نيميث هي أشكال الحروف من a إلى j منقولةً إلى أسفل الخلية. (القاعدة 3.1.2، صفحة PDF رقم 28.)"
     },
     {
       "kind": "explanation",
       "title": "The numeric indicator",
-      "body": "The numeric indicator, dots 3-4-5-6, is placed before a number that begins a line or follows a space. A number directly after a sign such as plus does not take it. (Rule 3, PDF pages 28 to 31.)"
+      "body": "The numeric indicator, dots 3-4-5-6, is placed before a number that begins a line or follows a space. A number directly after a sign such as plus does not take it. (Rule 3, PDF pages 28 to 31.)",
+      "title_ar": "مؤشر الرقم",
+      "body_ar": "مؤشر الرقم هو النقاط 3-4-5-6، ويُوضع قبل العدد الذي يبدأ به السطر أو الذي يأتي بعد مسافة. أما العدد الذي يأتي مباشرة بعد رمز مثل علامة الجمع فلا يحتاج إليه. (القاعدة 3، صفحات PDF من 28 إلى 31.)"
     },
     {
       "kind": "explanation",
       "title": "Decimal point and comma",
-      "body": "The decimal point is dots 4-6 and the mathematical comma inside a numeral is dot 6. (Rule 3.2, PDF pages 28 and 29.)"
+      "body": "The decimal point is dots 4-6 and the mathematical comma inside a numeral is dot 6. (Rule 3.2, PDF pages 28 and 29.)",
+      "title_ar": "الفاصلة العشرية وفاصلة الآلاف",
+      "body_ar": "الفاصلة العشرية هي النقطتان 4-6، والفاصلة داخل العدد هي النقطة 6. (القاعدة 3.2، صفحتا PDF رقم 28 و29.)"
     }
   ],
   "exercises": [

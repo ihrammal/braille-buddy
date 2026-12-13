@@ -1,4 +1,4 @@
-"""Build the Nemeth standard, the Nemeth lessons and Iman's review sheet.
+"""Build the Nemeth standard and the Nemeth lessons from Iman's signed review.
 
 Everything here comes from *The Nemeth Braille Code for Mathematics and Science
 Notation 2022* (BANA), held as ``braille references/Nemeth_2022_3.pdf``.  The
@@ -9,11 +9,15 @@ worked example is copied from a numbered example.  The script then:
 * re-reads every cited example from the PDF and stops if the braille it finds
   differs from the braille written here, so a typo cannot reach a learner;
 * converts ASCII braille to dot numbers with the standard table;
-* writes every row as ``provisional`` with a full citation.  Nothing becomes
-  ``verified`` until Iman signs the review sheet this script also writes.
+* writes every row as ``verified`` with a full citation, but only because Iman
+  approved its item on the signed sheet archived in
+  ``source_material/review_archive/iman-2026-12-13``.  The build stops if any
+  item is not "ok", if the sheet and the rows disagree, or if it is unsigned;
+* adds the Arabic explanation of every section (``title_ar``, ``body_ar``).
 
-    python scripts/build_nemeth_course.py          # write everything
-    python scripts/build_nemeth_course.py --check  # fail if the output is stale
+    python scripts/build_nemeth_course.py                 # write everything
+    python scripts/build_nemeth_course.py --check         # fail if the output is stale
+    python scripts/build_nemeth_course.py --review-sheet  # blank sheet for a new review
 
 The quick-reference chart (``nemeth-code-quick-reference-chart.pdf``) is not
 cited: it is a summary, and the rulebook is the primary source.
@@ -32,6 +36,12 @@ PDF = ROOT / "braille references" / "Nemeth_2022_3.pdf"
 STANDARD_DIR = ROOT / "standards" / "nemeth"
 CONTENT_DIR = ROOT / "content" / "nemeth" / "math"
 REVIEW_SHEET = ROOT / "review_for_iman" / "nemeth_2022_review_sheet.txt"
+#: The sheet Iman signed on 13 December 2026, archived unchanged.  Every row
+#: is marked verified only because its item on this sheet says "ok".
+SIGNED_SHEET = ROOT / "source_material" / "review_archive" / "iman-2026-12-13" / "nemeth_2022_review_sheet.txt"
+SIGNED_SHEET_RELATIVE = "source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt"
+REVIEWER = "iman"
+REVIEW_DATE = "2026-12-13"
 
 SOURCE = {
     "source_id": "nemeth_code_2022",
@@ -229,6 +239,66 @@ EXAMPLES = {
 }
 
 
+# ----------------------------------------------------------- Arabic explanations
+#: The course is taught in English with an Arabic explanation of each section
+#: (Iman's decision on sheet 09, 13 December 2026).  Keyed by the English
+#: section title; the braille itself is never translated.
+ARABIC = {
+    "When Nemeth is used": ("متى يُستخدم نيميث",
+        "في النص العلمي يُكتب كل تعبير رياضي بنظام نيميث، حتى لو كان رمزًا واحدًا. أما النص الأدبي حوله فيبقى بنظام برايل الإنجليزي الموحّد (UEB). (القاعدتان 4.3 و4.4، صفحة PDF رقم 55.)"),
+    "Opening and closing": ("الفتح والإغلاق",
+        "مؤشر بدء نيميث هو النقاط 4-5-6 ثم 1-4-6، ويُوضع قبل التعبير الرياضي وتليه مسافة. ومؤشر إنهاء نيميث هو النقاط 4-5-6 ثم 1-5-6، ويُوضع بعد التعبير وتسبقه مسافة. (القاعدة 4.2، صفحة PDF رقم 54.)"),
+    "A UEB word inside Nemeth": ("كلمة UEB داخل نيميث",
+        "مؤشر التبديل لكلمة واحدة، النقطة 6 ثم النقطة 3، يسمح بكتابة كلمة واحدة بنظام UEB داخل نص نيميث دون إغلاق نيميث أولًا. (القاعدة 4.2، صفحة PDF رقم 54.)"),
+    "Lower-cell digits": ("الأرقام في أسفل الخلية",
+        "الرقم 1 هو النقطة 2، والرقم 2 هو النقطتان 2-3، والرقم 3 هو النقطتان 2-5، وهكذا حتى الرقم 0، وهو النقاط 3-5-6. فالأرقام في نيميث هي أشكال الحروف من a إلى j منقولةً إلى أسفل الخلية. (القاعدة 3.1.2، صفحة PDF رقم 28.)"),
+    "The numeric indicator": ("مؤشر الرقم",
+        "مؤشر الرقم هو النقاط 3-4-5-6، ويُوضع قبل العدد الذي يبدأ به السطر أو الذي يأتي بعد مسافة. أما العدد الذي يأتي مباشرة بعد رمز مثل علامة الجمع فلا يحتاج إليه. (القاعدة 3، صفحات PDF من 28 إلى 31.)"),
+    "Decimal point and comma": ("الفاصلة العشرية وفاصلة الآلاف",
+        "الفاصلة العشرية هي النقطتان 4-6، والفاصلة داخل العدد هي النقطة 6. (القاعدة 3.2، صفحتا PDF رقم 28 و29.)"),
+    "The four operations": ("العمليات الأربع",
+        "علامة الجمع هي النقاط 3-4-6، وعلامة الطرح هي النقطتان 3-6. وعلامة الضرب (×) هي النقطة 4 ثم النقطتان 1-6، ونقطة الضرب هي النقطتان 1-6. وعلامة القسمة هي النقطتان 4-6 ثم النقطتان 3-4. (القاعدة 20، صفحتا PDF رقم 266 و267.)"),
+    "No spaces": ("بلا مسافات",
+        "لا تُترك مسافة قبل علامة العملية ولا بعدها. ففي 12 ÷ 3 يأتي الرقم 3 بعد العلامة مباشرة، لذلك لا يُكتب قبله مؤشر الرقم. (المثال 20-10، صفحة PDF رقم 269.)"),
+    "Equals and its relatives": ("علامة المساواة وما يشبهها",
+        "علامة المساواة هي النقطتان 4-6 ثم 1-3، وعلامة «لا يساوي» تضع النقطتين 3-4 قبلها. وعلامة «أكبر من» هي النقطتان 4-6 ثم النقطة 2، وعلامة «أصغر من» هي النقطة 5 ثم النقطتان 1-3. (القاعدة 21، صفحة PDF رقم 277.)"),
+    "Spacing": ("المسافات",
+        "تُترك مسافة قبل علامة المقارنة وبعدها، والعدد الذي يأتي بعد هذه المسافة يُكتب قبله مؤشر الرقم. (المثالان 3-25 و21-29، صفحتا PDF رقم 32 و292.)"),
+    "Parentheses, brackets, braces": ("الأقواس بأنواعها",
+        "القوس الأيسر هو النقاط 1-2-3-5-6، والقوس الأيمن هو النقاط 2-3-4-5-6. والأقواس المربعة تضع النقطة 4 قبلهما، والأقواس المعقوفة تضع النقطتين 4-6 قبلهما. (القاعدة 19، صفحة PDF رقم 253.)"),
+    "No numeric indicator after a left grouping sign": ("لا مؤشر رقم بعد قوس الفتح",
+        "العدد الذي يأتي مباشرة بعد قوس فتح لا يُكتب قبله مؤشر الرقم. (المثالان 3-65 و19-10، صفحتا PDF رقم 43 و255.)"),
+    "Opening, line, closing": ("الفتح وخط الكسر والإغلاق",
+        "مؤشر فتح الكسر البسيط هو النقاط 1-4-5-6، وخط الكسر الأفقي هو النقطتان 3-4، ومؤشر إغلاق الكسر هو النقاط 3-4-5-6. (القاعدة 13، صفحة PDF رقم 155.)"),
+    "Slash fractions": ("الكسر بالخط المائل",
+        "إذا كُتب الكسر في الطباعة بخط مائل، يُستخدم خط الكسر المائل، النقاط 4-5-6 ثم 3-4. وإذا كان البسط والمقام على مستوى السطر نفسه لا تُستخدم مؤشرات الكسر. (القاعدة 13، صفحتا PDF رقم 157 و158.)"),
+    "Mixed numbers": ("الأعداد الكسرية",
+        "الجزء الكسري من العدد الكسري يبدأ بالنقاط 4-5-6 ثم 1-4-5-6، وينتهي بالنقاط 4-5-6 ثم 3-4-5-6. (القاعدة 13، صفحتا PDF رقم 155 و158.)"),
+    "Complex fractions": ("الكسور المركّبة",
+        "الكسر المركّب، الذي يكون بسطه أو مقامه كسرًا، يبدأ بالنقطة 6 ثم 1-4-5-6، وينتهي بالنقطة 6 ثم 3-4-5-6. وخط الكسر الرئيسي فيه هو النقطة 6 ثم 3-4. (القاعدة 13.5، صفحتا PDF رقم 155 و161.)"),
+    "Level indicators": ("مؤشرات المستوى",
+        "مؤشر الأس (الكتابة المرتفعة) هو النقطتان 4-5، ومؤشر الكتابة المنخفضة هو النقطتان 5-6، ومؤشر العودة إلى السطر الأساسي هو النقطة 5. (القاعدة 14، صفحة PDF رقم 170.)"),
+    "Returning to the baseline": ("العودة إلى السطر الأساسي",
+        "بعد الأس، يلزم مؤشر السطر الأساسي قبل أي رمز يكمل على السطر الرئيسي، كما في (x² + y²). والمسافة أيضًا تعيد الكتابة إلى السطر الأساسي. (المثال 19-9، صفحة PDF رقم 255.)"),
+    "Three parts": ("ثلاثة أجزاء",
+        "رمز الجذر هو النقاط 3-4-5، ويليه التعبير الذي تحت الجذر، ثم مؤشر إنهاء الجذر، النقاط 1-2-4-5-6. (القاعدة 16.1، صفحة PDF رقم 222.)"),
+    "Index of a radical": ("دليل الجذر",
+        "للجذر التكعيبي أو أي جذر له دليل، يأتي أولًا مؤشر دليل الجذر، النقاط 1-2-6، ثم الدليل، ثم رمز الجذر. (القاعدة 16، صفحة PDF رقم 224.)"),
+    "Percent and money": ("النسبة المئوية والعملة",
+        "النسبة المئوية هي النقطة 4 ثم النقاط 3-5-6. وعلامة الدولار هي النقطة 4 ثم الحرف s، وعلامة السنت هي النقطة 4 ثم الحرف c. (القاعدة 23، صفحة PDF رقم 307.)"),
+    "Degrees": ("الدرجات",
+        "علامة الدرجة نقطة مجوّفة مرتفعة: مؤشر الأس، ثم النقطتان 4-6 ثم 1-6. (المثال 23-13، صفحة PDF رقم 312.)"),
+    "Other signs": ("رموز أخرى",
+        "اللانهاية هي النقطة 6 ثم الخلية الكاملة. والمضروب (!) هو النقاط 1-2-3-4-6. وعلامة الشرطة (′) هي النقطة 3. وعلامة «إذن» (∴) هي النقطة 6 ثم النقطتان 1-6. (القاعدة 23، صفحتا PDF رقم 306 و307.)"),
+    "The Greek letter indicator": ("مؤشر الحرف اليوناني",
+        "تأتي النقطتان 4-6 قبل كل حرف يوناني، ثم الحرف الإنجليزي المقابل له: ألفا هي a، وبيتا هي b، وباي هي p. أما ثيتا، التي ليس لها حرف إنجليزي مقابل، فهي النقاط 1-4-5-6. (القاعدة 6.1.4، صفحة PDF رقم 88.)"),
+    "Capitals and sequences": ("الحروف الكبيرة والمتتالية",
+        "الحرف اليوناني الكبير يضع مؤشر الحرف الكبير بعد مؤشر الحرف اليوناني. ولكل حرف في سلسلة من الحروف اليونانية مؤشره الخاص. (المثالان 6-1 و6-6، صفحتا PDF رقم 89 و90.)"),
+    "Putting it together": ("جمع ما تعلّمته",
+        "كل تمرين هنا مثال كامل من كتاب قواعد نيميث 2022. اكتب كل خلية، بما في ذلك مؤشرات التبديل والمسافات."),
+}
+
+
 # --------------------------------------------------------------------- lessons
 def _lesson(order, title, objective, introduction, symbols, explanations, examples, identify=()):
     return dict(order=order, title=title, objective=objective, introduction=introduction,
@@ -358,8 +428,8 @@ def _source(rule: str, pdf_page: int, printed: str, extra: str = "") -> dict:
     where = f"PDF p.{pdf_page}; printed p.{printed}; {rule}"
     if extra:
         where += f"; {extra}"
-    return {**SOURCE, "page_or_section": where, "verification_status": "provisional",
-            "verified_by": "", "verification_date": "", "notes": "Copied from the rulebook; awaiting Iman's review."}
+    return {**SOURCE, "page_or_section": where, "verification_status": "verified",
+            "verified_by": REVIEWER, "verification_date": REVIEW_DATE, "notes": ""}
 
 
 #: The rulebook's grouping of signs, mapped to the categories the standards
@@ -381,7 +451,7 @@ def _row(row_id: str, symbol: str, ascii_braille: str, name: str, table: str, ca
         "dot_numbers": flat, "cells": cells(ascii_braille), "name": name, "language": "nemeth",
         "level": "math", "category": category, "pronunciation": "", "description": "",
         "examples": [], "notes": f"ASCII braille in the rulebook: {ascii_braille}",
-        "verification": "provisional", "sources": [], "source": [source],
+        "verification": "verified", "sources": [], "source": [source],
         "source_citation": f"{SOURCE['source_authority']}, {SOURCE['source_title']} {SOURCE['source_year']} - {source['page_or_section']}",
         "variant": "", "contraction_type": None, "condition": "any", "group_indicator": False,
     }
@@ -389,6 +459,41 @@ def _row(row_id: str, symbol: str, ascii_braille: str, name: str, table: str, ca
 
 def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "sign"
+
+
+def signed_decisions() -> list[tuple[str, str]]:
+    """Read the signed sheet: (row name, decision) for each numbered item.
+
+    The build stops unless every item is approved ("ok") and the sheet carries
+    Iman's name and the date, so no row can be marked verified by accident.
+    """
+    text = SIGNED_SHEET.read_text(encoding="utf-8-sig")
+    items = re.split(r"\n\s*(\d+)\. ", "\n" + text.split("===", 1)[1])
+    decisions = []
+    for number, block in zip(items[1::2], items[2::2]):
+        name = block.splitlines()[0].strip()
+        after = block.split("Decision / القرار:", 1)[1].split("\n\n", 1)[0]
+        decision = re.sub(r"[_\s]+", " ", after).strip().split("Reviewer")[0].strip()
+        decisions.append((name, decision))
+    signature = text.rsplit("Reviewer", 1)[1]
+    if "Iman Rammal" not in signature or "13/12/2026" not in signature:
+        raise SystemExit("The archived Nemeth review sheet is not signed and dated.")
+    return decisions
+
+
+def apply_review(tables: dict[str, list[dict]]) -> None:
+    """Attach each row's approved item on the signed sheet, in sheet order."""
+    rows = [row for table in ("indicators", "numbers", "math", "letters") for row in tables[table]]
+    decisions = signed_decisions()
+    if len(decisions) != len(rows):
+        raise SystemExit(f"The signed sheet has {len(decisions)} items; the course has {len(rows)} rows.")
+    for number, (row, (name, decision)) in enumerate(zip(rows, decisions), start=1):
+        if name != row["name"]:
+            raise SystemExit(f"Sheet item {number} is {name!r}, but the row is {row['name']!r}.")
+        if not re.fullmatch(r"(ok)+", decision.lower().replace(" ", "")):
+            raise SystemExit(f"Sheet item {number} ({name}) is not approved: {decision!r}")
+        row["source"][0]["notes"] = (f"Item {number} approved (ok) by Iman Rammal on the signed sheet "
+                                     f"{SIGNED_SHEET_RELATIVE}, 13 December 2026.")
 
 
 def symbol_rows() -> dict[str, list[dict]]:
@@ -401,6 +506,7 @@ def symbol_rows() -> dict[str, list[dict]]:
         tables["math"].append(_row(
             f"nemeth-example-{number}", print_form, braille, f"Example {number}: {print_form}",
             "math", "worked example", _source(f"Rule {rule_number}", page, "", f"Example {number.rstrip('abc')}")))
+    apply_review(tables)
     return tables
 
 
@@ -457,7 +563,9 @@ def lessons(tables: dict) -> list[dict]:
             "objective": spec["objective"], "introduction": spec["introduction"],
             "difficulty": 3 if spec["order"] < 6 else 4, "estimated_minutes": 15,
             "symbols": list(dict.fromkeys([*spec["symbols"], *[EXAMPLES[n][1] for n in spec["examples"]]])),
-            "sections": [{"kind": "explanation", "title": title, "body": body} for title, body in spec["explanations"]],
+            "sections": [{"kind": "explanation", "title": title, "body": body,
+                          "title_ar": ARABIC[title][0], "body_ar": ARABIC[title][1]}
+                         for title, body in spec["explanations"]],
             "exercises": exercises,
         })
     return built
@@ -537,7 +645,7 @@ def outputs() -> dict[Path, str]:
         "id": "nemeth", "name": "Nemeth Braille Code for Mathematics and Science Notation",
         "language": "nemeth", "version": "BANA 2022",
         "description": "Nemeth Code, the braille code for mathematics used with UEB in North America.",
-        "notes": "Rows copied from the 2022 rulebook with page citations; provisional until reviewed. Built by scripts/build_nemeth_course.py.",
+        "notes": "Rows copied from the 2022 rulebook with page citations; all verified by Iman Rammal on 13 December 2026. Built by scripts/build_nemeth_course.py.",
         "sources": ["The Nemeth Braille Code for Mathematics and Science Notation 2022 (BANA)"],
         "languages": {"nemeth": {"standard": "nemeth", "default": False, "native_name": "Nemeth"}},
         "tables": {name: f"{name}.json" for name in tables},
@@ -546,26 +654,34 @@ def outputs() -> dict[Path, str]:
         "standard": "nemeth", "name": "Nemeth Braille Code for Mathematics and Science Notation",
         "language": "nemeth", "edition": "The Nemeth Braille Code for Mathematics and Science Notation 2022",
         "authority": "Braille Authority of North America (BANA)", "dataset_version": "1.0.0",
-        "last_verified": "", "is_sample": False, "verification": "provisional", "languages": ["nemeth"],
-        "sources": [], "notes": "Every row cites its rule and PDF page. All rows are provisional until Iman signs review_for_iman/nemeth_2022_review_sheet.txt.",
+        "last_verified": REVIEW_DATE, "is_sample": False, "verification": "verified", "languages": ["nemeth"],
+        "sources": [], "notes": f"Every row cites its rule and PDF page. All rows were approved on the signed sheet {SIGNED_SHEET_RELATIVE}.",
     })
     for name, rows in tables.items():
         files[STANDARD_DIR / f"{name}.json"] = dump({
             "table": name, "language": "nemeth", "level": "math", "category": name,
-            "verification": "provisional", "notes": "Nemeth Code 2022; see each row's source.",
+            "verification": "verified", "notes": "Nemeth Code 2022; see each row's source.",
             "sources": [], "symbols": rows,
         })
     for lesson in lessons(tables):
         slug = _slug(lesson["title"])[:40]
         files[CONTENT_DIR / f"{lesson['order']:02d}_{slug}.json"] = dump(lesson)
-    files[REVIEW_SHEET] = review_sheet(tables)
+    # The review sheet is no longer written: the signed copy is archived and
+    # is the evidence.  A blank one can still be made with --review-sheet.
     return files
 
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--check", action="store_true", help="fail if the files on disk are stale")
+    parser.add_argument("--review-sheet", action="store_true",
+                        help="write a blank review sheet to review_for_iman for a new review")
     args = parser.parse_args(argv)
+    if args.review_sheet:
+        REVIEW_SHEET.parent.mkdir(parents=True, exist_ok=True)
+        REVIEW_SHEET.write_text(review_sheet(symbol_rows()), encoding="utf-8")
+        print(f"wrote {REVIEW_SHEET.relative_to(ROOT)}")
+        return 0
     if not args.check:
         problems = check_examples_against_pdf()
         if problems:

@@ -14,8 +14,11 @@
 - Saved choices (language, category) are read back correctly after a restart.
 
 - Nemeth Code 2022 track for mathematics: 12 lessons, 120 rows copied from the
-  BANA rulebook with page citations. All rows are provisional and the exam stays
-  locked until the instructor signs the review sheet.
+  BANA rulebook with page citations, all verified by the instructor on 13 December
+  2026. The lessons are in English; with the Arabic interface each explanation is
+  followed by an Arabic explanation. The course has its own final exam and
+  certificate under the same rules as the other courses (80% to pass, all
+  lessons finished first).
 - Screen-reader fixes: lesson text and questions are now Tab stops and read on
   each step, Enter presses the focused button, reading steps show Next instead of
   Finish, the Lessons screen no longer jumps back to Home, Ctrl+Tab and

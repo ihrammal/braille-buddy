@@ -3,7 +3,7 @@
   "language": "nemeth",
   "level": "math",
   "category": "letters",
-  "verification": "provisional",
+  "verification": "verified",
   "notes": "Nemeth Code 2022; see each row's source.",
   "sources": [],
   "symbols": [
@@ -33,7 +33,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .a",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -44,10 +44,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 105 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -84,7 +84,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .b",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -95,10 +95,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 106 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -139,7 +139,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .g",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -150,10 +150,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 107 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -192,7 +192,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .d",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -203,10 +203,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 108 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -243,7 +243,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .e",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -254,10 +254,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 109 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -298,7 +298,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .?",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -309,10 +309,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 110 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -351,7 +351,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .l",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -362,10 +362,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 111 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -404,7 +404,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .m",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -415,10 +415,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 112 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -459,7 +459,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .p",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -470,10 +470,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 113 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -514,7 +514,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .r",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -525,10 +525,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 114 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -567,7 +567,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .s",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -578,10 +578,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 115 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -620,7 +620,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .f",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -631,10 +631,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 116 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -675,7 +675,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .w",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -686,10 +686,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 117 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.88; printed p.6-3; Rule 6.1.4, Greek Alphabet (Standard)",
@@ -732,7 +732,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .,d",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -743,10 +743,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 118 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",
@@ -789,7 +789,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .,s",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -800,10 +800,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 119 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",
@@ -848,7 +848,7 @@
       "description": "",
       "examples": [],
       "notes": "ASCII braille in the rulebook: .,w",
-      "verification": "provisional",
+      "verification": "verified",
       "sources": [],
       "source": [
         {
@@ -859,10 +859,10 @@
           "source_year": "2022",
           "source_location": "braille references/Nemeth_2022_3.pdf",
           "page_or_section": "PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",
-          "verification_status": "provisional",
-          "verified_by": "",
-          "verification_date": "",
-          "notes": "Copied from the rulebook; awaiting Iman's review."
+          "verification_status": "verified",
+          "verified_by": "iman",
+          "verification_date": "2026-12-13",
+          "notes": "Item 120 approved (ok) by Iman Rammal on the signed sheet source_material/review_archive/iman-2026-12-13/nemeth_2022_review_sheet.txt, 13 December 2026."
         }
       ],
       "source_citation": "Braille Authority of North America (BANA), The Nemeth Braille Code for Mathematics and Science Notation 2022 - PDF p.89; printed p.6-4; Rule 6.2.1, capital Greek letters (alphabetic indicator, then capitalization indicator)",

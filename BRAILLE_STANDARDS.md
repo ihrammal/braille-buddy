@@ -30,8 +30,8 @@ python scripts/standards_report.py
 | --- | --- | --- | --- | --- | --- | --- |
 | `ueb` (English) | 207 | **26** | 155 | 24 | 2 | 0 |
 | `arabic_2002` (Arabic) | 130 | **0** | 45 | 85 | 0 | 0 |
-| `nemeth` (Nemeth Code 2022, mathematics) | 120 | **0** | 120 | 0 | 0 | 0 |
-| **Total** | **337** | **26** | **200** | **109** | **2** | **0** |
+| `nemeth` (Nemeth Code 2022, mathematics) | 120 | **120** | 0 | 0 | 0 | 0 |
+| **Total** | **337** | **146** | **80** | **109** | **2** | **0** |
 
 The report prints `RESULT: valid-but-incomplete`, meaning the data is
 structurally sound and usable for development, but is **not** safe to teach as an

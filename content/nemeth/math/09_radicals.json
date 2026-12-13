@@ -23,12 +23,16 @@
     {
       "kind": "explanation",
       "title": "Three parts",
-      "body": "The radical symbol is dots 3-4-5. The expression under the radical follows, then the termination indicator, dots 1-2-4-5-6. (Rule 16.1, PDF page 222.)"
+      "body": "The radical symbol is dots 3-4-5. The expression under the radical follows, then the termination indicator, dots 1-2-4-5-6. (Rule 16.1, PDF page 222.)",
+      "title_ar": "ثلاثة أجزاء",
+      "body_ar": "رمز الجذر هو النقاط 3-4-5، ويليه التعبير الذي تحت الجذر، ثم مؤشر إنهاء الجذر، النقاط 1-2-4-5-6. (القاعدة 16.1، صفحة PDF رقم 222.)"
     },
     {
       "kind": "explanation",
       "title": "Index of a radical",
-      "body": "For a cube root or other index, the index-of-radical indicator, dots 1-2-6, comes first, then the index, then the radical. (Rule 16, PDF page 224.)"
+      "body": "For a cube root or other index, the index-of-radical indicator, dots 1-2-6, comes first, then the index, then the radical. (Rule 16, PDF page 224.)",
+      "title_ar": "دليل الجذر",
+      "body_ar": "للجذر التكعيبي أو أي جذر له دليل، يأتي أولًا مؤشر دليل الجذر، النقاط 1-2-6، ثم الدليل، ثم رمز الجذر. (القاعدة 16، صفحة PDF رقم 224.)"
     }
   ],
   "exercises": [

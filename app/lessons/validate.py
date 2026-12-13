@@ -116,6 +116,9 @@ def validate_lesson(payload: Any, *, source: str = "") -> list[str]:
                 )
             if not str(section.get("body", section.get("text", ""))).strip():
                 problems.append(f"sections[{index}] has no text")
+            for key in ("body_ar", "title_ar"):
+                if key in section and not isinstance(section[key], str):
+                    problems.append(f"sections[{index}].{key} must be a string")
 
     exercises = payload.get("exercises", [])
     if not isinstance(exercises, list):

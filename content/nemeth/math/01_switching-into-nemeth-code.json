@@ -21,17 +21,23 @@
     {
       "kind": "explanation",
       "title": "When Nemeth is used",
-      "body": "In a technical text, every mathematical expression is written in Nemeth Code, even a single sign. Literary text around it stays in UEB. (Rule 4.3 and 4.4, PDF page 55.)"
+      "body": "In a technical text, every mathematical expression is written in Nemeth Code, even a single sign. Literary text around it stays in UEB. (Rule 4.3 and 4.4, PDF page 55.)",
+      "title_ar": "متى يُستخدم نيميث",
+      "body_ar": "في النص العلمي يُكتب كل تعبير رياضي بنظام نيميث، حتى لو كان رمزًا واحدًا. أما النص الأدبي حوله فيبقى بنظام برايل الإنجليزي الموحّد (UEB). (القاعدتان 4.3 و4.4، صفحة PDF رقم 55.)"
     },
     {
       "kind": "explanation",
       "title": "Opening and closing",
-      "body": "The opening Nemeth Code indicator, dots 4-5-6 then 1-4-6, is followed by a space and placed before the mathematics. The Nemeth Code terminator, dots 4-5-6 then 1-5-6, is preceded by a space and placed after it. (Rule 4.2, PDF page 54.)"
+      "body": "The opening Nemeth Code indicator, dots 4-5-6 then 1-4-6, is followed by a space and placed before the mathematics. The Nemeth Code terminator, dots 4-5-6 then 1-5-6, is preceded by a space and placed after it. (Rule 4.2, PDF page 54.)",
+      "title_ar": "الفتح والإغلاق",
+      "body_ar": "مؤشر بدء نيميث هو النقاط 4-5-6 ثم 1-4-6، ويُوضع قبل التعبير الرياضي وتليه مسافة. ومؤشر إنهاء نيميث هو النقاط 4-5-6 ثم 1-5-6، ويُوضع بعد التعبير وتسبقه مسافة. (القاعدة 4.2، صفحة PDF رقم 54.)"
     },
     {
       "kind": "explanation",
       "title": "A UEB word inside Nemeth",
-      "body": "The single-word switch indicator, dot 6 then dot 3, lets one UEB word appear inside a Nemeth passage without closing Nemeth first. (Rule 4.2, PDF page 54.)"
+      "body": "The single-word switch indicator, dot 6 then dot 3, lets one UEB word appear inside a Nemeth passage without closing Nemeth first. (Rule 4.2, PDF page 54.)",
+      "title_ar": "كلمة UEB داخل نيميث",
+      "body_ar": "مؤشر التبديل لكلمة واحدة، النقطة 6 ثم النقطة 3، يسمح بكتابة كلمة واحدة بنظام UEB داخل نص نيميث دون إغلاق نيميث أولًا. (القاعدة 4.2، صفحة PDF رقم 54.)"
     }
   ],
   "exercises": [

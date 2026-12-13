@@ -17,7 +17,8 @@ from the keyboard with a screen reader.
 ## Features
 
 - **Three tracks, two interface languages.** English and Arabic Braille, plus
-  Nemeth Code 2022 for mathematics (12 lessons, awaiting instructor review),
+  Nemeth Code 2022 for mathematics (12 lessons in English with Arabic
+  explanations, reviewed by the instructor, with its own final exam and certificate),
   with an English and an Arabic interface that switch independently. Switching
   the interface to Arabic flips the whole window, including menus and lists.
 - **A structured curriculum.** Lessons per language and level, validated against

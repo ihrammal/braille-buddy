@@ -22,14 +22,46 @@ def test_nemeth_is_its_own_learning_track(registry):
     assert registry.standard_id_for("en") == "ueb"
 
 
-def test_every_row_is_provisional_and_cites_the_2022_rulebook(nemeth):
+def test_every_row_is_verified_from_the_signed_sheet_and_cites_the_2022_rulebook(nemeth):
     rows = list(nemeth.iter_entries())
-    assert len(rows) >= 100
+    assert len(rows) == 120
     for row in rows:
-        assert str(getattr(row.verification, "value", row.verification)) == "provisional", row.entry_id
+        assert str(getattr(row.verification, "value", row.verification)) == "verified", row.entry_id
         records = row.source_records
         assert records and records[0].source_id == "nemeth_code_2022", row.entry_id
         assert "PDF p." in records[0].page_or_section, row.entry_id
+        assert records[0].verified_by == "iman" and records[0].verification_date == "2026-12-13", row.entry_id
+        assert "iman-2026-12-13/nemeth_2022_review_sheet.txt" in records[0].notes, row.entry_id
+
+
+def test_every_nemeth_explanation_has_arabic(context):  # noqa: F811
+    engine = context.lesson_engine
+    for entry in engine.lessons("nemeth", "math"):
+        lesson = engine.session(entry.lesson_id).lesson
+        assert lesson.sections, entry.lesson_id
+        for section in lesson.sections:
+            assert section.body and section.body_ar and section.title_ar, (entry.lesson_id, section.title)
+            assert any("\u0600" <= ch <= "\u06ff" for ch in section.body_ar), section.title
+
+
+def test_arabic_explanation_shows_only_with_the_arabic_interface(qapp, context):  # noqa: F811
+    from app.config.i18n import set_translator
+    from tests.test_window import MainWindow
+
+    window = MainWindow(context)
+    window._screens["home"]._learn("nemeth")
+    window._continue_lesson()
+    screen = window._screens["lesson"]
+    section = screen._session.current().section
+    assert section is not None and section.body_ar
+    assert section.body_ar not in screen._heading.text()
+    context.translator = set_translator("ar")
+    try:
+        screen._show_text_step(screen._session.current())
+        assert section.body in screen._heading.text()
+        assert section.body_ar in screen._heading.text()
+    finally:
+        context.translator = set_translator("en")
 
 
 def test_core_symbols_have_the_rulebook_cells(nemeth):
@@ -60,14 +92,15 @@ def test_every_nemeth_lesson_is_startable_and_assessable(context):  # noqa: F811
         assert engine.session(entry.lesson_id).assessment_exercises, entry.lesson_id
 
 
-def test_nemeth_exam_waits_for_instructor_approval(context,  # noqa: F811
-                                                    database, tmp_path, repo_root):
+def test_nemeth_exam_is_approved_and_waits_only_for_the_lessons(context,  # noqa: F811
+                                                                  database, tmp_path, repo_root):
     from app.progress.exams import ExamService
 
     service = ExamService(database, context.lesson_engine, context.tracker,
                           repo_root / "assets/exam_policy.json")
     reason, plan = service.eligibility("nemeth", "math")
-    assert reason == "exam.reviewPending"
+    # Approved on 13 December 2026; a new learner must still finish every lesson.
+    assert reason == "exam.lessonsIncomplete"
     assert plan is not None and len(plan.lesson_ids) == 12
 
 
@@ -95,7 +128,7 @@ def test_learning_choices_include_nemeth(registry):
     assert codes == ["en", "ar", "nemeth"]
 
 
-def test_choosing_nemeth_moves_to_a_level_it_has(context):  # noqa: F811
+def test_choosing_nemeth_moves_to_a_level_it_has(qapp, context):  # noqa: F811
     from tests.test_window import MainWindow
 
     window = MainWindow(context)

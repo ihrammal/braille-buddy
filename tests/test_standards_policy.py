@@ -472,12 +472,17 @@ class TestValidation:
     ) -> None:
         for standard_id in registry.standard_ids():
             report = registry.validate(standard_id)
-            # Unfinished shows either as incomplete citations or, for a fully
-            # cited dataset still awaiting review (Nemeth), as no verified row.
+            assert report.is_valid is True
+            if standard_id == "nemeth":
+                # Nemeth was reviewed in full on 13 December 2026: every row is
+                # verified and fully cited.
+                assert report.by_status.get("verified") == report.total_entries
+                assert not report.incomplete, report.describe()
+                continue
+            # Unfinished shows as incomplete citations.
             assert report.incomplete or not report.by_status.get("verified"), (
                 "the datasets should admit they are unverified"
             )
-            assert report.is_valid is True
 
     def test_the_quote_conflict_is_recorded_not_silently_resolved(
         self, registry: StandardRegistry
@@ -635,14 +640,14 @@ class TestReport:
         assert "RESULT: valid-but-incomplete" in result.stdout
 
     def test_the_report_states_the_verified_count_plainly(self) -> None:
-        assert 'verified=154' in self._run().stdout
+        assert 'verified=274' in self._run().stdout
 
     def test_the_json_form_is_machine_readable(self) -> None:
         result = self._run('--json')
         assert result.returncode == 0
         payload = json.loads(result.stdout)
         assert payload['totals']['valid']
-        assert payload['totals']['by_status']['verified'] == 154
+        assert payload['totals']['by_status']['verified'] == 274
         assert {item['standard'] for item in payload['standards']} == {'ueb', 'arabic_2002', 'nemeth'}
 
     def test_every_verification_status_is_reported_separately(self) -> None:

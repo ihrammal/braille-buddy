@@ -24,12 +24,16 @@
     {
       "kind": "explanation",
       "title": "Opening, line, closing",
-      "body": "The simple fraction opening indicator is dots 1-4-5-6, the horizontal fraction line is dots 3-4, and the closing indicator is dots 3-4-5-6. (Rule 13, PDF page 155.)"
+      "body": "The simple fraction opening indicator is dots 1-4-5-6, the horizontal fraction line is dots 3-4, and the closing indicator is dots 3-4-5-6. (Rule 13, PDF page 155.)",
+      "title_ar": "الفتح وخط الكسر والإغلاق",
+      "body_ar": "مؤشر فتح الكسر البسيط هو النقاط 1-4-5-6، وخط الكسر الأفقي هو النقطتان 3-4، ومؤشر إغلاق الكسر هو النقاط 3-4-5-6. (القاعدة 13، صفحة PDF رقم 155.)"
     },
     {
       "kind": "explanation",
       "title": "Slash fractions",
-      "body": "When print uses a slash, the diagonal fraction line, dots 4-5-6 then 3-4, is used instead. When numerator and denominator are on the same level as the rest, the fraction indicators are not used. (Rule 13, PDF pages 157 and 158.)"
+      "body": "When print uses a slash, the diagonal fraction line, dots 4-5-6 then 3-4, is used instead. When numerator and denominator are on the same level as the rest, the fraction indicators are not used. (Rule 13, PDF pages 157 and 158.)",
+      "title_ar": "الكسر بالخط المائل",
+      "body_ar": "إذا كُتب الكسر في الطباعة بخط مائل، يُستخدم خط الكسر المائل، النقاط 4-5-6 ثم 3-4. وإذا كان البسط والمقام على مستوى السطر نفسه لا تُستخدم مؤشرات الكسر. (القاعدة 13، صفحتا PDF رقم 157 و158.)"
     }
   ],
   "exercises": [
