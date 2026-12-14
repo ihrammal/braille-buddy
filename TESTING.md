@@ -326,9 +326,9 @@ They check what the code declares.
 
 They cannot check what a screen reader says. No test runs NVDA or JAWS, and no
 test drives a Braille display. The manual script in
-[ACCESSIBILITY.md](ACCESSIBILITY.md) is what covers that, and it has not been run
-yet. Treat accessibility as unverified until someone has run it with the
-assistive technology a learner actually uses.
+[ACCESSIBILITY.md](ACCESSIBILITY.md) is what covers that. Iman ran it with NVDA
+and a Braille Emotion display on 13 and 14 December 2026 (version 1.0.1).
+Run it again after any change to the interface. JAWS has not been tested.
 
 ## Scripts that are also checks
 

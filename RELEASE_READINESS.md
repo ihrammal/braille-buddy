@@ -17,18 +17,20 @@ Iman tested the final installer and authorized publication on 13 December
 2026. Published as GitHub release v1.0.1: BrailleBuddy-Setup-1.0.1.exe,
 SHA256 643dc78ffd0d9407076825cdc77c0b868c3f58108352361678bf36beb43a6ae3. Any later release needs her authorization again.
 
-## Still required before release
+## Done
 
-- NVDA / Braille Emotion: Iman tested the previous build with NVDA and Braille
-  Emotion (reported 13 December 2026). She will run the final check on the new
-  installer before publication.
-- Clean installation and upgrade in a separate Windows test account, checked
-  with `scripts/install_check.py`.
-- The final accepted installer identified by filename and SHA256.
-- Arabic source publication metadata remains incomplete; reviewed Arabic
-  entries stay provisional.
 - Nemeth: reviewed and approved 13 December 2026 (120 of 120 rows; course,
   exam and certificate). Evidence in `source_material/review_archive/iman-2026-12-13`.
+- NVDA / Braille Emotion: Iman tested the published 1.0.1 on 14 December 2026.
+  The screen reader reads everything, the layout is orderly, the language is
+  clear and Help opens properly.
+- Clean installation: done by Iman on 13 December 2026.
+
+## Still open
+
+- JAWS has not been tested.
+- Arabic source publication metadata remains incomplete; reviewed Arabic
+  entries stay provisional.
 
 Source-backed corrections are not new claims of human approval. Do not replace
 placeholder or provisional states with verified merely to make readiness pass.

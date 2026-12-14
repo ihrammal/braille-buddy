@@ -38,7 +38,8 @@
 - Welcome and goodbye dialogs, language switching, Arabic right-to-left layout,
   keyboard navigation, accessible control names and presentation settings retained.
 - Curriculum remains a development preview. Unreviewed material stays gated.
-  Manual NVDA, JAWS and physical Braille-display validation remains outstanding.
+  Tested with NVDA and a Braille Emotion display (13 and 14 December 2026).
+  JAWS has not been tested.
 
 ## العربية — الإصدار 1.0.1
 
@@ -49,8 +50,8 @@
 - يشمل الحروف العربية وعلامات التشكيل التي راجعها إيمان والحروف الإنجليزية الموثّقة.
 - يحتفظ بالتنقل بلوحة المفاتيح، والأسماء الميسّرة للأدوات، واتجاه الواجهة العربية
   من اليمين إلى اليسار، ورسائل الترحيب والوداع.
-- هذه نسخة تطويرية تجريبية. تبقى المواد غير المراجعة محجوبة، وما زال الاختبار
-  الفعلي مع NVDA وJAWS وأجهزة عرض برايل مطلوبًا.
+- هذه نسخة تطويرية تجريبية. تبقى المواد غير المراجعة محجوبة، وقد اختُبر البرنامج
+  مع NVDA وجهاز عرض برايل Braille Emotion في 13 و14 ديسمبر 2026، ولم يُختبر مع JAWS.
 
 # Reviewed alphabet update — 13 October 2026
 

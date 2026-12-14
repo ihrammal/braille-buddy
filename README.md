@@ -154,9 +154,10 @@ See [DEVELOPMENT.md](DEVELOPMENT.md) and [TESTING.md](TESTING.md).
 
 The application targets WCAG 2.1 AA principles for desktop software: operable
 by keyboard, screen-reader compatible, no reliance on colour alone, resizable
-text, and a high-contrast theme. It has **not** yet been validated with NVDA or
-JAWS on a physical Windows session; see [ACCESSIBILITY.md](ACCESSIBILITY.md) for
-what has been verified, what has not, and the manual test script.
+text, and a high-contrast theme. Version 1.0.1 was tested with NVDA and a Braille
+Emotion display on 13 and 14 December 2026; JAWS has not been tested. See
+[ACCESSIBILITY.md](ACCESSIBILITY.md) for what has been verified, what has not,
+and the manual test script.
 
 ## Licence and trial
 

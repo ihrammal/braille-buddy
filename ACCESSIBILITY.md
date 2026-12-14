@@ -142,21 +142,24 @@ be shown alongside the positions, which helps a sighted helper and a learner
 checking an answer. An empty cell is a space and is drawn as such rather than as
 a missing cell.
 
+## What has been verified with assistive technology
+
+- **NVDA with a Braille Emotion display**: Iman tested BrailleBuddy 1.0.1 on
+  13 and 14 December 2026. The screen reader reads everything, the layout is
+  orderly, the language is clear and Help opens properly.
+
 ## What has not been verified
 
 Be explicit about this rather than claiming compliance:
 
-- No session has been run with **NVDA** or **JAWS** on a physical Windows
-  machine. The live region, the accessible names and the focus order are correct
-  by construction and by test, but the announcement wording has not been heard by
-  a screen reader.
-- No session has been run with a **refreshable Braille display**. The application
-  presents cells in its own window; it does not yet drive a display directly.
+- No session has been run with **JAWS** or **Narrator**.
+- The application presents cells in its own window; it does not drive a
+  Braille display directly. The display shows what NVDA sends to it.
 - **Right-to-left rendering of Braille patterns** inside Arabic text has not been
   checked with a sighted Arabic reader.
 - The status-announcement setting enables or disables dedicated Qt announcement
   events. Visible messages and accessible names remain available. It is covered
-  by tests; actual NVDA/JAWS behavior still needs manual validation.
+  by tests; JAWS behaviour has not been checked.
 
 ## Manual test script
 

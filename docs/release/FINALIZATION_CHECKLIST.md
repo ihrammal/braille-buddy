@@ -28,6 +28,9 @@ need blanket reapproval. See the current release handoff for the decision record
       release description.
 - [x] Final accepted installer: BrailleBuddy-Setup-1.0.1.exe,
       SHA256 643dc78ffd0d9407076825cdc77c0b868c3f58108352361678bf36beb43a6ae3.
+- [x] Check of the published 1.0.1 with NVDA and a Braille display (Iman,
+      14 December 2026): everything is read, the layout is orderly, the
+      language is clear and Help opens properly.
 - [x] Publication authorized by Iman on 13 December 2026 ("I tested it, publish
       braille buddy"); published as GitHub release v1.0.1.
 
