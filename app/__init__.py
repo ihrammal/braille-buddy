@@ -24,6 +24,6 @@ replaced independently:
 
 __all__ = ["__version__", "APP_NAME", "APP_ID"]
 
-__version__ = "1.0.1"
+__version__ = "1.0.2"
 APP_NAME = "BrailleBuddy"
 APP_ID = "org.braillebuddy.learning"

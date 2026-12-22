@@ -1,3 +1,21 @@
+# BrailleBuddy 1.0.2 — maintenance and update improvements, 22 December 2026
+
+- Automatic updates now stay on stable releases (no pre-releases), support
+  4-part bug-fix version numbers, and download the installer in-app with
+  SHA-256 verification before launching it.
+- Fixed missing `BrailleBuddyError` imports, missing `_LOG` in exercises, and
+  stale `__all__` exports.
+
+## العربية — الإصدار 1.0.2
+
+- تقتصر التحديثات التلقائية الآن على الإصدارات المستقرة، وتدعم أرقام إصدارات
+  إصلاح الأخطاء المكوّنة من أربعة أجزاء، وتنزّل برنامج التثبيت داخل التطبيق مع
+  التحقق من بصمة SHA-256 قبل تشغيله.
+- إصلاح استيرادات مفقودة (`BrailleBuddyError` و`_LOG`) وقوائم `__all__` غير
+  المحدّثة.
+
+---
+
 # BrailleBuddy 1.0.1 — first public release, 13 December 2026
 
 - Home screen in three steps: learning language, then a Categories list that

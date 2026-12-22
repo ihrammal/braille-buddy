@@ -1,4 +1,4 @@
-#define AppVersion "1.0.1"
+#define AppVersion "1.0.2"
 [Setup]
 AppId={{9BC3EA70-C01D-4B7C-87B5-A6AD77FAEC50}
 AppName=BrailleBuddy

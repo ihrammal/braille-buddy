@@ -154,7 +154,7 @@ class MainWindow(QMainWindow):
         if running is not None and (not manual or running.isRunning()):
             return
         self._update_check = UpdateCheck(self.context.config.version, self)
-        self._update_check.available.connect(self._offer_update)
+        self._update_check.update_found.connect(self._offer_update)
         if manual:
             self.announcer.announce(self.context.tr("updates.checking"))
             self._update_check.up_to_date.connect(lambda: self._update_result("updates.upToDate"))
@@ -176,25 +176,66 @@ class MainWindow(QMainWindow):
         box.setAccessibleDescription(text)
         box.exec()
 
-    def _offer_update(self, version: str) -> None:
+    def _offer_update(self, update) -> None:
+        from pathlib import Path
         from PySide6.QtCore import QUrl
         from PySide6.QtGui import QDesktopServices
-        from app.updates import RELEASES_URL
+        from app.config.paths import get_paths
+        from app.updates import RELEASES_URL, UpdateDownload, UpdateInfo
+        if not self.isVisible():
+            return
+        tr = self.context.tr
+        info = update if isinstance(update, UpdateInfo) else UpdateInfo(
+            tag=str(update), version=str(update).lstrip("vV"), page_url=RELEASES_URL
+        )
+        box = QMessageBox(self)
+        box.setWindowTitle(tr("updates.title"))
+        if info.can_verify:
+            box.setText(tr("updates.availableVerified", version=info.tag))
+            download = box.addButton(tr("updates.downloadInstall"), QMessageBox.ButtonRole.AcceptRole)
+        else:
+            box.setText(tr("updates.available", version=info.tag))
+            download = box.addButton(tr("updates.download"), QMessageBox.ButtonRole.AcceptRole)
+        box.setAccessibleName(tr("updates.title"))
+        box.setAccessibleDescription(box.text())
+        box.setTextFormat(Qt.TextFormat.PlainText)
+        later = box.addButton(tr("updates.later"), QMessageBox.ButtonRole.RejectRole)
+        box.setDefaultButton(later)
+        box.exec()
+        if box.clickedButton() is not download:
+            return
+        if not info.can_verify:
+            QDesktopServices.openUrl(QUrl(info.page_url or RELEASES_URL))
+            return
+        target = Path(get_paths().data_root) / "updates" / f"BrailleBuddy-Setup-{info.version}.exe"
+        self.announcer.announce(tr("updates.downloading", version=info.tag))
+        self._update_download = UpdateDownload(info, target, self)
+        self._update_download.downloaded.connect(self._install_downloaded_update)
+        self._update_download.failed.connect(lambda _err: self._update_result("updates.downloadFailed"))
+        _application().aboutToQuit.connect(self._update_download.wait)
+        self._update_download.start()
+
+    def _install_downloaded_update(self, path_str: str) -> None:
+        from pathlib import Path
+        from app.updates import launch_installer
         if not self.isVisible():
             return
         tr = self.context.tr
         box = QMessageBox(self)
-        box.setWindowTitle(tr("updates.title"))
-        box.setText(tr("updates.available", version=version))
-        box.setAccessibleName(tr("updates.title"))
-        box.setAccessibleDescription(box.text())
+        box.setWindowTitle(tr("updates.readyTitle"))
         box.setTextFormat(Qt.TextFormat.PlainText)
-        download = box.addButton(tr("updates.download"), QMessageBox.ButtonRole.AcceptRole)
-        later = box.addButton(tr("updates.later"), QMessageBox.ButtonRole.RejectRole)
-        box.setDefaultButton(later)
+        box.setText(tr("updates.readyBody"))
+        box.setAccessibleName(tr("updates.readyTitle"))
+        box.setAccessibleDescription(box.text())
+        install = box.addButton(tr("updates.runInstaller"), QMessageBox.ButtonRole.AcceptRole)
+        box.addButton(tr("updates.later"), QMessageBox.ButtonRole.RejectRole)
+        box.setDefaultButton(install)
         box.exec()
-        if box.clickedButton() is download:
-            QDesktopServices.openUrl(QUrl(RELEASES_URL))
+        if box.clickedButton() is install:
+            try:
+                launch_installer(Path(path_str))
+            except Exception:
+                self._update_result("updates.launchFailed")
 
     def closeEvent(self, event) -> None:
         """Keep lesson data and exit feedback available until exit is accepted."""
