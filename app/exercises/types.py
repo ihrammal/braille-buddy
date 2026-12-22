@@ -24,6 +24,10 @@ from app.exercises.base import (
     text_to_cells,
 )
 from app.standards.models import SymbolEntry
+from app.utils.errors import BrailleBuddyError
+from app.utils.logging_setup import get_logger
+
+_LOG = get_logger(__name__)
 
 __all__ = [
     "LearnExercise",

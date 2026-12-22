@@ -50,7 +50,7 @@ from app.standards.review import (  # noqa: E402
     json_text,
 )
 
-__all__ = ["main", "page_facts", "build_index"]
+__all__ = ["main", "build_index"]
 
 SOURCE_ID = "arabic_braille_2002_reference"
 SOURCE_PDF = "braille references/arabic-brail.pdf"

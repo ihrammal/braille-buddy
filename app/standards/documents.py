@@ -39,7 +39,6 @@ __all__ = [
     "sha256_of_file",
     "inventory_tree",
     "PRIMARY_CLASSES",
-    "MAY_VERIFY",
 ]
 
 

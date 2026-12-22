@@ -23,6 +23,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+from typing import TYPE_CHECKING
 
 import pytest
 
@@ -50,6 +51,9 @@ from app.standards.translation import (
     TranslationContext,
 )
 from app.utils.errors import ContentError
+
+if TYPE_CHECKING:
+    from app.lessons.engine import LessonEngine
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 

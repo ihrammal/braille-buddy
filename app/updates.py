@@ -13,9 +13,12 @@ RELEASES_URL = f"https://github.com/{GITHUB_REPOSITORY}/releases"
 API_URL = f"https://api.github.com/repos/{GITHUB_REPOSITORY}/releases?per_page=20"
 
 
-def version_tuple(value: str) -> tuple[int, int, int] | None:
-    match = re.fullmatch(r"v?(\d+)\.(\d+)\.(\d+)", value)
-    return tuple(map(int, match.groups())) if match else None
+def version_tuple(value: str) -> tuple[int, int, int, int] | None:
+    match = re.fullmatch(r"v?(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?", value)
+    if not match:
+        return None
+    major, minor, patch, build = match.groups()
+    return (int(major), int(minor), int(patch), int(build or 0))
 
 
 def newer_release(payload: dict, current: str) -> str | None:

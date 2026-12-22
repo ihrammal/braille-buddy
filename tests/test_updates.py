@@ -4,6 +4,8 @@ import app.updates as updates
 
 def test_numeric_versions_and_rejected_tags():
     assert version_tuple("v1.10.0") > version_tuple("1.9.0")
+    assert version_tuple("v1.0.1.1") > version_tuple("1.0.1")
+    assert version_tuple("1.0.1") == version_tuple("v1.0.1.0")
     for value in ("latest", "v1.2.3-beta", "1.2", "1.2.3\n"):
         assert version_tuple(value) is None
 
