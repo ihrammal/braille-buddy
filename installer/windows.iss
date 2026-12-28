@@ -1,4 +1,4 @@
-#define AppVersion "1.0.2"
+#define AppVersion "1.0.3"
 [Setup]
 AppId={{9BC3EA70-C01D-4B7C-87B5-A6AD77FAEC50}
 AppName=BrailleBuddy
@@ -15,7 +15,10 @@ DefaultGroupName=BrailleBuddy
 ; Like TextBridge and Media Transcriber: no Start menu folder page, and the
 ; options page lists both shortcuts, so it is never a page with one unticked box.
 DisableProgramGroupPage=yes
+UsePreviousAppDir=yes
+UsePreviousTasks=yes
 PrivilegesRequired=lowest
+PrivilegesRequiredOverridesAllowed=commandline
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
@@ -27,6 +30,7 @@ WizardStyle=modern
 LicenseFile=..\LICENSE
 UninstallDisplayIcon={app}\BrailleBuddy.exe
 CloseApplications=yes
+RestartApplications=no
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "arabic"; MessagesFile: "compiler:Languages\Arabic.isl"
@@ -45,3 +49,10 @@ Name: "{group}\BrailleBuddy"; Filename: "{app}\BrailleBuddy.exe"; Tasks: startme
 Name: "{autodesktop}\BrailleBuddy"; Filename: "{app}\BrailleBuddy.exe"; Tasks: desktopicon
 [Run]
 Filename: "{app}\BrailleBuddy.exe"; Description: "{cm:LaunchProgram,BrailleBuddy}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\BrailleBuddy.exe"; Flags: nowait; Check: ShouldRelaunch
+
+[Code]
+function ShouldRelaunch: Boolean;
+begin
+  Result := ExpandConstant('{param:RELAUNCH|0}') = '1';
+end;

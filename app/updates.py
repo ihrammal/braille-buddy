@@ -6,6 +6,7 @@ import json
 import logging
 import os
 import re
+import subprocess
 from dataclasses import dataclass
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -133,12 +134,40 @@ def download_update(info: UpdateInfo, destination: Path, timeout: float = 300.0)
     return destination
 
 
-def launch_installer(path: Path) -> None:
-    """Launch a verified installer."""
+def launch_installer(
+    path: Path,
+    *,
+    silent: bool = False,
+    relaunch: bool = False,
+    log_path: Path | None = None,
+) -> None:
+    """Launch a verified installer, silently and with auto-relaunch when requested."""
     path = Path(path)
     if not path.is_file():
         raise FileNotFoundError(str(path))
-    os.startfile(str(path))  # type: ignore[attr-defined]
+    if not silent:
+        os.startfile(str(path))  # type: ignore[attr-defined]
+        return
+    args = [
+        str(path),
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART",
+        "/CLOSEAPPLICATIONS",
+    ]
+    if log_path is not None:
+        log_path = Path(log_path)
+        log_path.parent.mkdir(parents=True, exist_ok=True)
+        args.append(f"/LOG={log_path}")
+    if relaunch:
+        args.append("/RELAUNCH=1")
+    creationflags = 0
+    if os.name == "nt":
+        creationflags = (
+            getattr(subprocess, "DETACHED_PROCESS", 0x00000008)
+            | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0x00000200)
+        )
+    subprocess.Popen(args, cwd=str(path.parent), close_fds=True, creationflags=creationflags)
 
 
 class UpdateCheck(QThread):

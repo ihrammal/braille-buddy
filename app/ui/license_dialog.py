@@ -155,9 +155,12 @@ class LicenseDialog(QDialog):
         self.status.setText(text)
         self.status.setAccessibleName(text)
         licensed = state.state == STATE_LICENSED
-        self.key.setEnabled(not licensed)
-        self.activate_button.setEnabled(not licensed)
-        self.paste_button.setEnabled(not licensed)
+        self.key.setEnabled(True)
+        self.activate_button.setEnabled(True)
+        self.paste_button.setEnabled(True)
+        if licensed:
+            hint = tr("license.keyHint")
+            self.key.setAccessibleDescription(hint)
 
     def _email(self) -> None:
         QDesktopServices.openUrl(QUrl(self.manager.purchase_mailto(self.context.translator.language)))

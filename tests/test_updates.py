@@ -146,3 +146,19 @@ def test_download_update_verifies_sha256_and_rejects_bad_data(tmp_path: Path):
 
     with pytest.raises(FileNotFoundError):
         launch_installer(tmp_path / "missing.exe")
+
+
+def test_launch_installer_silent_passes_relaunch_flags(tmp_path: Path):
+    installer = tmp_path / "BrailleBuddy-Setup-1.0.3.exe"
+    installer.write_bytes(b"exe")
+    log_path = tmp_path / "logs" / "update.log"
+    with mock.patch("app.updates.subprocess.Popen") as popen:
+        launch_installer(installer, silent=True, relaunch=True, log_path=log_path)
+    args = popen.call_args.args[0]
+    assert args[0] == str(installer)
+    assert "/VERYSILENT" in args
+    assert "/SUPPRESSMSGBOXES" in args
+    assert "/NORESTART" in args
+    assert "/CLOSEAPPLICATIONS" in args
+    assert "/RELAUNCH=1" in args
+    assert f"/LOG={log_path}" in args

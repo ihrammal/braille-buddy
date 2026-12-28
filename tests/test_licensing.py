@@ -305,7 +305,8 @@ def test_licence_dialog_activates_a_key(qapp, context, tmp_path, clock, test_pub
     dialog.key.setPlainText(keys.make_key(SECRET, "Learner", serial=5, issued=DAY0))
     assert dialog.activate()
     assert "Licensed to Learner" in dialog.status.text()
-    assert not dialog.activate_button.isEnabled()
+    assert dialog.key.isEnabled()
+    assert dialog.activate_button.isEnabled()
     dialog.deleteLater()
 
 
@@ -334,7 +335,8 @@ def test_paste_button_and_enter_activate(qapp, context, tmp_path, clock, test_pu
             QApplication.sendEvent(dialog.key, QKeyEvent(QEvent.Type.KeyPress, Qt.Key.Key_Return,
                                                          Qt.KeyboardModifier.NoModifier))
         assert "Licensed to " + name in dialog.status.text()
-        assert not dialog.paste_button.isEnabled()
+        assert dialog.key.isEnabled()
+        assert dialog.paste_button.isEnabled()
         dialog.deleteLater()
 
 

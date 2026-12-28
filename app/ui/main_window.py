@@ -220,22 +220,15 @@ class MainWindow(QMainWindow):
         from app.updates import launch_installer
         if not self.isVisible():
             return
-        tr = self.context.tr
-        box = QMessageBox(self)
-        box.setWindowTitle(tr("updates.readyTitle"))
-        box.setTextFormat(Qt.TextFormat.PlainText)
-        box.setText(tr("updates.readyBody"))
-        box.setAccessibleName(tr("updates.readyTitle"))
-        box.setAccessibleDescription(box.text())
-        install = box.addButton(tr("updates.runInstaller"), QMessageBox.ButtonRole.AcceptRole)
-        box.addButton(tr("updates.later"), QMessageBox.ButtonRole.RejectRole)
-        box.setDefaultButton(install)
-        box.exec()
-        if box.clickedButton() is install:
-            try:
-                launch_installer(Path(path_str))
-            except Exception:
-                self._update_result("updates.launchFailed")
+        log_path = Path(path_str).parent / "update.log"
+        self._skip_exit_dialog = True
+        try:
+            launch_installer(Path(path_str), silent=True, relaunch=True, log_path=log_path)
+        except Exception:
+            self._skip_exit_dialog = False
+            self._update_result("updates.launchFailed")
+            return
+        self.close()
 
     def closeEvent(self, event) -> None:
         """Keep lesson data and exit feedback available until exit is accepted."""
@@ -249,7 +242,11 @@ class MainWindow(QMainWindow):
             return
         self._closing = True
         try:
-            if self.context.settings.get("show_exit_message", True) and self.isVisible():
+            if (
+                not getattr(self, "_skip_exit_dialog", False)
+                and self.context.settings.get("show_exit_message", True)
+                and self.isVisible()
+            ):
                 dialog = LifecycleDialog(self.context, "exit", self)
                 if dialog.exec() != dialog.DialogCode.Accepted:
                     event.ignore()
