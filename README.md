@@ -178,9 +178,10 @@ replace them.
 
 ## Downloads
 
-Public downloads are on hold while the curriculum and readiness checks are
-completed. The previous development repository was removed at Iman's request.
-See [RELEASE_READINESS.md](RELEASE_READINESS.md) for the remaining work.
+Download the latest public release, BrailleBuddy 1.0.3, from the
+[Releases page](https://github.com/ihrammal/braille-buddy/releases/tag/v1.0.3).
+Anyone can download the installer; BrailleBuddy runs as a 30-day trial and
+is unlocked with a licence key from Iman Rammal.
 
 Reference PDFs, teaching workbooks and audio stay local. The repository contains
 application code, original lesson content and structured review records. See
